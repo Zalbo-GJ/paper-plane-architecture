@@ -11,8 +11,8 @@ export default function Hero() {
         </h1>
 
         <p className="m-0 mt-[30px] max-w-[710px] text-[clamp(1.05rem,1.7vw,1.45rem)]">
-          Principal-led architecture for education, healthcare, civic,
-          commercial, athletic, and religious projects.
+          Helping schools, institutions, businesses, and communities make
+          confident decisions from planning through construction.
         </p>
       </Container>
     </section>
