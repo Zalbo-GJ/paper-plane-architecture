@@ -12,7 +12,7 @@ export default function Stats() {
     <section
       id="impact"
       aria-label="Firm statistics"
-      className="border-y border-line"
+      className="border-y border-line py-[100px]"
     >
       <Container className="grid grid-cols-4 max900:grid-cols-2 max560:grid-cols-1">
         {stats.map((stat, i) => (
