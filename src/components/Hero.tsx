@@ -12,7 +12,7 @@ export default function Hero() {
 
         <p className="m-0 mt-[30px] max-w-[710px] text-[clamp(1.05rem,1.7vw,1.45rem)]">
           Helping schools, institutions, businesses, and communities make
-          confident decisions from planning through construction.
+          confident decisions from planning through project execution.
         </p>
       </Container>
     </section>

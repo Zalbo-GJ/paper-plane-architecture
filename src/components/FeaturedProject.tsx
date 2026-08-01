@@ -16,6 +16,8 @@ export default function FeaturedProject() {
             fill
             sizes="100vw"
             className="object-cover"
+            priority
+            unoptimized
           />
         </div>
 
