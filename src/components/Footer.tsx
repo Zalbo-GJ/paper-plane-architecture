@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer className="bg-ink pb-[30px] pt-[54px] text-white">
       <Container>
-        <div className="grid grid-cols-[1.5fr_repeat(3,1fr)] gap-10 max900:grid-cols-1">
+        <div className="grid grid-cols-[1.1fr_1.3fr_1fr_1fr_1fr_1fr] gap-10 max900:grid-cols-1">
           <div>
             <Link
               href="#"
@@ -21,8 +21,15 @@ export default function Footer() {
             <h4 className="mb-4 text-[0.72rem] uppercase tracking-[0.14em] text-white/55">
               Studio
             </h4>
-            <p className="mb-[9px] text-[0.92rem]">New York</p>
-            <p className="mb-[9px] text-[0.92rem]">Architecture · Planning · Interiors</p>
+            <p className="mb-[9px] text-[0.92rem]">Architecture · Planning · Execution</p>
+
+            <p className="mb-[2px] mt-5 text-[0.92rem] font-bold">Brooklyn</p>
+            <p className="mb-[2px] text-[0.92rem]">533 86th St.</p>
+            <p className="mb-[9px] text-[0.92rem]">Brooklyn, NY 11209</p>
+
+            <p className="mb-[2px] mt-4 text-[0.92rem] font-bold">Nashville</p>
+            <p className="mb-[2px] text-[0.92rem]">315 Deaderick Street, Suite 1550</p>
+            <p className="mb-[9px] text-[0.92rem]">Nashville, TN 37238</p>
           </div>
 
           <div>
@@ -30,11 +37,22 @@ export default function Footer() {
               Contact
             </h4>
             <p className="mb-[9px] text-[0.92rem]">
-              <Link href="mailto:info@paperplanearch.com">info@paperplanearch.com</Link>
+              <Link href="mailto:Info@PaperPlaneArchitecture.com">
+                Info@PaperPlaneArchitecture.com
+              </Link>
             </p>
             <p className="mb-[9px] text-[0.92rem]">
-              <Link href="tel:+10000000000">+1 000 000 0000</Link>
+              <Link href="tel:+13476520117">347-652-0117</Link>
             </p>
+          </div>
+
+          <div>
+            <h4 className="mb-4 text-[0.72rem] uppercase tracking-[0.14em] text-white/55">
+              Opening Hours
+            </h4>
+            <p className="mb-[9px] text-[0.92rem]">Monday – Friday 9am – 6pm</p>
+            <p className="mb-[9px] text-[0.92rem]">Saturday 10am – 2pm</p>
+            <p className="mb-[9px] text-[0.92rem]">Sunday Closed</p>
           </div>
 
           <div>
@@ -49,6 +67,24 @@ export default function Footer() {
             </p>
             <p className="mb-[9px] text-[0.92rem]">
               <Link href="#why">Why We Exist</Link>
+            </p>
+          </div>
+
+          <div>
+            <h4 className="mb-4 text-[0.72rem] uppercase tracking-[0.14em] text-white/55">
+              Social
+            </h4>
+            <p className="mb-[9px] text-[0.92rem]">
+              <Link href="#">Facebook</Link>
+            </p>
+            <p className="mb-[9px] text-[0.92rem]">
+              <Link href="#">Instagram</Link>
+            </p>
+            <p className="mb-[9px] text-[0.92rem]">
+              <Link href="#">Yelp</Link>
+            </p>
+            <p className="mb-[9px] text-[0.92rem]">
+              <Link href="#">Google Maps</Link>
             </p>
           </div>
         </div>
