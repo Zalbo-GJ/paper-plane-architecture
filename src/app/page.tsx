@@ -5,6 +5,7 @@ import FeaturedProject from "@/components/FeaturedProject";
 import Stats from "@/components/Stats";
 import Quote from "@/components/Quote";
 import Process from "@/components/Process";
+import ContactCta from "@/components/ContactCta";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -18,6 +19,7 @@ export default function Home() {
         <Stats />
         <Quote />
         <Process />
+        <ContactCta />
       </main>
       <Footer />
     </>
