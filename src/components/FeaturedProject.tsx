@@ -19,7 +19,7 @@ const story = [
 
 export default function FeaturedProject() {
   return (
-    <section id="work" className="bg-ink py-[120px] text-white">
+    <section id="work" className="bg-ink py-[160px] text-white">
       <Container>
         <div className="mb-11 grid grid-cols-[0.9fr_1.1fr] items-end gap-[7vw] max900:grid-cols-1 max900:gap-6">
           <div>
@@ -27,22 +27,24 @@ export default function FeaturedProject() {
               Featured K-12 Work
             </span>
             <h2 className="m-0 mt-3 text-[clamp(2.8rem,6vw,4.5rem)] font-medium leading-[0.95] tracking-[-0.05em]">
-              Park View School
+              Park View
+              <br />
+              School
             </h2>
           </div>
           <p className="m-0 text-[1.18rem] leading-[1.75] text-white/80">
-            A completed school improvement that strengthens arrival,
-            reinforces campus identity, and creates a more welcoming
-            experience for students, staff, and families.
+            A completed school improvement that strengthens arrival, reinforces
+            campus identity, and creates a more welcoming experience for
+            students, staff, and families.
           </p>
         </div>
 
-        <div className="relative h-[72vh] w-full overflow-hidden">
+        <div className="relative h-[64vh] w-full overflow-hidden">
           <Image
-            src="/assets/park-view.png"
+            src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=2200&q=80"
             alt="Park View School exterior"
             fill
-            sizes="100vw"
+            sizes="60vw"
             className="object-cover"
           />
         </div>
