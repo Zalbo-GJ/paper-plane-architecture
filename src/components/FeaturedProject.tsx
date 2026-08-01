@@ -11,7 +11,7 @@ export default function FeaturedProject() {
 
         <div className="relative my-10 h-[70vh] w-full overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=2200&q=80"
+            src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=2200&q=80"
             alt="Morgan County Tennis Complex"
             fill
             sizes="100vw"
@@ -30,9 +30,9 @@ export default function FeaturedProject() {
           <div>
             <h3 className="mb-5 text-[1.8rem] font-medium">Our Role</h3>
             <p className="m-0 text-[1.1rem] text-white/80">
-              Paper Plane guided planning, consultant coordination,
-              permitting, and construction strategy to help the project move
-              forward with confidence.
+              Paper Plane guided planning, consultant coordination, permitting,
+              and construction strategy to help the project move forward with
+              confidence.
             </p>
           </div>
         </div>
