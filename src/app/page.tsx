@@ -3,6 +3,8 @@ import Hero from "@/components/Hero";
 import Statement from "@/components/Statement";
 import FeaturedProject from "@/components/FeaturedProject";
 import Stats from "@/components/Stats";
+import Quote from "@/components/Quote";
+import Process from "@/components/Process";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -14,6 +16,8 @@ export default function Home() {
         <Statement />
         <FeaturedProject />
         <Stats />
+        <Quote />
+        <Process />
       </main>
       <Footer />
     </>
