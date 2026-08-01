@@ -1,6 +1,8 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Statement from "@/components/Statement";
+import FeaturedProject from "@/components/FeaturedProject";
+import Stats from "@/components/Stats";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -10,6 +12,8 @@ export default function Home() {
       <main>
         <Hero />
         <Statement />
+        <FeaturedProject />
+        <Stats />
       </main>
       <Footer />
     </>
