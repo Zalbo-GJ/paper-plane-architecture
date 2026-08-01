@@ -12,7 +12,7 @@ export default function Header() {
           className="flex items-center gap-[14px] font-bold tracking-[-0.02em]"
         >
           <BrandMark />
-          <span>Paper Plane Architecture</span>
+          <span>Paper Plane Architecture, PLLC</span>
         </Link>
 
         <nav
