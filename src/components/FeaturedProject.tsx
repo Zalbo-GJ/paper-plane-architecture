@@ -51,14 +51,11 @@ export default function FeaturedProject() {
         <div className="mt-12 grid grid-cols-3 gap-[46px] max900:grid-cols-1">
           {story.map((item) => (
             <div key={item.heading} className="border-t border-white/25 pt-6">
-              {item.outcome && (
+              {item.heading && (
                 <span className="mb-3 block text-[2.6rem] font-medium leading-none">
-                  {item.outcome}
+                  {item.heading}
                 </span>
               )}
-              <h3 className="mb-3 text-[1.35rem] font-medium">
-                {item.heading}
-              </h3>
               <p className="m-0 text-[1.05rem] leading-[1.7] text-white/80">
                 {item.body}
               </p>
