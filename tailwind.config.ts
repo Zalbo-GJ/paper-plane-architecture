@@ -10,6 +10,7 @@ export default {
         muted: "#77746d",
         line: "rgba(17, 17, 17, 0.16)",
         accent: "#e30613",
+        soft: "#e9e4da",
       },
       fontFamily: {
         sans: ["Arial", "Helvetica", "sans-serif"],
