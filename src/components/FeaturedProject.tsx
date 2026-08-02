@@ -52,9 +52,9 @@ export default function FeaturedProject() {
           {story.map((item) => (
             <div key={item.heading} className="border-t border-white/25 pt-6">
               {item.heading && (
-                <span className="mb-3 block text-[2.6rem] font-medium leading-none">
+                <h3 className="mb-3 text-[1.35rem] font-medium">
                   {item.heading}
-                </span>
+                </h3>
               )}
               <p className="m-0 text-[1.05rem] leading-[1.7] text-white/80">
                 {item.body}
@@ -63,6 +63,6 @@ export default function FeaturedProject() {
           ))}
         </div>
       </Container>
-    </section>
+    </section>  
   );
 }

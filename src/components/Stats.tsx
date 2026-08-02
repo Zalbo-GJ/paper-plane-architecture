@@ -38,10 +38,10 @@ export default function Stats() {
               {stat.eyebrow}
             </span>
             <strong
-              className={`mt-auto block font-semibold leading-[0.9] tracking-[-0.04em] ${
+              className={`mt-auto block leading-[0.9] tracking-[-0.04em] ${
                 stat.word
-                  ? "text-[clamp(1.7rem,2.4vw,2.4rem)]"
-                  : "text-[clamp(3rem,5vw,5rem)]"
+                  ? "text-[clamp(1.7rem,2.4vw,2.4rem)] font-medium"
+                  : "text-[clamp(2.1rem,3vw,3rem)] font-semibold"
               }`}
             >
               {stat.value}
