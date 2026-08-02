@@ -9,7 +9,7 @@ export default {
         paper: "#f4f2ed",
         muted: "#77746d",
         line: "rgba(17, 17, 17, 0.16)",
-        accent: "#d9623a",
+        accent: "#e30613",
       },
       fontFamily: {
         sans: ["Arial", "Helvetica", "sans-serif"],

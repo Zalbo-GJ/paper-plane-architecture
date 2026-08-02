@@ -4,9 +4,9 @@ import BrandMark from "./illustrations/BrandMark";
 
 export default function Footer() {
   return (
-    <footer className="bg-ink pb-[30px] pt-[64px] text-white">
+    <footer className="border-t-2 border-accent bg-ink pb-[30px] pt-[54px] text-white">
       <Container>
-        <div className="grid grid-cols-4 gap-x-10 gap-y-12 max900:grid-cols-2 max560:grid-cols-1">
+        <div className="grid grid-cols-[1.3fr_1fr_1fr_1fr_1fr] gap-x-10 gap-y-12 max900:grid-cols-2 max560:grid-cols-1">
           <div>
             <Link
               href="#"
@@ -24,25 +24,40 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="mb-4 text-[0.72rem] uppercase tracking-[0.14em] text-white/55">
+            <h4 className="mb-4 text-[0.72rem] font-bold uppercase tracking-[0.14em] text-accent">
+              New York
+            </h4>
+            <p className="mb-[2px] text-[0.92rem]">1270 Avenue of the Americas</p>
+            <p className="mb-[2px] text-[0.92rem] text-white/60">7th Floor</p>
+            <p className="mb-[14px] text-[0.92rem] text-white/60">
+              New York, NY 10020
+            </p>
+            <Link
+              href="https://www.google.com/maps/search/?api=1&query=1270+Avenue+of+the+Americas+7th+Floor+New+York+NY+10020"
+              className="text-[0.72rem] uppercase tracking-[0.1em] text-white underline decoration-accent underline-offset-4"
+            >
+              View Map
+            </Link>
+          </div>
+
+          <div>
+            <h4 className="mb-4 text-[0.72rem] font-bold uppercase tracking-[0.14em] text-accent">
               Brooklyn
             </h4>
-            <p className="mb-[9px] text-[0.92rem]">533 86th St.</p>
-            <p className="mb-[9px] text-[0.92rem]">Brooklyn, NY 11209</p>
-          </div>
-
-          <div>
-            <h4 className="mb-4 text-[0.72rem] uppercase tracking-[0.14em] text-white/55">
-              Nashville
-            </h4>
-            <p className="mb-[9px] text-[0.92rem]">
-              315 Deaderick Street, Suite 1550
+            <p className="mb-[2px] text-[0.92rem]">533 86th Street</p>
+            <p className="mb-[14px] text-[0.92rem] text-white/60">
+              Brooklyn, NY 11209
             </p>
-            <p className="mb-[9px] text-[0.92rem]">Nashville, TN 37238</p>
+            <Link
+              href="https://www.google.com/maps/search/?api=1&query=533+86th+Street+Brooklyn+NY+11209"
+              className="text-[0.72rem] uppercase tracking-[0.1em] text-white underline decoration-accent underline-offset-4"
+            >
+              View Map
+            </Link>
           </div>
 
           <div>
-            <h4 className="mb-4 text-[0.72rem] uppercase tracking-[0.14em] text-white/55">
+            <h4 className="mb-4 text-[0.72rem] font-bold uppercase tracking-[0.14em] text-accent">
               Contact
             </h4>
             <p className="mb-[9px] text-[0.92rem]">
@@ -56,50 +71,24 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="mb-4 text-[0.72rem] uppercase tracking-[0.14em] text-white/55">
-              Opening Hours
-            </h4>
-            <p className="mb-[9px] text-[0.92rem]">Monday – Friday 9am – 6pm</p>
-            <p className="mb-[9px] text-[0.92rem]">Saturday 10am – 2pm</p>
-            <p className="mb-[9px] text-[0.92rem]">Sunday Closed</p>
-          </div>
-
-          <div>
-            <h4 className="mb-4 text-[0.72rem] uppercase tracking-[0.14em] text-white/55">
+            <h4 className="mb-4 text-[0.72rem] font-bold uppercase tracking-[0.14em] text-accent">
               Explore
             </h4>
             <p className="mb-[9px] text-[0.92rem]">
-              <Link href="#work">Work That Matters</Link>
+              <Link href="#work">Work</Link>
             </p>
             <p className="mb-[9px] text-[0.92rem]">
-              <Link href="#how-we-help">How We Help</Link>
+              <Link href="#about">About</Link>
             </p>
             <p className="mb-[9px] text-[0.92rem]">
-              <Link href="#why">Why We Exist</Link>
-            </p>
-          </div>
-
-          <div>
-            <h4 className="mb-4 text-[0.72rem] uppercase tracking-[0.14em] text-white/55">
-              Social
-            </h4>
-            <p className="mb-[9px] text-[0.92rem]">
-              <Link href="#">Facebook</Link>
-            </p>
-            <p className="mb-[9px] text-[0.92rem]">
-              <Link href="#">Instagram</Link>
-            </p>
-            <p className="mb-[9px] text-[0.92rem]">
-              <Link href="#">Yelp</Link>
-            </p>
-            <p className="mb-[9px] text-[0.92rem]">
-              <Link href="#">Google Maps</Link>
+              <Link href="#contact">Contact</Link>
             </p>
           </div>
         </div>
 
-        <div className="mt-[54px] border-t border-white/[0.17] pt-5 text-[0.78rem] text-white/48">
-          © 2026 Paper Plane Architecture, PLLC. All rights reserved.
+        <div className="mt-[54px] flex items-center justify-between border-t border-white/[0.17] pt-5 text-[0.78rem] text-white/48">
+          <span>© 2026 Paper Plane Architecture, PLLC</span>
+          <span>All Rights Reserved</span>
         </div>
       </Container>
     </footer>
