@@ -13,7 +13,6 @@ const story = [
   {
     heading: "The Outcome",
     body: "A modern elementary school where multiple generations of construction now read as one cohesive campus—delivered on time, within budget, and ready to welcome students for the 2026 school year.",
-    outcome: "Complete Renovation",
   },
 ];
 
