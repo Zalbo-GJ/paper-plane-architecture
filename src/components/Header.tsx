@@ -13,7 +13,7 @@ export default function Header() {
             className="flex items-center gap-[14px] font-bold tracking-[-0.02em]"
           >
             <span aria-hidden="true" className="inline-block h-[28px] w-[69px]" />
-            <span>Paper Plane Architecture, PLLC</span>
+            <span>Paper Plane</span>
           </Link>
 
           <nav

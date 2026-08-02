@@ -23,7 +23,7 @@ export default function FeaturedProject() {
       <Container>
         <div className="mb-11 grid grid-cols-[0.9fr_1.1fr] items-end gap-[7vw] max900:grid-cols-1 max900:gap-6">
           <div>
-            <span className="text-[0.75rem] font-bold uppercase tracking-[0.11em] text-white/60">
+            <span className="text-[0.75rem] font-bold uppercase tracking-[0.11em] text-accent">
               Featured K-12 Work
             </span>
             <h2 className="m-0 mt-3 text-[clamp(2.8rem,6vw,4.5rem)] font-medium leading-[0.95] tracking-[-0.05em]">

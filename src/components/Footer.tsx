@@ -13,7 +13,7 @@ export default function Footer() {
               className="flex items-center gap-[14px] font-bold tracking-[-0.02em]"
             >
               <BrandMark />
-              <span>Paper Plane Architecture, PLLC</span>
+              <span>Paper Plane</span>
             </Link>
             <p className="mt-[14px] text-[0.92rem]">
               Architecture · Planning · Execution
