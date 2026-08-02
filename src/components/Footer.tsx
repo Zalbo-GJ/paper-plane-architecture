@@ -13,7 +13,7 @@ export default function Footer() {
               className="flex items-center gap-[14px] font-bold tracking-[-0.02em]"
             >
               <BrandMark />
-              <span>Paper Plane</span>
+              <span>Paper Plane Architecture, PLLC</span>
             </Link>
             <p className="mt-[14px] text-[0.92rem]">
               Architecture · Planning · Execution
@@ -27,14 +27,14 @@ export default function Footer() {
             <h4 className="mb-4 text-[0.72rem] font-bold uppercase tracking-[0.14em] text-accent">
               New York
             </h4>
-            <p className="mb-[2px] text-[0.92rem]">1270 Avenue of the Americas</p>
-            <p className="mb-[2px] text-[0.92rem] text-white/60">7th Floor</p>
-            <p className="mb-[14px] text-[0.92rem] text-white/60">
-              New York, NY 10020
-            </p>
+            <div className="min-h-[70px]">
+              <p className="mb-[2px] text-[0.92rem]">1270 Avenue of the Americas</p>
+              <p className="mb-[2px] text-[0.92rem] text-white/60">7th Floor</p>
+              <p className="text-[0.92rem] text-white/60">New York, NY 10020</p>
+            </div>
             <Link
               href="https://www.google.com/maps/search/?api=1&query=1270+Avenue+of+the+Americas+7th+Floor+New+York+NY+10020"
-              className="text-[0.72rem] uppercase tracking-[0.1em] text-white underline decoration-accent underline-offset-4"
+              className="mt-[14px] inline-block text-[0.72rem] uppercase tracking-[0.1em] text-white underline decoration-accent underline-offset-4"
             >
               View Map
             </Link>
@@ -44,13 +44,13 @@ export default function Footer() {
             <h4 className="mb-4 text-[0.72rem] font-bold uppercase tracking-[0.14em] text-accent">
               Brooklyn
             </h4>
-            <p className="mb-[2px] text-[0.92rem]">533 86th Street</p>
-            <p className="mb-[14px] text-[0.92rem] text-white/60">
-              Brooklyn, NY 11209
-            </p>
+            <div className="min-h-[70px]">
+              <p className="mb-[2px] text-[0.92rem]">533 86th Street</p>
+              <p className="text-[0.92rem] text-white/60">Brooklyn, NY 11209</p>
+            </div>
             <Link
               href="https://www.google.com/maps/search/?api=1&query=533+86th+Street+Brooklyn+NY+11209"
-              className="text-[0.72rem] uppercase tracking-[0.1em] text-white underline decoration-accent underline-offset-4"
+              className="mt-[14px] inline-block text-[0.72rem] uppercase tracking-[0.1em] text-white underline decoration-accent underline-offset-4"
             >
               View Map
             </Link>
@@ -76,6 +76,12 @@ export default function Footer() {
             </h4>
             <p className="mb-[9px] text-[0.92rem]">
               <Link href="#work">Work</Link>
+            </p>
+            <p className="mb-[9px] text-[0.92rem]">
+              <Link href="#sectors">Who We Serve</Link>
+            </p>
+            <p className="mb-[9px] text-[0.92rem]">
+              <Link href="#how-we-help">How We Help</Link>
             </p>
             <p className="mb-[9px] text-[0.92rem]">
               <Link href="#about">About</Link>
