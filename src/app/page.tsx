@@ -6,6 +6,7 @@ import Stats from "@/components/Stats";
 import WhoWeServe from "@/components/WhoWeServe";
 import Quote from "@/components/Quote";
 import Process from "@/components/Process";
+import Principal from "@/components/Principal";
 import ContactCta from "@/components/ContactCta";
 import Footer from "@/components/Footer";
 
@@ -21,6 +22,7 @@ export default function Home() {
         <Quote />
         <WhoWeServe />
         <Process />
+        <Principal />
         <ContactCta />
       </main>
       <Footer />

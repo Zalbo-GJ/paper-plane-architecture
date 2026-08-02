@@ -5,13 +5,8 @@ export default function Principal() {
     <section id="about" className="bg-ink py-[140px] text-white">
       <Container className="grid grid-cols-[0.9fr_1.1fr] items-center gap-[8vw] max900:grid-cols-1 max900:gap-12">
         <div className="relative aspect-[4/5] border border-white/20">
-          <span className="absolute left-[14px] top-[14px] z-[5] bg-accent px-[9px] py-[6px] text-[0.58rem] font-semibold uppercase tracking-[0.16em] text-white">
-            Replace before launch
-          </span>
           <div className="flex h-full items-center justify-center bg-[linear-gradient(135deg,#232323,#0f0f0f)] p-10 text-center text-[0.76rem] uppercase leading-[2] tracking-[0.1em] text-[#9a9a9a]">
-            Authentic principal photograph:
-            <br />
-            walking a site · reviewing plans · meeting a superintendent
+            Principal
           </div>
         </div>
 
