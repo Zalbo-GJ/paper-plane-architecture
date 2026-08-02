@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Statement from "@/components/Statement";
 import FeaturedProject from "@/components/FeaturedProject";
+import MoreWork from "@/components/MoreWork";
 import Stats from "@/components/Stats";
 import WhoWeServe from "@/components/WhoWeServe";
 import Quote from "@/components/Quote";
@@ -19,6 +20,7 @@ export default function Home() {
         <Stats />
         <Statement />
         <FeaturedProject />
+        <MoreWork />
         <Quote />
         <WhoWeServe />
         <Process />
