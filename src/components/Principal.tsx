@@ -4,13 +4,22 @@ export default function Principal() {
   return (
     <section id="about" className="bg-ink py-[140px] text-white">
       <Container className="grid grid-cols-[0.9fr_1.1fr] items-center gap-[8vw] max900:grid-cols-1 max900:gap-12">
-        <div className="flex aspect-[4/5] items-center justify-center border border-white/25 bg-[linear-gradient(135deg,#222,#0e0e0e)] p-10 text-center text-[0.8rem] uppercase leading-[1.9] tracking-[0.06em] text-white/55">
-          Authentic principal photograph: site visit, client meeting, or
-          completed school project.
+        <div className="relative aspect-[4/5] border border-white/20">
+          <span className="absolute left-[14px] top-[14px] z-[5] bg-accent px-[9px] py-[6px] text-[0.58rem] font-semibold uppercase tracking-[0.16em] text-white">
+            Replace before launch
+          </span>
+          <div className="flex h-full items-center justify-center bg-[linear-gradient(135deg,#232323,#0f0f0f)] p-10 text-center text-[0.76rem] uppercase leading-[2] tracking-[0.1em] text-[#9a9a9a]">
+            Authentic principal photograph:
+            <br />
+            walking a site · reviewing plans · meeting a superintendent
+          </div>
         </div>
 
         <div>
-          <h2 className="m-0 text-[clamp(2.6rem,5vw,4.5rem)] font-medium leading-[0.95] tracking-[-0.05em]">
+          <span className="text-[0.75rem] font-bold uppercase tracking-[0.11em] text-accent">
+            Principal-Led
+          </span>
+          <h2 className="m-0 mt-3 text-[clamp(2.6rem,4.8vw,4.4rem)] font-medium leading-[0.95] tracking-[-0.05em]">
             The architect you meet is the architect who stays with the project.
           </h2>
           <p className="mt-7 max-w-[650px] text-[1.14rem] leading-[1.75] text-white/80">
