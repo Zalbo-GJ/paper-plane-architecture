@@ -81,7 +81,7 @@ export default function Footer() {
               <Link href="#about">About</Link>
             </p>
             <p className="mb-[9px] text-[0.92rem]">
-              <Link href="#contact">Contact</Link>
+              <Link href="/contact">Contact</Link>
             </p>
           </div>
         </div>

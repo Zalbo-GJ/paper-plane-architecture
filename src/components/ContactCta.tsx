@@ -16,7 +16,7 @@ export default function ContactCta() {
         <p className="mx-auto my-[30px] max-w-[700px] text-[1.4rem]">
           Let&apos;s solve the next challenge together.
         </p>
-        <Button href="mailto:Info@PaperPlaneArchitecture.com" variant="light">
+        <Button href="/contact" variant="light">
           Start the Conversation
         </Button>
       </Container>

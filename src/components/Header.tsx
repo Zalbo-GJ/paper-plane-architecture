@@ -23,6 +23,7 @@ export default function Header() {
           <Link href="#impact">Communities</Link>
           <Link href="#how-we-help">How We Help</Link>
           <Link href="#why">Why We Exist</Link>
+          <Link href="/contact">Contact</Link>
         </nav>
 
         <button
