@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Container from "@/components/Container";
@@ -213,6 +214,22 @@ export default function HowWeHelpPage() {
               surprises that cost owners the most, once the building is
               underway.
             </p>
+          </Container>
+        </section>
+
+        {/* CTA */}
+        <section className="bg-ink py-[clamp(130px,20vh,230px)] text-center text-white">
+          <Container>
+            <h2 className="mx-auto max-w-[18ch] text-[clamp(2.8rem,7vw,6rem)] font-medium leading-[1]">
+              Every project begins with important decisions. Let&apos;s make
+              the first ones together.
+            </h2>
+            <Link
+              href="/contact"
+              className="mt-11 inline-block rounded-full border-[1.5px] border-white px-[34px] py-4 text-[0.82rem] font-bold uppercase tracking-[0.16em] transition-colors duration-300 hover:border-accent hover:bg-accent"
+            >
+              Start the Conversation
+            </Link>
           </Container>
         </section>
       </main>
