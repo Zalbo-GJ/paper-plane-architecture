@@ -21,8 +21,8 @@ export default function Home() {
         <Statement />
         <FeaturedProject />
         <MoreWork />
-        <Quote />
         <WhoWeServe />
+        <Quote />
         <Process />
         <Principal />
         <ContactCta />
