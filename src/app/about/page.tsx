@@ -89,6 +89,41 @@ export default function AboutPage() {
             </div>
           </Container>
         </section>
+
+        {/* TEAM */}
+        <section className="py-[clamp(90px,12vh,150px)]">
+          <Container>
+            <div className="mb-14 max-w-[60ch]">
+              <h2 className="m-0 text-[clamp(2.4rem,5vw,4.4rem)] font-medium leading-[0.95] tracking-[-0.05em]">
+                The team behind the work.
+              </h2>
+              <p className="mt-5 max-w-[56ch] text-[1.12rem] leading-[1.7] text-muted">
+                You work directly with the principal — supported by an
+                experienced team that carries projects through with the same
+                standard of care and coordination.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-3 gap-[34px] max900:grid-cols-2 max560:max-w-[360px] max560:grid-cols-1">
+              {[1, 2, 3].map((i) => (
+                <article key={i}>
+                  <div className="mb-[22px] flex aspect-[4/5] items-center justify-center bg-soft p-5 text-center text-[0.72rem] uppercase leading-[1.8] tracking-[0.08em] text-muted">
+                    Team member photo
+                  </div>
+                  <h3 className="text-[1.5rem] font-medium leading-none">
+                    [ Name ]
+                  </h3>
+                  <div className="my-3 text-[0.72rem] font-bold uppercase tracking-[0.14em] text-accent">
+                    [ Role / Title ]
+                  </div>
+                  <p className="text-[0.98rem] leading-[1.65] text-muted">
+                    [ One line on what they bring. ]
+                  </p>
+                </article>
+              ))}
+            </div>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
