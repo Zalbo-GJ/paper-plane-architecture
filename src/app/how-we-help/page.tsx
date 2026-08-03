@@ -148,6 +148,58 @@ export default function HowWeHelpPage() {
             ))}
           </Container>
         </div>
+
+        {/* PHASES */}
+        {phases.map((p, i) => (
+          <section
+            key={p.id}
+            id={p.id}
+            className={`py-[clamp(80px,11vh,130px)] ${
+              i !== 0 ? "border-t border-line" : ""
+            }`}
+          >
+            <Container className="grid grid-cols-[0.9fr_1.1fr] items-start gap-[7vw] max900:grid-cols-1 max900:gap-5">
+              <div>
+                <div className="mb-6 text-[clamp(3.4rem,7vw,6.5rem)] font-semibold leading-[0.8] text-transparent [-webkit-text-stroke:1.6px_#e30613]">
+                  {p.no}
+                </div>
+                <h2 className="text-[clamp(2.2rem,4.4vw,3.8rem)] font-medium leading-[1]">
+                  {p.title}
+                </h2>
+                <div className="mt-[26px] max-w-[44ch] border-l-[3px] border-accent pl-5 text-[1.05rem] italic leading-[1.6] text-muted max900:mb-[10px]">
+                  {p.worry}
+                </div>
+              </div>
+              <div>
+                <p className="mb-[30px] text-[clamp(1.15rem,1.7vw,1.4rem)] leading-[1.6]">
+                  {p.lead}
+                </p>
+                <div className="max-w-[56ch] text-[1.08rem] leading-[1.8] text-[#2c2a27]">
+                  {p.body.map((para, idx) => (
+                    <p key={idx} className={idx > 0 ? "mt-[18px]" : ""}>
+                      {para}
+                    </p>
+                  ))}
+                </div>
+                <div className="mt-[34px] border-t border-line pt-[26px]">
+                  <div className="mb-4 text-[0.7rem] font-bold uppercase tracking-[0.16em] text-muted">
+                    In this phase
+                  </div>
+                  <ul className="flex flex-wrap gap-x-[10px] gap-y-[9px]">
+                    {p.services.map((s) => (
+                      <li
+                        key={s}
+                        className="border border-line px-[15px] py-[9px] text-[0.92rem]"
+                      >
+                        {s}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </Container>
+          </section>
+        ))}
       </main>
       <Footer />
     </>
