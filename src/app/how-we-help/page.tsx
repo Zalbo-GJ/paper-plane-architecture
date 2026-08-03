@@ -200,6 +200,21 @@ export default function HowWeHelpPage() {
             </Container>
           </section>
         ))}
+
+        {/* DIFFERENTIATOR */}
+        <section className="bg-accent py-[clamp(100px,15vh,180px)] text-center text-white">
+          <Container>
+            <h2 className="mx-auto max-w-[22ch] text-[clamp(2.2rem,5vw,4.4rem)] font-medium leading-[1.08]">
+              Clients don&apos;t buy drawings. They buy fewer problems.
+            </h2>
+            <p className="mx-auto mt-[30px] max-w-[52ch] text-[1.15rem] leading-[1.7] text-white/90">
+              Construction documents thorough enough to reduce uncertainty
+              are also thorough enough to reduce change orders — the
+              surprises that cost owners the most, once the building is
+              underway.
+            </p>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
