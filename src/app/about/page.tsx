@@ -170,6 +170,46 @@ export default function AboutPage() {
             </div>
           </Container>
         </section>
+
+        {/* WHY PAPER PLANE */}
+        <section className="bg-soft py-[clamp(90px,12vh,150px)]">
+          <Container className="grid grid-cols-[0.8fr_1.2fr] items-start gap-[7vw] max900:grid-cols-1 max900:gap-8">
+            <h2 className="m-0 text-[clamp(2.4rem,5vw,4.4rem)] font-medium leading-[0.95] tracking-[-0.05em]">
+              Why
+              <br />
+              Paper Plane
+            </h2>
+            <div>
+              <p className="mb-[34px] text-[clamp(1.3rem,2vw,1.7rem)] font-medium leading-[1.45]">
+                We don&apos;t stop until we&apos;ve found the best solution to
+                the puzzle — the one that fits the budget, the site, and the
+                way the building will actually be built.
+              </p>
+              <p className="mb-[22px] max-w-[60ch] text-[1.1rem] leading-[1.8] text-[#2c2a27]">
+                Every project is a set of decisions: budget, schedule, codes,
+                funding, community, contractor, future growth. Our job is to
+                make sure the important ones are the right ones — before they
+                become expensive problems.
+              </p>
+              <p className="mb-[22px] max-w-[60ch] text-[1.1rem] leading-[1.8] text-[#2c2a27]">
+                That&apos;s why we invest the time up front to understand the
+                existing building, align the work with available funding, and
+                develop construction documents thorough enough to reduce
+                uncertainty once construction begins. When something goes
+                wrong on site, we lead the team to a solution that protects
+                the owner&apos;s time and budget.
+              </p>
+              <p className="max-w-[60ch] text-[1.1rem] leading-[1.8] text-[#2c2a27]">
+                Architecture is about more than designing buildings.
+                It&apos;s about helping people make confident decisions that
+                shape their communities for years to come. It&apos;s work
+                that rewards curiosity, research, and a willingness to stay
+                responsible for the outcome — that&apos;s the responsibility
+                we enjoy, and it&apos;s why we do this.
+              </p>
+            </div>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
