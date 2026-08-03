@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Container from "@/components/Container";
@@ -27,6 +28,15 @@ const timeline = [
     event:
       "Leading educational, commercial, religious, and institutional projects across multiple states",
   },
+];
+
+const credentials = [
+  { k: "Firm", v: "Paper Plane Architecture, PLLC" },
+  { k: "Principal", v: "Janiel Collaqi, AIA, NCARB" },
+  { k: "Founded", v: "2018" },
+  { k: "Principal experience", v: "17+ years" },
+  { k: "Licensed", v: "10+ states" },
+  { k: "Focus", v: "K-12 · Higher Ed · Religious · Commercial" },
 ];
 
 export default function AboutPage() {
@@ -207,6 +217,71 @@ export default function AboutPage() {
                 responsible for the outcome — that&apos;s the responsibility
                 we enjoy, and it&apos;s why we do this.
               </p>
+            </div>
+          </Container>
+        </section>
+
+        {/* CREDENTIALS + STUDIOS */}
+        <section className="py-[clamp(90px,12vh,150px)]">
+          <Container className="grid grid-cols-2 gap-[6vw] max900:grid-cols-1 max900:gap-[50px]">
+            <div>
+              <h2 className="m-0 mb-[26px] text-[clamp(2rem,3.4vw,3rem)] font-medium leading-[0.95] tracking-[-0.04em]">
+                Credentials &amp; Reach
+              </h2>
+              {credentials.map((row) => (
+                <div
+                  key={row.k}
+                  className="flex justify-between gap-5 border-t border-line py-4"
+                >
+                  <span className="text-[0.9rem] tracking-[0.02em] text-muted">
+                    {row.k}
+                  </span>
+                  <span className="text-right font-medium">{row.v}</span>
+                </div>
+              ))}
+              <p className="mt-[22px] text-[0.98rem] leading-[1.7] text-muted">
+                Deep familiarity with educational facilities, commercial
+                projects, New York City agency review, funding documentation,
+                and occupied-building renovations.
+              </p>
+            </div>
+
+            <div>
+              <h2 className="m-0 mb-[26px] text-[clamp(2rem,3.4vw,3rem)] font-medium leading-[0.95] tracking-[-0.04em]">
+                Studios
+              </h2>
+              <div className="mt-[26px]">
+                <h3 className="mb-[6px] text-[1.3rem] font-medium">
+                  New York
+                </h3>
+                <p className="leading-[1.6] text-muted">
+                  1270 Avenue of the Americas, 7th Floor
+                  <br />
+                  New York, NY 10020
+                </p>
+              </div>
+              <div className="mt-[26px]">
+                <h3 className="mb-[6px] text-[1.3rem] font-medium">
+                  Brooklyn
+                </h3>
+                <p className="leading-[1.6] text-muted">
+                  533 86th Street
+                  <br />
+                  Brooklyn, NY 11209
+                </p>
+              </div>
+              <div className="mt-[26px]">
+                <h3 className="mb-[6px] text-[1.3rem] font-medium">
+                  Contact
+                </h3>
+                <p className="leading-[1.6] text-muted">
+                  <Link href="mailto:Info@PaperPlaneArchitecture.com">
+                    Info@PaperPlaneArchitecture.com
+                  </Link>
+                  <br />
+                  347-652-0117
+                </p>
+              </div>
             </div>
           </Container>
         </section>
