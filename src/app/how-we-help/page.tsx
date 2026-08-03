@@ -9,6 +9,83 @@ export const metadata: Metadata = {
     "Paper Plane helps owners make confident decisions before construction begins — reducing uncertainty from planning through final completion.",
 };
 
+const phases = [
+  {
+    id: "define",
+    no: "01",
+    navLabel: "Define",
+    title: "Define the Project",
+    worry: "“We’re not even sure we’re asking the right questions yet.”",
+    lead: "Before anything is drawn, we make sure the right questions are answered first.",
+    body: [
+      "We work to understand the mission the building serves, the people who use it, the condition of what already exists, the funding available, the schedule that can’t move, and the approvals ahead. For a school, that means the educational program and the public accountability behind every dollar. For a congregation, the ministry and the way it wants to grow.",
+      "Defining the project honestly at the start is what keeps a budget from being set before anyone understands the building.",
+    ],
+    services: [
+      "Existing-building evaluations",
+      "Feasibility studies",
+      "Needs & program assessment",
+      "Funding & budget alignment",
+    ],
+  },
+  {
+    id: "plan",
+    no: "02",
+    navLabel: "Plan",
+    title: "Plan Before Designing",
+    worry: "“How do we know this fits our budget before we spend on design?”",
+    lead: "We test the decisions that carry the most risk while they’re still cheap to change.",
+    body: [
+      "Options, phasing, scope, and budget get pressure-tested before significant money is committed to design — including the realities of building around an occupied, operating facility. This is where we match what the owner needs against what the budget and the site can actually support, so the project that moves forward is the one that can be built.",
+      "Planning before designing is how a scope stops growing after the money is already spent.",
+    ],
+    services: [
+      "Master planning",
+      "Options & phasing studies",
+      "Constructability review",
+      "Budget & scope alignment",
+    ],
+  },
+  {
+    id: "approvals",
+    no: "03",
+    navLabel: "Approvals",
+    title: "Navigate Approvals",
+    worry: "“The approval process is where projects fall behind.”",
+    lead: "We organize the approvals and documentation before they can affect the schedule.",
+    body: [
+      "Code, agency review, education-facilities requirements, funding documentation, and bidding all get coordinated deliberately rather than reactively. New York institutional projects in particular carry layers of review and funding documentation that a project has to move through in the right order — and we help owners organize those decisions early, before they become schedule problems.",
+      "This is the phase where the approval no one saw coming stops being a surprise.",
+    ],
+    services: [
+      "Agency review coordination",
+      "Code & life-safety",
+      "Funding documentation",
+      "Construction documents",
+      "Bidding",
+    ],
+  },
+  {
+    id: "construction",
+    no: "04",
+    navLabel: "Construction",
+    title: "Stay Through Construction",
+    worry: "“Will the architect still be there when problems come up on site?”",
+    lead: "The principal who planned the project stays accountable through the build.",
+    body: [
+      "We remain involved through submittals, questions, site observations, changes, and closeout — and when something does go wrong on site, we lead the team to a solution that protects the owner’s time and budget rather than leaving them to absorb it. The person who understood the project at the start is the same person answering the phone when it matters most.",
+      "This is the promise the whole process is built to keep: from the first meeting to final completion.",
+    ],
+    services: [
+      "Construction administration",
+      "Submittals & RFIs",
+      "Site observation",
+      "Change management",
+      "Closeout",
+    ],
+  },
+];
+
 export default function HowWeHelpPage() {
   return (
     <>
@@ -56,6 +133,21 @@ export default function HowWeHelpPage() {
             </div>
           </Container>
         </section>
+
+        {/* STICKY PHASE NAV (offset for the fixed 92px header) */}
+        <div className="sticky top-[92px] z-30 border-y border-line bg-paper/90 backdrop-blur-md">
+          <Container className="flex gap-1.5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            {phases.map((p) => (
+              <a
+                key={p.id}
+                href={`#${p.id}`}
+                className="whitespace-nowrap border-b-2 border-transparent px-5 pb-[17px] pt-[19px] text-[0.72rem] font-bold uppercase tracking-[0.13em] text-muted transition-colors duration-300 hover:border-accent hover:text-accent"
+              >
+                {p.no} · {p.navLabel}
+              </a>
+            ))}
+          </Container>
+        </div>
       </main>
       <Footer />
     </>
