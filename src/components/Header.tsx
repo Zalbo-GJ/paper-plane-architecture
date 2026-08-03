@@ -20,10 +20,10 @@ export default function Header() {
             aria-label="Primary navigation"
             className="flex gap-[30px] text-[0.78rem] font-bold uppercase tracking-[0.12em] max900:hidden"
           >
-            <Link href="#work">Work That Matters</Link>
-            <Link href="#impact">Communities</Link>
-            <Link href="#how-we-help">How We Help</Link>
-            <Link href="#why">Why We Exist</Link>
+            <Link href="/#work">Work</Link>
+            <Link href="/#sectors">Who We Serve</Link>
+            <Link href="/how-we-help">How We Help</Link>
+            <Link href="/about">About</Link>
             <Link href="/contact">Contact</Link>
           </nav>
 
