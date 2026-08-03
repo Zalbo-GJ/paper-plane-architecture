@@ -31,6 +31,64 @@ export default function AboutPage() {
             </p>
           </Container>
         </section>
+
+        {/* PRINCIPAL */}
+        <section className="bg-ink py-[clamp(90px,12vh,150px)] text-white">
+          <Container className="grid grid-cols-[0.95fr_1.05fr] items-center gap-[7vw] max900:grid-cols-1 max900:gap-11">
+            <div className="flex aspect-[4/5] items-center justify-center border border-white/20 bg-[linear-gradient(135deg,#232323,#0f0f0f)] p-10 text-center text-[0.76rem] uppercase leading-[2] tracking-[0.1em] text-[#9a9a9a]">
+              Photo
+            </div>
+
+            <div>
+              <span className="text-[0.75rem] font-bold uppercase tracking-[0.11em] text-accent">
+                Meet the Architect
+              </span>
+              <h2 className="mt-[18px] text-[clamp(2.2rem,4vw,3.6rem)] font-medium leading-[1.04] tracking-[-0.04em]">
+                Janiel Collaqi
+              </h2>
+              <div className="mt-[14px] text-[0.95rem] uppercase tracking-[0.06em] text-white/60">
+                Principal &amp; Founder · AIA, NCARB{" "}
+                <span className="normal-case tracking-normal text-white/45">
+                  (pronounced &quot;Yannis&quot;)
+                </span>
+              </div>
+              <p className="mt-7 max-w-[56ch] text-[1.12rem] leading-[1.8] text-white/80">
+                Janiel Collaqi began his architectural career in 2008 as a
+                summer intern before joining M3A Architecture full-time in
+                2009. Over the next eight years he helped lead educational,
+                commercial, religious, and institutional projects, becoming a
+                licensed architect in 2017. He then moved to New York City and
+                founded Paper Plane Architecture in 2018 with a simple belief:
+                the architect who understands a project best should remain
+                accountable for its success — from the first conversation
+                through construction.
+              </p>
+              <p className="mt-[34px] max-w-[40ch] border-t border-white/20 pt-[30px] text-[clamp(1.4rem,2.2vw,1.9rem)] font-medium leading-[1.35]">
+                &quot;I love solving the puzzle behind every project.
+                That&apos;s why I started Paper Plane Architecture.&quot;
+              </p>
+
+              <div className="mt-10 grid max-w-[520px] grid-cols-2 gap-[34px] border-t border-white/20 pt-7">
+                <div>
+                  <strong className="block text-[clamp(1.9rem,3vw,2.5rem)] font-medium leading-none">
+                    17+
+                  </strong>
+                  <span className="mt-[10px] block text-[0.84rem] leading-[1.5] text-white/60">
+                    Years of Professional Experience
+                  </span>
+                </div>
+                <div>
+                  <strong className="block text-[clamp(1.9rem,3vw,2.5rem)] font-medium leading-none">
+                    2018
+                  </strong>
+                  <span className="mt-[10px] block text-[0.84rem] leading-[1.5] text-white/60">
+                    Paper Plane Architecture Founded
+                  </span>
+                </div>
+              </div>
+            </div>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
