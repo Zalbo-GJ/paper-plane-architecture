@@ -9,6 +9,26 @@ export const metadata: Metadata = {
     "Paper Plane Architecture is a principal-led practice — the architect you meet is the architect who stays with your project from first meeting to final completion.",
 };
 
+const timeline = [
+  {
+    year: "Louisiana Tech",
+    event: "Bachelor of Science in Architecture — Louisiana Tech University",
+  },
+  { year: "2008", event: "Summer internship — first steps in professional practice" },
+  { year: "2009", event: "Joined M3A Architecture full-time" },
+  { year: "2017", event: "Became a licensed architect" },
+  {
+    year: "2018",
+    event: "Moved to New York City and founded Paper Plane Architecture",
+  },
+  { year: "2021", event: "Earned NCARB certification" },
+  {
+    year: "Today",
+    event:
+      "Leading educational, commercial, religious, and institutional projects across multiple states",
+  },
+];
+
 export default function AboutPage() {
   return (
     <>
@@ -120,6 +140,32 @@ export default function AboutPage() {
                     [ One line on what they bring. ]
                   </p>
                 </article>
+              ))}
+            </div>
+          </Container>
+        </section>
+
+        {/* TIMELINE */}
+        <section className="border-t border-line py-[clamp(90px,12vh,150px)]">
+          <Container>
+            <h2 className="m-0 mb-[clamp(50px,7vh,80px)] text-[clamp(2.2rem,4.4vw,3.6rem)] font-medium leading-[0.95] tracking-[-0.05em]">
+              The short version.
+            </h2>
+            <div>
+              {timeline.map((row, i) => (
+                <div
+                  key={row.year}
+                  className={`grid grid-cols-[200px_1fr] items-baseline gap-[5vw] border-t border-line py-7 max560:grid-cols-1 max560:gap-[6px] max560:py-[22px] ${
+                    i === timeline.length - 1 ? "border-b" : ""
+                  }`}
+                >
+                  <div className="text-[clamp(1.8rem,3vw,2.6rem)] font-medium leading-none tracking-[-0.03em] text-accent">
+                    {row.year}
+                  </div>
+                  <div className="text-[1.15rem] leading-[1.5] text-[#2c2a27]">
+                    {row.event}
+                  </div>
+                </div>
               ))}
             </div>
           </Container>
