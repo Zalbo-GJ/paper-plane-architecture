@@ -12,7 +12,7 @@ export default function Header() {
             aria-label="Paper Plane Architecture home"
             className="flex items-center gap-[14px] font-bold tracking-[-0.02em]"
           >
-            <span aria-hidden="true" className="inline-block h-[28px] w-[69px]" />
+            <span aria-hidden="true" className="inline-block h-[38px] w-[89px]" />
             <span>Paper Plane</span>
           </Link>
 
@@ -43,9 +43,12 @@ export default function Header() {
           <Link
             href="#"
             aria-label="Paper Plane Architecture home"
-            className="pointer-events-auto flex items-center"
+            className="pointer-events-auto flex items-center gap-[14px] font-bold tracking-[-0.02em]"
           >
-            <BrandMark />
+            <BrandMark heightClass="h-[38px]" />
+            <span aria-hidden="true" className="invisible">
+              Paper Plane
+            </span>
           </Link>
         </Container>
       </div>

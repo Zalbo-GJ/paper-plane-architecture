@@ -10,7 +10,7 @@ export default function Footer() {
           <div>
             <Link
               href="#"
-              className="flex items-center gap-[14px] font-bold tracking-[-0.02em]"
+              className="flex flex-col items-start gap-[10px] font-bold tracking-[-0.02em]"
             >
               <BrandMark />
               <span>Paper Plane Architecture, PLLC</span>
