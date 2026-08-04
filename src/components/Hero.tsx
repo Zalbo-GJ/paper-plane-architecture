@@ -2,7 +2,7 @@ import Container from "./Container";
 
 export default function Hero() {
   return (
-    <section className="relative flex min-h-[100svh] items-end bg-[linear-gradient(180deg,rgba(0,0,0,0.25),rgba(0,0,0,0.65)),url('/8.jpg')] bg-cover bg-center bg-no-repeat text-white">
+    <section className="relative flex min-h-[100svh] items-end bg-[linear-gradient(180deg,rgba(0,0,0,0.25),rgba(0,0,0,0.65)),url('/hero.jpg')] bg-cover bg-center bg-no-repeat text-white">
       <Container className="relative z-[2] pb-[76px] pt-[170px] max560:pb-[38px]">
         <h1 className="m-0 max-w-[1120px] text-[clamp(4rem,9.5vw,10rem)] font-medium leading-[0.84] tracking-[-0.075em] max560:text-[3.8rem]">
           Confidence.
