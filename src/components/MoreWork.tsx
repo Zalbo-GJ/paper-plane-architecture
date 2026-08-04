@@ -17,14 +17,14 @@ const moreWork: WorkItem[] = [
     sector: "K-12 Athletics",
     description:
       "New construction serving students, coaches, and community athletics.",
-    image: "/1.jpg",
+    image: "/work2.jpeg",
   },
   {
     slug: "dutchess-community-college",
     title: "Dutchess Community College",
     sector: "Higher Education",
     description: "Academic planning and workforce-training expansion.",
-    image: "/park.jpeg",
+    image: "/work1.jpeg",
   },
 ];
 

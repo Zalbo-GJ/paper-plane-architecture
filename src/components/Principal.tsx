@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Container from "./Container";
 
 export default function Principal() {
@@ -8,6 +9,12 @@ export default function Principal() {
           <div className="flex h-full items-center justify-center bg-[linear-gradient(135deg,#232323,#0f0f0f)] p-10 text-center text-[0.76rem] uppercase leading-[2] tracking-[0.1em] text-[#9a9a9a]">
             Principal
           </div>
+          <Image
+            src="/yanni.jpg"
+            alt="Principal"
+            fill
+            className="object-cover"
+          />
         </div>
 
         <div>
