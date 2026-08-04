@@ -13,7 +13,8 @@ export default {
         soft: "#e9e4da",
       },
       fontFamily: {
-        sans: ["Arial", "Helvetica", "sans-serif"],
+        sans: ["var(--font-body)", "Arial", "Helvetica", "sans-serif"],
+        display: ["var(--font-display)", "var(--font-body)", "sans-serif"],
       },
       maxWidth: {
         site: "1440px",
