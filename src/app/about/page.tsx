@@ -43,7 +43,7 @@ export default function AboutPage() {
               <span className="text-[0.75rem] font-bold uppercase tracking-[0.11em] text-accent">
                 Meet the Architect
               </span>
-              <h2 className="mt-[18px] text-[clamp(2.2rem,4vw,3.6rem)] font-medium leading-[1.04] tracking-[-0.04em]">
+              <h2 className="mt-[18px] font-display text-[clamp(2.2rem,4vw,3.6rem)] font-medium leading-[1.04] tracking-[-0.04em]">
                 Janiel Collaqi
               </h2>
               <div className="mt-[14px] text-[0.95rem] uppercase tracking-[0.06em] text-white/60">
