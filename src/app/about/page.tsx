@@ -184,7 +184,7 @@ export default function AboutPage() {
         {/* WHY PAPER PLANE */}
         <section className="bg-soft py-[clamp(90px,12vh,150px)]">
           <Container className="grid grid-cols-[0.8fr_1.2fr] items-start gap-[7vw] max900:grid-cols-1 max900:gap-8">
-            <h2 className="m-0 text-[clamp(2.4rem,5vw,4.4rem)] font-medium leading-[0.95] tracking-[-0.05em]">
+            <h2 className="m-0 font-display text-[clamp(2.4rem,5vw,4.4rem)] font-medium leading-[0.95] tracking-[-0.05em]">
               Why
               <br />
               Paper Plane
