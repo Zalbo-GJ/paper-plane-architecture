@@ -70,7 +70,7 @@ export default function AboutPage() {
 
               <div className="mt-10 grid max-w-[520px] grid-cols-2 gap-[34px] border-t border-white/20 pt-7">
                 <div>
-                  <strong className="block text-[clamp(1.9rem,3vw,2.5rem)] font-medium leading-none">
+                  <strong className="block font-display text-[clamp(1.9rem,3vw,2.5rem)] font-medium leading-none">
                     17+
                   </strong>
                   <span className="mt-[10px] block text-[0.84rem] leading-[1.5] text-white/60">
@@ -78,7 +78,7 @@ export default function AboutPage() {
                   </span>
                 </div>
                 <div>
-                  <strong className="block text-[clamp(1.9rem,3vw,2.5rem)] font-medium leading-none">
+                  <strong className="block font-display text-[clamp(1.9rem,3vw,2.5rem)] font-medium leading-none">
                     2018
                   </strong>
                   <span className="mt-[10px] block text-[0.84rem] leading-[1.5] text-white/60">
