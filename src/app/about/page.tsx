@@ -20,7 +20,7 @@ export default function AboutPage() {
             <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
               About
             </span>
-            <h1 className="mt-[26px] max-w-[15ch] text-[clamp(3rem,8vw,7rem)] font-medium leading-[0.94] tracking-[-0.03em]">
+            <h1 className="mt-[26px] max-w-[15ch] font-display text-[clamp(3rem,8vw,7rem)] font-medium leading-[0.94] tracking-[-0.03em]">
               A principal-led practice, built on decisions made well.
             </h1>
             <p className="mt-[34px] max-w-[60ch] text-[clamp(1.15rem,1.7vw,1.5rem)] leading-[1.6] text-[#2c2a27]">
