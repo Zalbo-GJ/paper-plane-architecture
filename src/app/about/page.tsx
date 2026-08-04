@@ -158,7 +158,7 @@ export default function AboutPage() {
         {/* TIMELINE */}
         <section className="border-t border-line py-[clamp(90px,12vh,150px)]">
           <Container>
-            <h2 className="m-0 mb-[clamp(50px,7vh,80px)] text-[clamp(2.2rem,4.4vw,3.6rem)] font-medium leading-[0.95] tracking-[-0.05em]">
+            <h2 className="m-0 mb-[clamp(50px,7vh,80px)] font-display text-[clamp(2.2rem,4.4vw,3.6rem)] font-medium leading-[0.95] tracking-[-0.05em]">
               The short version.
             </h2>
             <div>
@@ -169,7 +169,7 @@ export default function AboutPage() {
                     i === timeline.length - 1 ? "border-b" : ""
                   }`}
                 >
-                  <div className="text-[clamp(1.8rem,3vw,2.6rem)] font-medium leading-none tracking-[-0.03em] text-accent">
+                  <div className="font-display text-[clamp(1.8rem,3vw,2.6rem)] font-medium leading-none tracking-[-0.03em] text-accent">
                     {row.year}
                   </div>
                   <div className="text-[1.15rem] leading-[1.5] text-[#2c2a27]">
