@@ -40,7 +40,7 @@ export default function FeaturedProject() {
 
         <div className="relative h-[64vh] w-full overflow-hidden">
           <Image
-            src="/25.jpg"
+            src="/park-view.jpeg"
             alt="Park View School exterior"
             fill
             sizes="60vw"
