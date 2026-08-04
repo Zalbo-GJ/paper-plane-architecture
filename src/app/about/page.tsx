@@ -94,7 +94,7 @@ export default function AboutPage() {
         <section className="py-[clamp(90px,12vh,150px)]">
           <Container>
             <div className="mb-14 max-w-[60ch]">
-              <h2 className="m-0 text-[clamp(2.4rem,5vw,4.4rem)] font-medium leading-[0.95] tracking-[-0.05em]">
+              <h2 className="m-0 font-display text-[clamp(2.4rem,5vw,4.4rem)] font-medium leading-[0.95] tracking-[-0.05em]">
                 The team behind the work.
               </h2>
               <p className="mt-5 max-w-[56ch] text-[1.12rem] leading-[1.7] text-muted">
@@ -110,7 +110,7 @@ export default function AboutPage() {
                   <div className="mb-[22px] flex aspect-[4/5] items-center justify-center bg-soft p-5 text-center text-[0.72rem] uppercase leading-[1.8] tracking-[0.08em] text-muted">
                     Team member photo
                   </div>
-                  <h3 className="text-[1.5rem] font-medium leading-none">
+                  <h3 className="font-display text-[1.5rem] font-medium leading-none">
                     [ Name ]
                   </h3>
                   <div className="my-3 text-[0.72rem] font-bold uppercase tracking-[0.14em] text-accent">
