@@ -225,7 +225,7 @@ export default function AboutPage() {
         <section className="py-[clamp(90px,12vh,150px)]">
           <Container className="grid grid-cols-2 gap-[6vw] max900:grid-cols-1 max900:gap-[50px]">
             <div>
-              <h2 className="m-0 mb-[26px] text-[clamp(2rem,3.4vw,3rem)] font-medium leading-[0.95] tracking-[-0.04em]">
+              <h2 className="m-0 mb-[26px] font-display text-[clamp(2rem,3.4vw,3rem)] font-medium leading-[0.95] tracking-[-0.04em]">
                 Credentials &amp; Reach
               </h2>
               {credentials.map((row) => (
@@ -247,11 +247,11 @@ export default function AboutPage() {
             </div>
 
             <div>
-              <h2 className="m-0 mb-[26px] text-[clamp(2rem,3.4vw,3rem)] font-medium leading-[0.95] tracking-[-0.04em]">
+              <h2 className="m-0 mb-[26px] font-display text-[clamp(2rem,3.4vw,3rem)] font-medium leading-[0.95] tracking-[-0.04em]">
                 Studios
               </h2>
               <div className="mt-[26px]">
-                <h3 className="mb-[6px] text-[1.3rem] font-medium">
+                <h3 className="mb-[6px] font-display text-[1.3rem] font-medium">
                   New York
                 </h3>
                 <p className="leading-[1.6] text-muted">
@@ -261,7 +261,7 @@ export default function AboutPage() {
                 </p>
               </div>
               <div className="mt-[26px]">
-                <h3 className="mb-[6px] text-[1.3rem] font-medium">
+                <h3 className="mb-[6px] font-display text-[1.3rem] font-medium">
                   Brooklyn
                 </h3>
                 <p className="leading-[1.6] text-muted">
@@ -271,7 +271,7 @@ export default function AboutPage() {
                 </p>
               </div>
               <div className="mt-[26px]">
-                <h3 className="mb-[6px] text-[1.3rem] font-medium">
+                <h3 className="mb-[6px] font-display text-[1.3rem] font-medium">
                   Contact
                 </h3>
                 <p className="leading-[1.6] text-muted">
