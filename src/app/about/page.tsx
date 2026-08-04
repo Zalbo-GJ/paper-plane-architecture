@@ -290,7 +290,7 @@ export default function AboutPage() {
         {/* CTA */}
         <section className="bg-ink py-[clamp(130px,20vh,230px)] text-center text-white">
           <Container>
-            <h2 className="mx-auto max-w-[18ch] text-[clamp(2.8rem,7vw,6rem)] font-medium leading-[1] tracking-[-0.04em]">
+            <h2 className="mx-auto max-w-[18ch] font-display text-[clamp(2.8rem,7vw,6rem)] font-medium leading-[1] tracking-[-0.04em]">
               Every project begins with important decisions. Let&apos;s make
               the first ones together.
             </h2>
