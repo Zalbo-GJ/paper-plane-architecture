@@ -28,7 +28,7 @@ export default function Header() {
       <header className="fixed inset-x-0 top-0 z-40 w-full text-white mix-blend-difference">
         <Container className="flex min-h-[92px] items-center justify-between">
           <Link
-            href="#"
+            href="/"
             aria-label="Paper Plane Architecture home"
             className="flex items-center gap-[14px] font-bold tracking-[-0.02em]"
           >
@@ -81,7 +81,7 @@ export default function Header() {
       <div className="pointer-events-none fixed inset-x-0 top-0 z-50 flex min-h-[92px] w-full items-center">
         <Container className="flex items-center">
           <Link
-            href="#"
+            href="/"
             aria-label="Paper Plane Architecture home"
             className="pointer-events-auto flex items-center gap-[14px] font-bold tracking-[-0.02em]"
           >
