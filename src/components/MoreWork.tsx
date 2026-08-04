@@ -24,7 +24,7 @@ const moreWork: WorkItem[] = [
     title: "Dutchess Community College",
     sector: "Higher Education",
     description: "Academic planning and workforce-training expansion.",
-    image: "/6.jpg",
+    image: "/park.jpeg",
   },
 ];
 
