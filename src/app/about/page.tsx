@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -65,8 +66,8 @@ export default function AboutPage() {
         {/* PRINCIPAL */}
         <section className="bg-ink py-[clamp(90px,12vh,150px)] text-white">
           <Container className="grid grid-cols-[0.95fr_1.05fr] items-center gap-[7vw] max900:grid-cols-1 max900:gap-11">
-            <div className="flex aspect-[4/5] items-center justify-center border border-white/20 bg-[linear-gradient(135deg,#232323,#0f0f0f)] p-10 text-center text-[0.76rem] uppercase leading-[2] tracking-[0.1em] text-[#9a9a9a]">
-              Photo
+            <div className="relative aspect-[4/5] border border-white/20">
+              <Image src="/yanni.jpg" alt="Janiel Collaqi" fill className="object-cover" />
             </div>
 
             <div>
