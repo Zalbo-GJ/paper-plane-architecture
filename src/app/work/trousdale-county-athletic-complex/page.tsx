@@ -414,6 +414,49 @@ export default function TrousdaleCaseStudyPage() {
             </p>
           </Container>
         </section>
+
+        {/* GALLERY */}
+        <section className="py-[clamp(90px,12vh,150px)]">
+          <Container>
+            <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+              Project Photography
+            </span>
+            <h2 className="mb-[42px] mt-[18px] text-[clamp(2.3rem,4vw,3.4rem)] font-medium">
+              From daylight operations to Friday-night identity.
+            </h2>
+            <div className="grid grid-cols-[1.2fr_0.8fr] gap-4 max900:grid-cols-1">
+              <div className="relative h-[clamp(380px,58vh,636px)]">
+                <Image
+                  src={`${IMG}/gallery-sunset.jpg`}
+                  alt="Trousdale County Athletic Complex at sunset"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 60vw"
+                  className="object-cover"
+                />
+              </div>
+              <div className="grid gap-4">
+                <div className="relative min-h-[310px]">
+                  <Image
+                    src={`${IMG}/gallery-aerial.jpg`}
+                    alt="Aerial view of the athletic complex and parking"
+                    fill
+                    sizes="(max-width: 900px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
+                <div className="relative min-h-[310px]">
+                  <Image
+                    src={`${IMG}/gallery-mascot-close.jpg`}
+                    alt="Close view of the illuminated Yellow Jackets mascot"
+                    fill
+                    sizes="(max-width: 900px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
+              </div>
+            </div>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
