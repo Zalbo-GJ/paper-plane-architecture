@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Container from "@/components/Container";
+import WorkGrid from "@/components/WorkGrid";
 
 export const metadata: Metadata = {
   title: "Work — Paper Plane Architecture",
@@ -31,6 +32,8 @@ export default function WorkPage() {
             </p>
           </Container>
         </section>
+
+        <WorkGrid />
       </main>
       <Footer />
     </>
