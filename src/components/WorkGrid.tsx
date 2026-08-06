@@ -161,6 +161,31 @@ const projects: WorkProject[] = [
     status: "Built",
     placeholder: "Mount Sinai, 104 Delancey — real image",
   },
+  {
+    slug: "mta-bus-operators-facility",
+    sector: "public-sector",
+    caption: "Public Sector · Transit",
+    title: "MTA — Bus Operators' Facility",
+    status: "Built",
+    featured: true,
+    placeholder: "MTA Bus Operators' Facility — real photograph",
+  },
+  {
+    slug: "dmv-customer-area",
+    sector: "public-sector",
+    caption: "Public Sector · Jamaica, Queens",
+    title: "DMV — Customer Area Renovation",
+    status: "In Progress",
+    placeholder: "DMV Customer Area — real image",
+  },
+  {
+    slug: "tn-government-feasibility",
+    sector: "public-sector",
+    caption: "Public Sector · Tennessee",
+    title: "Government Feasibility Study",
+    status: "Feasibility",
+    placeholder: "Feasibility study",
+  },
 ];
 
 function StatusBadge({ status }: { status: Status }) {
