@@ -51,6 +51,33 @@ const principles = [
   },
 ];
 
+const experience = [
+  {
+    title: "Connection to the Field",
+    body: "Oversized glazed doors extend training activity toward the field and bring daylight into the building’s central space.",
+    image: `${IMG}/exp-weight-room-field.jpg`,
+    alt: "Weight room opening toward the athletic field",
+  },
+  {
+    title: "Team Preparation",
+    body: "Locker environments support daily routines while reinforcing school colors, pride, and a shared sense of belonging.",
+    image: `${IMG}/exp-locker-room-purple.jpg`,
+    alt: "Purple team locker room",
+  },
+  {
+    title: "Operational Support",
+    body: "Dedicated equipment and uniform storage keeps the athletic program organized and ready for a demanding season.",
+    image: `${IMG}/exp-storage.jpg`,
+    alt: "Uniform and equipment storage",
+  },
+  {
+    title: "Program History",
+    body: "The trophy hall makes team achievement visible and connects current students to the legacy they inherit.",
+    image: `${IMG}/exp-trophy-hall.jpg`,
+    alt: "Trophy hall with school branding",
+  },
+];
+
 export default function TrousdaleCaseStudyPage() {
   return (
     <>
@@ -277,6 +304,44 @@ export default function TrousdaleCaseStudyPage() {
                 sizes="(max-width: 900px) 100vw, 55vw"
                 className="h-auto w-full object-contain"
               />
+            </div>
+          </Container>
+        </section>
+
+        {/* EXPERIENCE */}
+        <section className="py-[clamp(100px,14vh,170px)]">
+          <Container>
+            <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+              The Student-Athlete Experience
+            </span>
+            <h2 className="mb-[55px] mt-[18px] max-w-[14ch] text-[clamp(2.7rem,5vw,4.8rem)] font-medium leading-[0.95]">
+              Training, preparation, history, and team identity under one
+              roof.
+            </h2>
+            <div className="grid grid-cols-2 gap-4 max900:grid-cols-1">
+              {experience.map((item) => (
+                <article
+                  key={item.title}
+                  className="group relative min-h-[560px] overflow-hidden bg-[#111] text-white max900:min-h-[440px]"
+                >
+                  <Image
+                    src={item.image}
+                    alt={item.alt}
+                    fill
+                    sizes="(max-width: 900px) 100vw, 50vw"
+                    className="scale-[1.02] object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.07]"
+                  />
+                  <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_42%,rgba(0,0,0,.82))]" />
+                  <div className="absolute inset-x-[28px] bottom-[28px] z-[2]">
+                    <h3 className="text-[clamp(1.8rem,3vw,2.8rem)] leading-none">
+                      {item.title}
+                    </h3>
+                    <p className="mt-[10px] max-w-[42ch] text-[0.95rem] leading-[1.5] text-[#ddd]">
+                      {item.body}
+                    </p>
+                  </div>
+                </article>
+              ))}
             </div>
           </Container>
         </section>
