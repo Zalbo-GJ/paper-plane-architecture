@@ -42,7 +42,34 @@ const filters: { key: "featured" | "all" | Sector; label: string }[] = [
   { key: "public-sector", label: "Public Sector" },
 ];
 
-const projects: WorkProject[] = [];
+const projects: WorkProject[] = [
+  {
+    slug: "park-view-school",
+    sector: "k12",
+    caption: "K–12 · Complete Renovation",
+    title: "Park View School",
+    status: "Built",
+    featured: true,
+    placeholder: "Park View School — real image",
+  },
+  {
+    slug: "trousdale-county-athletic-complex",
+    sector: "k12",
+    caption: "K–12 · Athletics",
+    title: "Trousdale County Athletic Complex",
+    status: "Built",
+    image: "/work/trousdale-county-athletic-complex/fullbleed-entrance.jpg",
+    placeholder: "Trousdale County Athletic Complex — real image",
+  },
+  {
+    slug: "morgan-county-tennis",
+    sector: "k12",
+    caption: "K–12 · Athletics · Campus",
+    title: "Morgan County Tennis Complex",
+    status: "Built",
+    placeholder: "Morgan County Tennis Complex — real image",
+  },
+];
 
 function StatusBadge({ status }: { status: Status }) {
   return (
