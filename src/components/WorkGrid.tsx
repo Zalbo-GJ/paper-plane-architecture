@@ -13,22 +13,13 @@ type Sector =
   | "healthcare"
   | "public-sector";
 
-type Status =
-  | "Built"
-  | "Under Construction"
-  | "In Design"
-  | "Feasibility"
-  | "In Progress";
-
 type WorkProject = {
   slug: string;
   sector: Sector;
   caption: string;
   title: string;
-  status: Status;
   featured?: boolean;
   image?: string;
-  placeholder: string;
 };
 
 const filters: { key: "featured" | "all" | Sector; label: string }[] = [
@@ -48,157 +39,111 @@ const projects: WorkProject[] = [
     sector: "k12",
     caption: "K–12 · Complete Renovation",
     title: "Park View School",
-    status: "Built",
     featured: true,
-    placeholder: "Park View School — real image",
   },
   {
     slug: "trousdale-county-athletic-complex",
     sector: "k12",
     caption: "K–12 · Athletics",
     title: "Trousdale County Athletic Complex",
-    status: "Built",
     image: "/work/trousdale-county-athletic-complex/fullbleed-entrance.jpg",
-    placeholder: "Trousdale County Athletic Complex — real image",
   },
   {
     slug: "morgan-county-tennis",
     sector: "k12",
     caption: "K–12 · Athletics · Campus",
     title: "Morgan County Tennis Complex",
-    status: "Built",
-    placeholder: "Morgan County Tennis Complex — real image",
   },
   {
     slug: "dutchess-community-college",
     sector: "higher-ed",
     caption: "Higher Education",
     title: "Dutchess Community College",
-    status: "Built",
     featured: true,
-    placeholder: "Dutchess Community College — real image",
   },
   {
     slug: "church-1",
     sector: "religious",
     caption: "Religious",
     title: "[ Completed Church — Florida ]",
-    status: "Built",
     featured: true,
-    placeholder: "Completed church — real photograph",
   },
   {
     slug: "church-2",
     sector: "religious",
     caption: "Religious",
     title: "[ Completed Church — Florida ]",
-    status: "Built",
-    placeholder: "Completed church — real photograph",
   },
   {
     slug: "church-3",
     sector: "religious",
     caption: "Religious · Louisiana",
     title: "[ Church in Progress ]",
-    status: "Under Construction",
-    placeholder: "Church under construction — real image",
   },
   {
     slug: "church-4",
     sector: "religious",
     caption: "Religious · Louisiana",
     title: "[ Approved Church — SFM ]",
-    status: "In Design",
-    placeholder: "Approved church — rendering",
   },
   {
     slug: "church-5",
     sector: "religious",
     caption: "Religious · Brooklyn, NY",
     title: "[ Approved Church — Brooklyn ]",
-    status: "In Design",
-    placeholder: "Approved church — rendering",
   },
   {
     slug: "church-feasibility",
     sector: "religious",
     caption: "Religious · Feasibility",
     title: "[ Church Feasibility Studies ]",
-    status: "Feasibility",
-    placeholder: "Feasibility studies",
   },
   {
     slug: "commercial-1",
     sector: "commercial",
     caption: "Commercial",
     title: "[ Commercial Project ]",
-    status: "Built",
     featured: true,
-    placeholder: "Commercial project — real image",
   },
   {
     slug: "commercial-2",
     sector: "commercial",
     caption: "Commercial · Interiors",
     title: "[ Commercial Project ]",
-    status: "Built",
-    placeholder: "Commercial project — real image",
   },
   {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
     title: "Mount Sinai Clinic — 108 Delancey",
-    status: "Built",
     featured: true,
-    placeholder: "Mount Sinai Clinic, 108 Delancey — real photograph",
   },
   {
     slug: "mount-sinai-104-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
     title: "Mount Sinai — 104 Delancey",
-    status: "Built",
-    placeholder: "Mount Sinai, 104 Delancey — real image",
   },
   {
     slug: "mta-bus-operators-facility",
     sector: "public-sector",
     caption: "Public Sector · Transit",
     title: "MTA — Bus Operators' Facility",
-    status: "Built",
     featured: true,
-    placeholder: "MTA Bus Operators' Facility — real photograph",
   },
   {
     slug: "dmv-customer-area",
     sector: "public-sector",
     caption: "Public Sector · Jamaica, Queens",
     title: "DMV — Customer Area Renovation",
-    status: "In Progress",
-    placeholder: "DMV Customer Area — real image",
   },
   {
     slug: "tn-government-feasibility",
     sector: "public-sector",
     caption: "Public Sector · Tennessee",
     title: "Government Feasibility Study",
-    status: "Feasibility",
-    placeholder: "Feasibility study",
   },
 ];
-
-function StatusBadge({ status }: { status: Status }) {
-  return (
-    <span
-      className={`absolute right-4 top-4 z-[3] px-[9px] py-[6px] text-[0.58rem] font-bold uppercase tracking-[0.14em] text-white ${
-        status === "Built" ? "bg-accent" : "bg-black/60"
-      }`}
-    >
-      {status}
-    </span>
-  );
-}
 
 function WorkCard({ project }: { project: WorkProject }) {
   return (
@@ -216,11 +161,10 @@ function WorkCard({ project }: { project: WorkProject }) {
         />
       ) : (
         <div className="flex h-full w-full items-center justify-center bg-[linear-gradient(135deg,#242424,#101010)] px-[26px] text-center text-[0.74rem] uppercase leading-[1.9] tracking-[0.1em] text-[#777]">
-          {project.placeholder}
+          {project.title}
         </div>
       )}
       <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_42%,rgba(0,0,0,.8))]" />
-      <StatusBadge status={project.status} />
       <div className="absolute inset-x-[26px] bottom-6 z-[2]">
         <div className="mb-[10px] text-[0.66rem] font-bold uppercase tracking-[0.18em] text-white/85">
           {project.caption}
