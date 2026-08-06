@@ -69,6 +69,15 @@ const projects: WorkProject[] = [
     status: "Built",
     placeholder: "Morgan County Tennis Complex — real image",
   },
+  {
+    slug: "dutchess-community-college",
+    sector: "higher-ed",
+    caption: "Higher Education",
+    title: "Dutchess Community College",
+    status: "Built",
+    featured: true,
+    placeholder: "Dutchess Community College — real image",
+  },
 ];
 
 function StatusBadge({ status }: { status: Status }) {
