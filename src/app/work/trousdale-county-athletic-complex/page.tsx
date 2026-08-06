@@ -249,6 +249,37 @@ export default function TrousdaleCaseStudyPage() {
             </div>
           </Container>
         </section>
+
+        {/* PLAN */}
+        <section className="bg-ink py-[clamp(100px,14vh,170px)] text-white">
+          <Container className="grid grid-cols-[0.85fr_1.15fr] items-center gap-[7vw] max900:grid-cols-1 max900:gap-10">
+            <div>
+              <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+                The Building
+              </span>
+              <h2 className="mb-[26px] mt-[18px] max-w-[13ch] text-[clamp(2.8rem,5.4vw,5rem)] font-medium leading-[1]">
+                An efficient plan centered on training and team operations.
+              </h2>
+              <p className="max-w-[54ch] text-[clamp(1.08rem,1.45vw,1.27rem)] leading-[1.7] text-white/75">
+                The high-bay weight and training room anchors the facility
+                and opens directly toward the field. Locker rooms,
+                coaches&apos; areas, storage, concessions, public restrooms,
+                and the trophy corridor are organized around the core, while
+                new parking and site work complete the campus improvement.
+              </p>
+            </div>
+            <div className="bg-white p-[15px]">
+              <Image
+                src={`${IMG}/site-floor-plan.jpg`}
+                alt="Trousdale County Athletic Complex site and floor plan"
+                width={908}
+                height={458}
+                sizes="(max-width: 900px) 100vw, 55vw"
+                className="h-auto w-full object-contain"
+              />
+            </div>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
