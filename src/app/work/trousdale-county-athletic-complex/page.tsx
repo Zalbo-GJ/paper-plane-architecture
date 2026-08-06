@@ -23,6 +23,34 @@ const facts = [
   { k: "Status", v: "Completed" },
 ];
 
+const principles = [
+  {
+    n: "01",
+    title: "Efficient Planning",
+    body: "A compact organization places training at the center and surrounds it with the support spaces teams rely on every day.",
+  },
+  {
+    n: "02",
+    title: "Durable Materials",
+    body: "Robust finishes and straightforward assemblies were selected for high-use athletic environments and easier upkeep.",
+  },
+  {
+    n: "03",
+    title: "Clear Circulation",
+    body: "Teams, coaches, visitors, equipment, concessions, and public restroom functions can operate without unnecessary conflict.",
+  },
+  {
+    n: "04",
+    title: "Flexible Support",
+    body: "Locker, storage, coaching, training, and public areas work together as one adaptable operational system.",
+  },
+  {
+    n: "05",
+    title: "Community Identity",
+    body: "Color, signage, trophies, and the Yellow Jackets mascot turn a functional building into a place the community recognizes as its own.",
+  },
+];
+
 export default function TrousdaleCaseStudyPage() {
   return (
     <>
@@ -187,6 +215,37 @@ export default function TrousdaleCaseStudyPage() {
                   className="object-cover"
                 />
               </div>
+            </div>
+          </Container>
+        </section>
+
+        {/* PRINCIPLES */}
+        <section className="bg-white py-[clamp(100px,14vh,170px)]">
+          <Container>
+            <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+              Designed to Last
+            </span>
+            <h2 className="mt-[18px] max-w-[14ch] text-[clamp(2.7rem,5vw,4.8rem)] font-medium leading-[0.95]">
+              Every decision supports daily use, simple maintenance, and
+              long-term value.
+            </h2>
+            <div className="mt-[54px] border-t border-line">
+              {principles.map((p) => (
+                <div
+                  key={p.n}
+                  className="grid grid-cols-[90px_1fr_1fr] items-start gap-[4vw] border-b border-line py-8 max900:grid-cols-[60px_1fr]"
+                >
+                  <div className="font-display text-[2.4rem] leading-none text-accent">
+                    {p.n}
+                  </div>
+                  <h3 className="text-[clamp(1.5rem,2.3vw,2rem)] leading-[1.05]">
+                    {p.title}
+                  </h3>
+                  <p className="text-[1rem] leading-[1.6] text-muted max900:col-start-2">
+                    {p.body}
+                  </p>
+                </div>
+              ))}
             </div>
           </Container>
         </section>
