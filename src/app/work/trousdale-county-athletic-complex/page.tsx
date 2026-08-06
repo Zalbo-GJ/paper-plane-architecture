@@ -68,6 +68,17 @@ export default function TrousdaleCaseStudyPage() {
             </p>
           </Container>
         </section>
+
+        {/* FULLBLEED */}
+        <div className="relative h-[min(76vw,900px)] w-full overflow-hidden">
+          <Image
+            src={`${IMG}/fullbleed-entrance.jpg`}
+            alt="Trousdale County Athletic Complex main entrance in daylight"
+            fill
+            sizes="100vw"
+            className="object-cover"
+          />
+        </div>
       </main>
       <Footer />
     </>
