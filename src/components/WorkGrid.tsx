@@ -144,6 +144,23 @@ const projects: WorkProject[] = [
     status: "Built",
     placeholder: "Commercial project — real image",
   },
+  {
+    slug: "mount-sinai-108-delancey",
+    sector: "healthcare",
+    caption: "Healthcare · Manhattan",
+    title: "Mount Sinai Clinic — 108 Delancey",
+    status: "Built",
+    featured: true,
+    placeholder: "Mount Sinai Clinic, 108 Delancey — real photograph",
+  },
+  {
+    slug: "mount-sinai-104-delancey",
+    sector: "healthcare",
+    caption: "Healthcare · Manhattan",
+    title: "Mount Sinai — 104 Delancey",
+    status: "Built",
+    placeholder: "Mount Sinai, 104 Delancey — real image",
+  },
 ];
 
 function StatusBadge({ status }: { status: Status }) {
