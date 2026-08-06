@@ -50,6 +50,24 @@ export default function TrousdaleCaseStudyPage() {
             Scroll to Explore
           </div>
         </section>
+
+        {/* MANIFESTO */}
+        <section className="py-[clamp(120px,18vh,220px)] text-center">
+          <Container className="mx-auto max-w-[880px]">
+            <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+              The Core Idea
+            </span>
+            <h2 className="mx-auto mt-[18px] max-w-[15ch] text-[clamp(3rem,7vw,6.5rem)] font-medium leading-[0.93]">
+              A community built around student athletics.
+            </h2>
+            <p className="mx-auto mt-[34px] max-w-[57ch] text-[clamp(1.1rem,1.5vw,1.3rem)] leading-[1.6] text-muted">
+              The District needed more than a replacement field house. It
+              needed a place that could support student development, daily
+              training, team operations, school pride, and the community
+              that gathers around its athletes.
+            </p>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
