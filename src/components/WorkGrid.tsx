@@ -127,6 +127,23 @@ const projects: WorkProject[] = [
     status: "Feasibility",
     placeholder: "Feasibility studies",
   },
+  {
+    slug: "commercial-1",
+    sector: "commercial",
+    caption: "Commercial",
+    title: "[ Commercial Project ]",
+    status: "Built",
+    featured: true,
+    placeholder: "Commercial project — real image",
+  },
+  {
+    slug: "commercial-2",
+    sector: "commercial",
+    caption: "Commercial · Interiors",
+    title: "[ Commercial Project ]",
+    status: "Built",
+    placeholder: "Commercial project — real image",
+  },
 ];
 
 function StatusBadge({ status }: { status: Status }) {
