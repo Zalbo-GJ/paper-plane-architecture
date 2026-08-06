@@ -367,6 +367,36 @@ export default function TrousdaleCaseStudyPage() {
             </div>
           </Container>
         </section>
+
+        {/* IDENTITY */}
+        <section className="bg-soft py-[clamp(100px,14vh,170px)]">
+          <Container className="grid grid-cols-[0.8fr_1.2fr] items-center gap-[7vw] max900:grid-cols-1 max900:gap-8">
+            <div>
+              <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+                Community Identity
+              </span>
+              <h2 className="mb-[26px] mt-[18px] max-w-[12ch] text-[clamp(2.8rem,5vw,4.8rem)] font-medium leading-[0.95]">
+                A building that looks and feels like Trousdale County.
+              </h2>
+              <p className="text-[clamp(1.1rem,1.5vw,1.3rem)] leading-[1.6] text-muted">
+                The illuminated Yellow Jackets mascot, school colors, trophy
+                display, and field-facing presence turn the complex into
+                more than a support building. It becomes a recognizable
+                symbol of athletics, student effort, and community
+                investment.
+              </p>
+            </div>
+            <div className="relative aspect-[3/2]">
+              <Image
+                src={`${IMG}/identity-mascot-elevation.jpg`}
+                alt="Field-side elevation with illuminated Yellow Jackets mascot"
+                fill
+                sizes="(max-width: 900px) 100vw, 55vw"
+                className="object-cover"
+              />
+            </div>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
