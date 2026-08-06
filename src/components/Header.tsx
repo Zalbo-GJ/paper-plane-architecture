@@ -6,7 +6,7 @@ import Container from "./Container";
 import BrandMark from "./illustrations/BrandMark";
 
 const NAV_LINKS = [
-  { href: "/#work", label: "Work" },
+  { href: "/work", label: "Work" },
   { href: "/#sectors", label: "Who We Serve" },
   { href: "/how-we-help", label: "How We Help" },
   { href: "/about", label: "About" },
