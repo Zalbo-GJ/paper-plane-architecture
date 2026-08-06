@@ -79,6 +79,40 @@ export default function TrousdaleCaseStudyPage() {
             className="object-cover"
           />
         </div>
+
+        {/* STORY */}
+        <section className="py-[clamp(100px,14vh,170px)]">
+          <Container className="grid grid-cols-[0.75fr_1.25fr] items-start gap-[8vw] max900:grid-cols-1 max900:gap-[38px]">
+            <div>
+              <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+                The Vision
+              </span>
+              <h2 className="mt-[18px] max-w-[12ch] text-[clamp(2.7rem,5vw,4.8rem)] font-medium leading-[0.95]">
+                Replace an aging facility without losing sight of the people
+                it serves.
+              </h2>
+            </div>
+            <div>
+              <p className="text-[clamp(1.14rem,1.55vw,1.35rem)] leading-[1.6] text-[#2c2925]">
+                Trousdale County Schools set out to create a field house
+                capable of supporting a growing student-athlete program
+                while remaining realistic about cost, maintenance, and
+                long-term operation.
+              </p>
+              <div className="my-[48px] max-w-[46ch] border-l-[3px] border-accent pl-[25px] font-display text-[clamp(1.8rem,3.1vw,2.8rem)] font-medium leading-[1.18] tracking-[-0.03em]">
+                The project had to work hard every day—and still feel
+                worthy of the pride the community places in its teams.
+              </div>
+              <p className="text-[clamp(1.14rem,1.55vw,1.35rem)] leading-[1.6] text-[#2c2925]">
+                Paper Plane Architecture concentrated the program under one
+                efficient roof, organized training, locker, coaching,
+                storage, concession, restroom, and public functions around a
+                clear circulation system, and extended the improvement into
+                the site with new parking and campus access.
+              </p>
+            </div>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
