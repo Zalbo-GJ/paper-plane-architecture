@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Container from "@/components/Container";
@@ -455,6 +456,26 @@ export default function TrousdaleCaseStudyPage() {
                 </div>
               </div>
             </div>
+          </Container>
+        </section>
+
+        {/* FINAL CTA */}
+        <section className="border-t border-line py-[clamp(130px,19vh,230px)] text-center">
+          <Container className="mx-auto max-w-[880px]">
+            <h2 className="mx-auto max-w-[14ch] text-[clamp(3rem,7vw,6.2rem)] font-medium leading-[0.95]">
+              A great athletic facility supports competition, builds
+              community, and gives students a place they are proud to call
+              their own.
+            </h2>
+            <p className="mx-auto mt-[32px] max-w-[46ch] text-[1.15rem] leading-[1.6] text-muted">
+              Planning an athletic facility or campus improvement?
+            </p>
+            <Link
+              href="/contact"
+              className="mt-10 inline-block rounded-full border-[1.5px] border-ink px-[33px] py-[15px] text-[0.8rem] font-bold uppercase tracking-[0.15em] transition-colors duration-300 hover:border-accent hover:bg-accent hover:text-white"
+            >
+              Start the Conversation
+            </Link>
           </Container>
         </section>
       </main>
