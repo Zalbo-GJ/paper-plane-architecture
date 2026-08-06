@@ -397,6 +397,23 @@ export default function TrousdaleCaseStudyPage() {
             </div>
           </Container>
         </section>
+
+        {/* OUTCOME */}
+        <section className="bg-accent py-[clamp(110px,15vh,180px)] text-white">
+          <Container className="grid grid-cols-[1.05fr_0.95fr] items-end gap-[8vw] max900:grid-cols-1 max900:gap-[38px]">
+            <h2 className="max-w-[12ch] text-[clamp(3.1rem,6vw,6rem)] font-medium leading-[0.95]">
+              A durable home for today&apos;s teams—and generations to come.
+            </h2>
+            <p className="max-w-[51ch] text-[clamp(1.15rem,1.7vw,1.4rem)] leading-[1.6] text-white/90">
+              The completed complex gives Trousdale County Schools an
+              efficient, recognizable, and highly functional athletic
+              facility. It supports training and team operations,
+              strengthens the arrival and field experience, expands site
+              capacity, and gives students a place they can be proud to
+              represent.
+            </p>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
