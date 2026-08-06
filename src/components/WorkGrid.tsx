@@ -36,9 +36,9 @@ const filters: { key: "featured" | "all" | Sector; label: string }[] = [
   { key: "all", label: "All Work" },
   { key: "k12", label: "K–12 Education" },
   { key: "higher-ed", label: "Higher Education" },
+  { key: "healthcare", label: "Healthcare" },
   { key: "religious", label: "Religious" },
   { key: "commercial", label: "Commercial" },
-  { key: "healthcare", label: "Healthcare" },
   { key: "public-sector", label: "Public Sector" },
 ];
 
