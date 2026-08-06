@@ -154,7 +154,7 @@ export default function HowWeHelpPage() {
           <section
             key={p.id}
             id={p.id}
-            className={`py-[clamp(80px,11vh,130px)] ${
+            className={`scroll-mt-[150px] py-[clamp(80px,11vh,130px)] ${
               i !== 0 ? "border-t border-line" : ""
             }`}
           >
