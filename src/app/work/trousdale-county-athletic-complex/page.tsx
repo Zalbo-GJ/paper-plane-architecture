@@ -12,6 +12,17 @@ export const metadata: Metadata = {
 
 const IMG = "/work/trousdale-county-athletic-complex";
 
+const facts = [
+  { k: "Client", v: "Trousdale County Schools" },
+  { k: "Location", v: "Hartsville, Tennessee" },
+  { k: "Field House", v: "8,000 SF", hot: true },
+  { k: "New Parking", v: "76 Spaces", hot: true },
+  { k: "Sector", v: "K–12 Athletics" },
+  { k: "Scope", v: "Building · Site · Utilities" },
+  { k: "Focus", v: "Durability & Efficiency" },
+  { k: "Status", v: "Completed" },
+];
+
 export default function TrousdaleCaseStudyPage() {
   return (
     <>
@@ -110,6 +121,37 @@ export default function TrousdaleCaseStudyPage() {
                 clear circulation system, and extended the improvement into
                 the site with new parking and campus access.
               </p>
+            </div>
+          </Container>
+        </section>
+
+        {/* FACTS */}
+        <section className="bg-ink py-[clamp(85px,11vh,135px)] text-white">
+          <Container>
+            <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+              Project at a Glance
+            </span>
+            <h2 className="mb-[52px] mt-[18px] max-w-[14ch] text-[clamp(2.6rem,5vw,4.6rem)] font-medium leading-[0.95]">
+              A focused investment with broad impact.
+            </h2>
+            <div className="grid grid-cols-4 border-l border-t border-white/[0.16] max900:grid-cols-2 max560:grid-cols-1">
+              {facts.map((f) => (
+                <div
+                  key={f.k}
+                  className="min-h-[170px] border-b border-r border-white/[0.16] p-[23px] pt-[28px]"
+                >
+                  <div className="text-[0.61rem] font-bold uppercase tracking-[0.15em] text-[#8d8d8d]">
+                    {f.k}
+                  </div>
+                  <div
+                    className={`mt-5 font-display text-[clamp(1.25rem,2.2vw,1.75rem)] leading-[1.13] ${
+                      f.hot ? "text-accent" : ""
+                    }`}
+                  >
+                    {f.v}
+                  </div>
+                </div>
+              ))}
             </div>
           </Container>
         </section>
