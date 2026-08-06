@@ -155,6 +155,41 @@ export default function TrousdaleCaseStudyPage() {
             </div>
           </Container>
         </section>
+
+        {/* EDITORIAL */}
+        <section className="py-[clamp(100px,14vh,170px)]">
+          <Container className="grid grid-cols-[1.15fr_0.85fr] items-start gap-4 max900:grid-cols-1">
+            <div className="relative h-[clamp(360px,60vh,760px)]">
+              <Image
+                src={`${IMG}/editorial-weight-room.jpg`}
+                alt="High-bay weight and training room"
+                fill
+                sizes="(max-width: 900px) 100vw, 55vw"
+                className="object-cover"
+              />
+            </div>
+            <div className="grid gap-4">
+              <div className="relative h-[clamp(175px,29vh,372px)]">
+                <Image
+                  src={`${IMG}/editorial-trophy-hall.jpg`}
+                  alt="Trophy hall and team history display"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 30vw"
+                  className="object-cover"
+                />
+              </div>
+              <div className="relative h-[clamp(175px,29vh,372px)]">
+                <Image
+                  src={`${IMG}/editorial-locker-room.jpg`}
+                  alt="Football locker room"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 30vw"
+                  className="object-cover"
+                />
+              </div>
+            </div>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
