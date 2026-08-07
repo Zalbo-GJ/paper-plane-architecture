@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function WorkPage() {
   return (
     <>
-      <Header />
+      <Header solid />
       <main>
         {/* INTRO */}
         <section className="pb-[clamp(50px,7vh,80px)] pt-[clamp(150px,22vh,260px)]">

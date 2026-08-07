@@ -190,7 +190,7 @@ export default function WorkGrid() {
 
   return (
     <>
-      <div className="sticky top-0 z-30 border-y border-line bg-paper/90 backdrop-blur-md">
+      <div className="sticky top-[92px] z-30 border-y border-line bg-paper/90 backdrop-blur-md">
         <Container className="flex gap-1.5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           {filters.map((f) => (
             <button

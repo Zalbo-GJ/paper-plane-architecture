@@ -13,7 +13,7 @@ const NAV_LINKS = [
   { href: "/contact", label: "Contact" },
 ];
 
-export default function Header() {
+export default function Header({ solid = false }: { solid?: boolean }) {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
@@ -25,7 +25,13 @@ export default function Header() {
 
   return (
     <>
-      <header className="fixed inset-x-0 top-0 z-40 w-full text-white mix-blend-difference">
+      <header
+        className={`fixed inset-x-0 top-0 z-40 w-full ${
+          solid
+            ? "border-b border-line bg-paper/95 text-ink backdrop-blur-md"
+            : "text-white mix-blend-difference"
+        }`}
+      >
         <Container className="flex min-h-[92px] items-center justify-between">
           <Link
             href="/"
