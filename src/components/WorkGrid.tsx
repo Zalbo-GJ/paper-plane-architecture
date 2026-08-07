@@ -46,7 +46,7 @@ const projects: WorkProject[] = [
     sector: "k12",
     caption: "K–12 · Athletics",
     title: "Trousdale County Athletic Complex",
-    image: "/work/trousdale-county-athletic-complex/fullbleed-entrance.jpg",
+    image: "/work2.jpeg",
   },
   {
     slug: "morgan-county-tennis",
