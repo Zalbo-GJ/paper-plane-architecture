@@ -31,7 +31,7 @@ const moreWork: WorkItem[] = [
 function WorkCard({ item }: { item: WorkItem }) {
   return (
     <Link
-      href="#"
+      href={`/work/${item.slug}`}
       className="group relative block h-[64vh] min-h-[420px] overflow-hidden bg-[#111] text-white max900:h-[52vh]"
     >
       <Image
