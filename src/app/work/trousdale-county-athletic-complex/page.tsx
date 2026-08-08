@@ -295,15 +295,37 @@ export default function TrousdaleCaseStudyPage() {
                 new parking and site work complete the campus improvement.
               </p>
             </div>
-            <div className="bg-white p-[15px]">
-              <Image
-                src={`${IMG}/site-floor-plan.jpg`}
-                alt="Trousdale County Athletic Complex site and floor plan"
-                width={908}
-                height={458}
-                sizes="(max-width: 900px) 100vw, 55vw"
-                className="h-auto w-full object-contain"
-              />
+            <div className="grid grid-cols-2 gap-4 max560:grid-cols-1">
+              <div>
+                <div className="bg-white p-[15px]">
+                  <Image
+                    src={`${IMG}/site-plan.jpg`}
+                    alt="Trousdale County Athletic Complex site plan"
+                    width={2000}
+                    height={1500}
+                    sizes="(max-width: 900px) 100vw, 27vw"
+                    className="h-auto w-full object-contain"
+                  />
+                </div>
+                <div className="mt-3 text-[0.63rem] font-bold uppercase tracking-[0.16em] text-white/60">
+                  Site Plan
+                </div>
+              </div>
+              <div>
+                <div className="bg-white p-[15px]">
+                  <Image
+                    src={`${IMG}/floor-plan.jpg`}
+                    alt="Trousdale County Athletic Complex floor plan"
+                    width={2000}
+                    height={1500}
+                    sizes="(max-width: 900px) 100vw, 27vw"
+                    className="h-auto w-full object-contain"
+                  />
+                </div>
+                <div className="mt-3 text-[0.63rem] font-bold uppercase tracking-[0.16em] text-white/60">
+                  Floor Plan
+                </div>
+              </div>
             </div>
           </Container>
         </section>
