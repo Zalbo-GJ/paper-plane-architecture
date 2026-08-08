@@ -386,12 +386,12 @@ export default function TrousdaleCaseStudyPage() {
                 investment.
               </p>
             </div>
-            <div className="relative aspect-[3/2]">
+            <div className="relative aspect-[3/2] max-w-[640px]">
               <Image
                 src={`${IMG}/identity-mascot-elevation.jpg`}
                 alt="Field-side elevation with illuminated Yellow Jackets mascot"
                 fill
-                sizes="(max-width: 900px) 100vw, 55vw"
+                sizes="(max-width: 900px) 100vw, 40vw"
                 className="object-cover"
               />
             </div>
