@@ -461,13 +461,13 @@ export default function TrousdaleCaseStudyPage() {
 
         {/* FINAL CTA */}
         <section className="border-t border-line py-[clamp(130px,19vh,230px)] text-center">
-          <Container className="mx-auto max-w-[880px]">
-            <h2 className="mx-auto max-w-[14ch] text-[clamp(3rem,7vw,6.2rem)] font-medium leading-[0.95]">
+          <Container className="mx-auto max-w-[760px]">
+            <h2 className="mx-auto max-w-[15ch] text-[clamp(3rem,7vw,5.4rem)] font-bold leading-[1.05] tracking-[-0.02em]">
               A great athletic facility supports competition, builds
               community, and gives students a place they are proud to call
               their own.
             </h2>
-            <p className="mx-auto mt-[32px] max-w-[46ch] text-[1.15rem] leading-[1.6] text-muted">
+            <p className="mx-auto mt-6 max-w-[46ch] text-[0.9rem] leading-[1.6] text-muted">
               Planning an athletic facility or campus improvement?
             </p>
             <Link
