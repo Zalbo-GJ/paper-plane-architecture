@@ -113,6 +113,27 @@ export default function ParkViewCaseStudyPage() {
             </div>
           </Container>
         </section>
+
+        {/* PROJECT VISION */}
+        <section className="border-t border-line py-[clamp(100px,14vh,170px)]">
+          <Container className="grid grid-cols-[0.5fr_1.5fr] gap-[7vw] max900:grid-cols-1 max900:gap-6">
+            <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+              Project Vision
+            </span>
+            <div>
+              <h2 className="max-w-[16ch] text-[clamp(2.4rem,4.5vw,4rem)] font-medium leading-[1.03] tracking-[-0.03em]">
+                Make different generations of construction feel like one
+                school.
+              </h2>
+              <p className="mt-[26px] max-w-[70ch] text-[clamp(1.1rem,1.5vw,1.35rem)] leading-[1.7] text-[#2c2a27]">
+                Working with ESG as the project management team, Paper Plane
+                Architecture led programming, architectural design,
+                construction documents, permitting, and limited construction
+                administration for the comprehensive renovation.
+              </p>
+            </div>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
