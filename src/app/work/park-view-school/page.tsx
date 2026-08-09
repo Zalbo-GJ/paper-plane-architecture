@@ -22,6 +22,21 @@ const metrics = [
   { k: "Opening", v: "July 24, 2026" },
 ];
 
+const story = [
+  {
+    heading: "The Challenge",
+    body: "Transform a school built in the 1950s and expanded in the 1980s into a modern early learning academy within a fixed budget and strict opening schedule.",
+  },
+  {
+    heading: "The Decision",
+    body: "Renovate the entire facility while balancing design, constructability, life safety, schedule, and cost through disciplined planning and practical problem-solving.",
+  },
+  {
+    heading: "The Outcome",
+    body: "A completed academy where multiple eras now read as one cohesive campus—opened on time, within budget, and ready for the 2026 school year.",
+  },
+];
+
 export default function ParkViewCaseStudyPage() {
   return (
     <>
@@ -137,6 +152,25 @@ export default function ParkViewCaseStudyPage() {
                 administration for the comprehensive renovation.
               </p>
             </div>
+          </Container>
+        </section>
+
+        {/* CHALLENGE / DECISION / OUTCOME */}
+        <section className="bg-ink py-[clamp(90px,12vh,140px)] text-white">
+          <Container className="grid grid-cols-3 gap-11 max900:grid-cols-1 max900:gap-9">
+            {story.map((item) => (
+              <div
+                key={item.heading}
+                className="border-t border-white/25 pt-6"
+              >
+                <h3 className="mb-3 text-[1.35rem] font-medium">
+                  {item.heading}
+                </h3>
+                <p className="text-[1.05rem] leading-[1.7] text-white/80">
+                  {item.body}
+                </p>
+              </div>
+            ))}
           </Container>
         </section>
       </main>
