@@ -55,6 +55,21 @@ export default function ParkViewCaseStudyPage() {
             </p>
           </Container>
         </section>
+
+        {/* FULLBLEED: AERIAL */}
+        <div className="relative h-[100svh] w-full overflow-hidden">
+          <Image
+            src={`${IMG}/aerial.jpg`}
+            alt="Aerial view of Park View Early Learning Academy"
+            fill
+            sizes="100vw"
+            className="object-cover"
+          />
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_72%,rgba(0,0,0,.43))]" />
+          <div className="absolute bottom-7 left-6 z-[2] text-[0.72rem] uppercase tracking-[0.16em] text-white">
+            A 65,000-square-foot campus renewed for its next generation
+          </div>
+        </div>
       </main>
       <Footer />
     </>
