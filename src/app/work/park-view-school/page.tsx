@@ -303,6 +303,32 @@ export default function ParkViewCaseStudyPage() {
             </div>
           </Container>
         </section>
+
+        {/* ONE COHESIVE SCHOOL */}
+        <section className="grid min-h-[90svh] grid-cols-[0.42fr_0.58fr] max900:grid-cols-1">
+          <div className="flex flex-col justify-center px-[clamp(30px,6vw,74px)] py-[clamp(70px,8vw,110px)]">
+            <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+              One Cohesive School
+            </span>
+            <h2 className="mb-6 mt-[18px] max-w-[14ch] text-[clamp(2.2rem,4vw,3.4rem)] font-medium leading-[1.06] tracking-[-0.03em]">
+              Clear, durable, and ready for daily use.
+            </h2>
+            <p className="max-w-[46ch] text-[1.05rem] leading-[1.7] text-[#444]">
+              Consistent finishes, lighting, doors, flooring, and color
+              bring visual continuity to a building assembled across
+              several decades.
+            </p>
+          </div>
+          <div className="relative min-h-[50vh] max900:min-h-[60vh]">
+            <Image
+              src={`${IMG}/corridor.jpg`}
+              alt="Renovated school corridor"
+              fill
+              sizes="(max-width: 900px) 100vw, 58vw"
+              className="object-cover"
+            />
+          </div>
+        </section>
       </main>
       <Footer />
     </>
