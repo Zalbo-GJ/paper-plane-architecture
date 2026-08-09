@@ -329,6 +329,22 @@ export default function ParkViewCaseStudyPage() {
             />
           </div>
         </section>
+
+        {/* FULLBLEED: COURTYARD */}
+        <div className="relative h-[100svh] w-full overflow-hidden">
+          <Image
+            src={`${IMG}/courtyard.jpg`}
+            alt="Outdoor courtyard and accessible connections"
+            fill
+            sizes="100vw"
+            className="object-cover"
+          />
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_72%,rgba(0,0,0,.43))]" />
+          <div className="absolute bottom-7 left-6 z-[2] text-[0.72rem] uppercase tracking-[0.16em] text-white">
+            Outdoor gathering space and accessible connections between
+            building areas
+          </div>
+        </div>
       </main>
       <Footer />
     </>
