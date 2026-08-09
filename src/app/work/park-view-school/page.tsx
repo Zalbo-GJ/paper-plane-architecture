@@ -43,6 +43,18 @@ export default function ParkViewCaseStudyPage() {
             </div>
           </Container>
         </section>
+
+        {/* STATEMENT */}
+        <section className="bg-ink py-[clamp(90px,14vh,170px)] text-center text-white">
+          <Container>
+            <p className="mx-auto max-w-[20ch] text-[clamp(2.2rem,5vw,4.2rem)] font-medium leading-[1.05] tracking-[-0.02em]">
+              Renewing a 1953 school and its 1983 addition as{" "}
+              <span className="text-accent">
+                one cohesive learning environment.
+              </span>
+            </p>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
