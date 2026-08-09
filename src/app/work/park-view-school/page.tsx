@@ -220,6 +220,41 @@ export default function ParkViewCaseStudyPage() {
             after-hours use
           </div>
         </div>
+
+        {/* LEARNING SPACES */}
+        <section className="py-[clamp(100px,14vh,170px)]">
+          <Container>
+            <h2 className="mb-16 max-w-[22ch] text-[clamp(2.4rem,5vw,4.4rem)] font-medium leading-[1.05] tracking-[-0.03em]">
+              Spaces designed around the scale, movement, and curiosity of
+              young learners.
+            </h2>
+            <div className="grid grid-cols-[1.12fr_0.88fr] items-end gap-6 max900:grid-cols-1">
+              <div className="relative h-[clamp(360px,55vh,700px)]">
+                <Image
+                  src={`${IMG}/classroom-large.jpg`}
+                  alt="Renovated early learning classroom"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 55vw"
+                  className="object-cover"
+                />
+              </div>
+              <div className="relative -mb-16 h-[clamp(280px,42vh,540px)] shadow-[0_22px_55px_rgba(0,0,0,0.14)] max900:mb-0">
+                <Image
+                  src={`${IMG}/classroom-prek.jpg`}
+                  alt="Pre-K classroom with activity areas"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 40vw"
+                  className="object-cover"
+                />
+              </div>
+            </div>
+            <p className="ml-auto mt-[110px] max-w-[46ch] border-l-[3px] border-accent pl-6 text-[1.05rem] leading-[1.75] text-[#45413d] max900:mt-12 max900:max-w-none">
+              Twenty-nine classrooms support a planned capacity of up to 725
+              students, with durable finishes, daylight, age-appropriate
+              furnishings, integrated storage, and clear supervision.
+            </p>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
