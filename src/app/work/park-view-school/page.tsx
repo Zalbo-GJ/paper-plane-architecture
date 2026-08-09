@@ -173,6 +173,31 @@ export default function ParkViewCaseStudyPage() {
             ))}
           </Container>
         </section>
+
+        {/* PROGRAM / FLOOR PLAN */}
+        <section className="py-[clamp(100px,14vh,170px)]">
+          <Container>
+            <div className="mb-[42px] grid grid-cols-[0.5fr_1.5fr] gap-[7vw] max900:grid-cols-1 max900:gap-4">
+              <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+                Program
+              </span>
+              <h2 className="max-w-[20ch] text-[clamp(2.2rem,4.2vw,3.6rem)] font-medium leading-[1.04] tracking-[-0.03em]">
+                A complete early learning campus organized around daily
+                life.
+              </h2>
+            </div>
+            <div className="bg-white p-[15px]">
+              <Image
+                src={`${IMG}/floor-plan.jpg`}
+                alt="Park View Early Learning Academy floor plan"
+                width={2000}
+                height={1500}
+                sizes="100vw"
+                className="h-auto w-full object-contain"
+              />
+            </div>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
