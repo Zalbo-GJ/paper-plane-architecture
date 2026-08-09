@@ -345,6 +345,27 @@ export default function ParkViewCaseStudyPage() {
             building areas
           </div>
         </div>
+
+        {/* CLOSING STATEMENT */}
+        <div className="relative flex min-h-[100svh] items-end overflow-hidden">
+          <Image
+            src={`${IMG}/closing-bg.jpg`}
+            alt="Park View Early Learning Academy"
+            fill
+            sizes="100vw"
+            className="object-cover"
+          />
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,.04),rgba(0,0,0,.76))]" />
+          <Container className="relative z-[2] max-w-[1230px] py-[88px] text-white">
+            <p className="text-[clamp(2.2rem,4.5vw,3.6rem)] font-medium leading-[1.05] tracking-[-0.03em]">
+              Delivered on time. Within budget. Opened for students on July
+              24, 2026.
+            </p>
+            <span className="mt-7 block text-[0.72rem] uppercase tracking-[0.18em] text-white/70">
+              Park View Early Learning Academy · Cookeville, Tennessee
+            </span>
+          </Container>
+        </div>
       </main>
       <Footer />
     </>
