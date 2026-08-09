@@ -198,6 +198,22 @@ export default function ParkViewCaseStudyPage() {
             </div>
           </Container>
         </section>
+
+        {/* FULLBLEED: GYMNASIUM */}
+        <div className="relative h-[100svh] w-full overflow-hidden">
+          <Image
+            src={`${IMG}/gymnasium.png`}
+            alt="Renovated gymnasium"
+            fill
+            sizes="100vw"
+            className="object-cover"
+          />
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_72%,rgba(0,0,0,.43))]" />
+          <div className="absolute bottom-7 left-6 z-[2] text-[0.72rem] uppercase tracking-[0.16em] text-white">
+            Gymnasium with stage, dressing area, and public restrooms for
+            after-hours use
+          </div>
+        </div>
       </main>
       <Footer />
     </>
