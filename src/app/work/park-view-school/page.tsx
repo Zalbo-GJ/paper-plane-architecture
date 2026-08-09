@@ -255,6 +255,48 @@ export default function ParkViewCaseStudyPage() {
             </p>
           </Container>
         </section>
+
+        {/* SHARED SPACES */}
+        <section className="border-t border-line py-[clamp(100px,14vh,170px)]">
+          <Container>
+            <div className="grid grid-cols-[1.08fr_0.92fr] items-end gap-6 max900:grid-cols-1">
+              <div className="relative h-[clamp(360px,50vh,680px)]">
+                <Image
+                  src={`${IMG}/cafeteria.jpg`}
+                  alt="Renovated cafeteria"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 55vw"
+                  className="object-cover"
+                />
+              </div>
+              <div className="relative -mb-14 h-[clamp(260px,38vh,500px)] max900:mb-0">
+                <Image
+                  src={`${IMG}/kitchen.jpg`}
+                  alt="Commercial kitchen"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 40vw"
+                  className="object-cover"
+                />
+              </div>
+            </div>
+            <div className="mt-[90px] grid grid-cols-[0.5fr_1.5fr] gap-[7vw] max900:mt-14 max900:grid-cols-1 max900:gap-4">
+              <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+                Shared Spaces
+              </span>
+              <div>
+                <h3 className="max-w-[18ch] text-[clamp(2rem,3.6vw,3.2rem)] font-medium leading-[1.06] tracking-[-0.03em]">
+                  The renovation extends beyond classrooms.
+                </h3>
+                <p className="mt-[14px] max-w-[70ch] text-[1.08rem] leading-[1.75] text-[#444]">
+                  A renewed cafeteria, commercial kitchen, gymnasium,
+                  library, administration areas, public restrooms, and
+                  support spaces allow the building to serve students,
+                  staff, families, and the broader school community.
+                </p>
+              </div>
+            </div>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
