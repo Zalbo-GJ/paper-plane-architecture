@@ -13,6 +13,15 @@ export const metadata: Metadata = {
 const IMG = "/work/park-view-school";
 const serif = { fontFamily: "Georgia, 'Times New Roman', serif" };
 
+const metrics = [
+  { k: "Area", v: "65,000 SF" },
+  { k: "Construction Cost", v: "$10.5M" },
+  { k: "Classrooms", v: "29" },
+  { k: "Planned Capacity", v: "Up to 725" },
+  { k: "Original / Addition", v: "1953 / 1983" },
+  { k: "Opening", v: "July 24, 2026" },
+];
+
 export default function ParkViewCaseStudyPage() {
   return (
     <>
@@ -77,6 +86,33 @@ export default function ParkViewCaseStudyPage() {
             A 65,000-square-foot campus renewed for its next generation
           </div>
         </div>
+
+        {/* METRICS */}
+        <section className="py-[clamp(90px,12vh,140px)]">
+          <Container className="grid grid-cols-[0.9fr_1.1fr] gap-[7vw] max900:grid-cols-1 max900:gap-10">
+            <div className="border-l-[3px] border-accent pl-6">
+              <h2 className="text-[clamp(1.8rem,3.2vw,2.6rem)] font-medium uppercase leading-[1.1] text-accent">
+                Park View Early Learning Academy
+              </h2>
+              <h3 className="mt-[18px] text-[1.3rem] font-medium">
+                Cookeville, Tennessee
+              </h3>
+              <p className="mt-1 text-muted">Completed school transformation</p>
+            </div>
+            <div className="grid grid-cols-3 gap-x-7 gap-y-8 max560:grid-cols-1">
+              {metrics.map((m) => (
+                <div key={m.k}>
+                  <div className="mb-2 text-[0.66rem] font-bold uppercase tracking-[0.14em] text-muted">
+                    {m.k}
+                  </div>
+                  <strong className="block text-[clamp(1.6rem,2.4vw,2.4rem)] font-medium">
+                    {m.v}
+                  </strong>
+                </div>
+              ))}
+            </div>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
