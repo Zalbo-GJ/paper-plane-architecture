@@ -11,6 +11,7 @@ export const metadata: Metadata = {
 };
 
 const IMG = "/work/park-view-school";
+const serif = { fontFamily: "Georgia, 'Times New Roman', serif" };
 
 export default function ParkViewCaseStudyPage() {
   return (
@@ -29,13 +30,16 @@ export default function ParkViewCaseStudyPage() {
           />
           <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(0,0,0,.72)_0%,rgba(0,0,0,.32)_43%,rgba(0,0,0,.05)_76%),linear-gradient(180deg,rgba(0,0,0,.08),transparent_45%,rgba(0,0,0,.48))]" />
           <Container className="relative z-[2] py-[72px] pt-[195px] text-white">
-            <span className="text-[0.69rem] font-bold uppercase tracking-[0.22em] text-white/80">
+            <span className="mb-[18px] block text-[11px] uppercase tracking-[0.19em] text-white/[0.74]">
               Cookeville, Tennessee · Comprehensive School Renovation
             </span>
-            <h1 className="mt-[18px] max-w-[16ch] text-[clamp(3.2rem,7.5vw,7rem)] font-medium leading-[0.92] tracking-[-0.04em]">
+            <h1
+              className="max-w-[1040px] text-[clamp(60px,8.3vw,128px)] font-normal leading-[0.89] tracking-[-0.05em] max560:text-[53px]"
+              style={serif}
+            >
               Park View Early Learning Academy
             </h1>
-            <div className="mt-[28px] flex flex-wrap gap-x-7 gap-y-2 text-[0.78rem] font-bold uppercase tracking-[0.12em] text-white/80">
+            <div className="mt-[29px] flex flex-wrap gap-x-7 gap-y-2 text-[12px] uppercase tracking-[0.12em] text-white/[0.76]">
               <span>65,000 SF</span>
               <span>$10.5M</span>
               <span>29 Classrooms</span>
@@ -45,11 +49,14 @@ export default function ParkViewCaseStudyPage() {
         </section>
 
         {/* STATEMENT */}
-        <section className="bg-ink py-[clamp(90px,14vh,170px)] text-center text-white">
+        <section className="flex min-h-[72svh] items-center justify-center bg-ink py-[100px] text-center text-white">
           <Container>
-            <p className="mx-auto max-w-[20ch] text-[clamp(2.2rem,5vw,4.2rem)] font-medium leading-[1.05] tracking-[-0.02em]">
+            <p
+              className="mx-auto max-w-[1250px] text-[clamp(48px,6.5vw,100px)] font-normal leading-[1.02] tracking-[-0.045em]"
+              style={serif}
+            >
               Renewing a 1953 school and its 1983 addition as{" "}
-              <span className="text-accent">
+              <span className="text-[#d8795f]">
                 one cohesive learning environment.
               </span>
             </p>
@@ -66,7 +73,7 @@ export default function ParkViewCaseStudyPage() {
             className="object-cover"
           />
           <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_72%,rgba(0,0,0,.43))]" />
-          <div className="absolute bottom-7 left-6 z-[2] text-[0.72rem] uppercase tracking-[0.16em] text-white">
+          <div className="absolute bottom-7 left-[clamp(24px,4vw,74px)] z-[2] text-[11px] uppercase tracking-[0.16em] text-white">
             A 65,000-square-foot campus renewed for its next generation
           </div>
         </div>
