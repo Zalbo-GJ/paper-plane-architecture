@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import Container from "./Container";
 
 const story = [
@@ -38,7 +39,10 @@ export default function FeaturedProject() {
           </p>
         </div>
 
-        <div className="relative h-[64vh] w-full overflow-hidden">
+        <Link
+          href="/work/park-view-school"
+          className="relative block h-[64vh] w-full overflow-hidden"
+        >
           <Image
             src="/park.jpeg"
             alt="Park View School exterior"
@@ -46,7 +50,7 @@ export default function FeaturedProject() {
             sizes="60vw"
             className="object-cover"
           />
-        </div>
+        </Link>
 
         <div className="mt-12 grid grid-cols-3 gap-[46px] max900:grid-cols-1">
           {story.map((item) => (
