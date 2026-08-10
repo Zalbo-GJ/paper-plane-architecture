@@ -88,24 +88,24 @@ export default function ParkViewCaseStudyPage() {
         </div>
 
         {/* METRICS */}
-        <section className="py-[clamp(90px,12vh,140px)]">
-          <Container className="grid grid-cols-[0.9fr_1.1fr] gap-[7vw] max900:grid-cols-1 max900:gap-10">
-            <div className="border-l-[3px] border-accent pl-6">
-              <h2 className="text-[clamp(1.8rem,3.2vw,2.6rem)] font-medium uppercase leading-[1.1] text-accent">
+        <section className="py-[115px] max900:py-[70px]">
+          <Container className="grid grid-cols-[0.9fr_1.1fr] gap-[90px] max900:grid-cols-1 max900:gap-10">
+            <div className="border-l-[3px] border-[#a2472f] pl-6">
+              <h2 className="text-[clamp(35px,4vw,58px)] font-bold uppercase leading-[1.08] text-[#a2472f]">
                 Park View Early Learning Academy
               </h2>
-              <h3 className="mt-[18px] text-[1.3rem] font-medium">
+              <h3 className="mb-1 mt-[18px] text-[22px] font-bold">
                 Cookeville, Tennessee
               </h3>
-              <p className="mt-1 text-muted">Completed school transformation</p>
+              <p className="m-0 text-muted">Completed school transformation</p>
             </div>
             <div className="grid grid-cols-3 gap-x-7 gap-y-8 max560:grid-cols-1">
               {metrics.map((m) => (
                 <div key={m.k}>
-                  <div className="mb-2 text-[0.66rem] font-bold uppercase tracking-[0.14em] text-muted">
+                  <small className="mb-2 block text-[10px] uppercase tracking-[0.14em] text-muted">
                     {m.k}
-                  </div>
-                  <strong className="block text-[clamp(1.6rem,2.4vw,2.4rem)] font-medium">
+                  </small>
+                  <strong className="block text-[clamp(25px,2.6vw,40px)] text-[#163a63]">
                     {m.v}
                   </strong>
                 </div>
