@@ -156,17 +156,17 @@ export default function ParkViewCaseStudyPage() {
         </section>
 
         {/* CHALLENGE / DECISION / OUTCOME */}
-        <section className="bg-ink py-[clamp(90px,12vh,140px)] text-white">
+        <section className="bg-ink py-[115px] text-white">
           <Container className="grid grid-cols-3 gap-11 max900:grid-cols-1 max900:gap-9">
             {story.map((item) => (
-              <div
-                key={item.heading}
-                className="border-t border-white/25 pt-6"
-              >
-                <h3 className="mb-3 text-[1.35rem] font-medium">
+              <div key={item.heading}>
+                <h3
+                  className="mb-[18px] text-[clamp(30px,3.1vw,48px)] font-normal"
+                  style={serif}
+                >
                   {item.heading}
                 </h3>
-                <p className="text-[1.05rem] leading-[1.7] text-white/80">
+                <p className="m-0 text-[17px] leading-[1.7] text-white/[0.72]">
                   {item.body}
                 </p>
               </div>
