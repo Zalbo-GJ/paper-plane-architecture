@@ -40,6 +40,7 @@ const projects: WorkProject[] = [
     caption: "K–12 · Complete Renovation",
     title: "Park View School",
     featured: true,
+    image: "/park.jpeg",
   },
   {
     slug: "trousdale-county-athletic-complex",
