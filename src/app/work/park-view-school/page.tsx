@@ -115,17 +115,22 @@ export default function ParkViewCaseStudyPage() {
         </section>
 
         {/* PROJECT VISION */}
-        <section className="border-t border-line py-[clamp(100px,14vh,170px)]">
-          <Container className="grid grid-cols-[0.5fr_1.5fr] gap-[7vw] max900:grid-cols-1 max900:gap-6">
-            <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
-              Project Vision
-            </span>
+        <section className="border-t border-line py-[130px] max900:py-[80px]">
+          <Container className="grid grid-cols-[0.5fr_1.5fr] gap-[95px] max900:grid-cols-1 max900:gap-6">
+            <div className="border-l-[3px] border-[#a2472f] pl-[22px]">
+              <span className="text-[11px] uppercase tracking-[0.18em] text-muted">
+                Project Vision
+              </span>
+            </div>
             <div>
-              <h2 className="max-w-[16ch] text-[clamp(2.4rem,4.5vw,4rem)] font-medium leading-[1.03] tracking-[-0.03em]">
+              <h2
+                className="m-0 max-w-[16ch] text-[clamp(48px,6.1vw,92px)] font-normal leading-[1.01] tracking-[-0.043em]"
+                style={serif}
+              >
                 Make different generations of construction feel like one
                 school.
               </h2>
-              <p className="mt-[26px] max-w-[70ch] text-[clamp(1.1rem,1.5vw,1.35rem)] leading-[1.7] text-[#2c2a27]">
+              <p className="mt-[30px] max-w-[910px] text-[clamp(20px,1.85vw,28px)] leading-[1.52] text-[#2c2c2c]">
                 Working with ESG as the project management team, Paper Plane
                 Architecture led programming, architectural design,
                 construction documents, permitting, and limited construction
