@@ -142,14 +142,13 @@ export default function ParkViewCaseStudyPage() {
                 className="m-0 max-w-[16ch] text-[clamp(48px,6.1vw,92px)] font-normal leading-[1.01] tracking-[-0.043em]"
                 style={serif}
               >
-                Make different generations of construction feel like one
-                school.
+                Make different generations of construction feel like one school.
               </h2>
               <p className="mt-[30px] max-w-[910px] text-[clamp(20px,1.85vw,28px)] leading-[1.52] text-[#2c2c2c]">
                 Working with ESG as the project management team, Paper Plane
-                Architecture led programming, architectural design,
-                construction documents, permitting, and limited construction
-                administration for the comprehensive renovation.
+                Architecture led programming, architectural design, construction
+                documents, permitting, and limited construction administration
+                for the comprehensive renovation.
               </p>
             </div>
           </Container>
@@ -187,8 +186,7 @@ export default function ParkViewCaseStudyPage() {
                 className="m-0 max-w-[20ch] text-[clamp(46px,5.7vw,85px)] font-normal leading-[1.03] tracking-[-0.04em]"
                 style={serif}
               >
-                A complete early learning campus organized around daily
-                life.
+                A complete early learning campus organized around daily life.
               </h2>
             </div>
             <div className="bg-white p-[15px]">
@@ -222,14 +220,19 @@ export default function ParkViewCaseStudyPage() {
         </div>
 
         {/* LEARNING SPACES */}
-        <section className="py-[clamp(100px,14vh,170px)]">
+        <section className="py-[130px]">
           <Container>
-            <h2 className="mb-16 max-w-[22ch] text-[clamp(2.4rem,5vw,4.4rem)] font-medium leading-[1.05] tracking-[-0.03em]">
-              Spaces designed around the scale, movement, and curiosity of
-              young learners.
-            </h2>
+            <div className="flex min-h-[55svh] items-center">
+              <h2
+                className="m-0 max-w-[1250px] text-[clamp(52px,7vw,106px)] font-normal leading-[1.01] tracking-[-0.045em]"
+                style={serif}
+              >
+                Spaces designed around the scale, movement, and curiosity of
+                young learners.
+              </h2>
+            </div>
             <div className="grid grid-cols-[1.12fr_0.88fr] items-end gap-6 max900:grid-cols-1">
-              <div className="relative h-[clamp(360px,55vh,700px)]">
+              <div className="relative h-[min(62vw,840px)] max900:h-[360px]">
                 <Image
                   src={`${IMG}/classroom-large.jpg`}
                   alt="Renovated early learning classroom"
@@ -238,7 +241,7 @@ export default function ParkViewCaseStudyPage() {
                   className="object-cover"
                 />
               </div>
-              <div className="relative -mb-16 h-[clamp(280px,42vh,540px)] shadow-[0_22px_55px_rgba(0,0,0,0.14)] max900:mb-0">
+              <div className="relative -mb-[76px] h-[min(47vw,620px)] shadow-[0_22px_55px_rgba(0,0,0,0.14)] max900:mb-0 max900:h-[360px]">
                 <Image
                   src={`${IMG}/classroom-prek.jpg`}
                   alt="Pre-K classroom with activity areas"
@@ -248,7 +251,7 @@ export default function ParkViewCaseStudyPage() {
                 />
               </div>
             </div>
-            <p className="ml-auto mt-[110px] max-w-[46ch] border-l-[3px] border-accent pl-6 text-[1.05rem] leading-[1.75] text-[#45413d] max900:mt-12 max900:max-w-none">
+            <p className="ml-auto mt-[125px] w-[46%] border-l-[3px] border-[#a2472f] pl-[22px] text-[17px] leading-[1.72] text-[#45413d] max900:mt-12 max900:w-full">
               Twenty-nine classrooms support a planned capacity of up to 725
               students, with durable finishes, daylight, age-appropriate
               furnishings, integrated storage, and clear supervision.
@@ -257,10 +260,10 @@ export default function ParkViewCaseStudyPage() {
         </section>
 
         {/* SHARED SPACES */}
-        <section className="border-t border-line py-[clamp(100px,14vh,170px)]">
+        <section className="bg-white py-[130px]">
           <Container>
             <div className="grid grid-cols-[1.08fr_0.92fr] items-end gap-6 max900:grid-cols-1">
-              <div className="relative h-[clamp(360px,50vh,680px)]">
+              <div className="relative h-[min(60vw,810px)] max900:h-[360px]">
                 <Image
                   src={`${IMG}/cafeteria.jpg`}
                   alt="Renovated cafeteria"
@@ -269,7 +272,7 @@ export default function ParkViewCaseStudyPage() {
                   className="object-cover"
                 />
               </div>
-              <div className="relative -mb-14 h-[clamp(260px,38vh,500px)] max900:mb-0">
+              <div className="relative -mb-[70px] h-[min(45vw,610px)] max900:mb-0 max900:h-[360px]">
                 <Image
                   src={`${IMG}/kitchen.jpg`}
                   alt="Commercial kitchen"
@@ -279,15 +282,18 @@ export default function ParkViewCaseStudyPage() {
                 />
               </div>
             </div>
-            <div className="mt-[90px] grid grid-cols-[0.5fr_1.5fr] gap-[7vw] max900:mt-14 max900:grid-cols-1 max900:gap-4">
-              <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+            <div className="mt-[110px] grid grid-cols-[0.5fr_1.5fr] gap-[95px] max900:mt-14 max900:grid-cols-1 max900:gap-4">
+              <span className="text-[11px] uppercase tracking-[0.18em] text-muted">
                 Shared Spaces
               </span>
               <div>
-                <h3 className="max-w-[18ch] text-[clamp(2rem,3.6vw,3.2rem)] font-medium leading-[1.06] tracking-[-0.03em]">
+                <h3
+                  className="m-0 text-[clamp(45px,5.4vw,82px)] font-normal leading-[1.04] tracking-[-0.04em]"
+                  style={serif}
+                >
                   The renovation extends beyond classrooms.
                 </h3>
-                <p className="mt-[14px] max-w-[70ch] text-[1.08rem] leading-[1.75] text-[#444]">
+                <p className="mt-1 max-w-[790px] text-[19px] leading-[1.72] text-[#444]">
                   A renewed cafeteria, commercial kitchen, gymnasium,
                   library, administration areas, public restrooms, and
                   support spaces allow the building to serve students,
