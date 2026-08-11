@@ -175,26 +175,30 @@ export default function ParkViewCaseStudyPage() {
         </section>
 
         {/* PROGRAM / FLOOR PLAN */}
-        <section className="py-[clamp(100px,14vh,170px)]">
+        <section className="flex min-h-[100svh] items-center bg-white py-[115px]">
           <Container>
-            <div className="mb-[42px] grid grid-cols-[0.5fr_1.5fr] gap-[7vw] max900:grid-cols-1 max900:gap-4">
-              <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+            <div className="mb-[42px] grid grid-cols-[0.5fr_1.5fr] gap-[95px] max900:grid-cols-1 max900:gap-4">
+              <span className="text-[11px] uppercase tracking-[0.18em] text-muted">
                 Program
               </span>
-              <h2 className="max-w-[20ch] text-[clamp(2.2rem,4.2vw,3.6rem)] font-medium leading-[1.04] tracking-[-0.03em]">
+              <h2
+                className="m-0 text-[clamp(46px,5.7vw,85px)] font-normal leading-[1.03] tracking-[-0.04em]"
+                style={serif}
+              >
                 A complete early learning campus organized around daily
                 life.
               </h2>
             </div>
             <div className="bg-white p-[15px]">
-              <Image
-                src={`${IMG}/floor-plan.jpg`}
-                alt="Park View Early Learning Academy floor plan"
-                width={2000}
-                height={1500}
-                sizes="100vw"
-                className="h-auto w-full object-contain"
-              />
+              <div className="relative h-[min(68vw,860px)] w-full">
+                <Image
+                  src={`${IMG}/floor-plan.jpg`}
+                  alt="Park View Early Learning Academy floor plan"
+                  fill
+                  sizes="100vw"
+                  className="object-contain"
+                />
+              </div>
             </div>
           </Container>
         </section>
@@ -202,14 +206,14 @@ export default function ParkViewCaseStudyPage() {
         {/* FULLBLEED: GYMNASIUM */}
         <div className="relative h-[100svh] w-full overflow-hidden">
           <Image
-            src={`${IMG}/gymnasium.png`}
+            src={`${IMG}/gymnasium.jpg`}
             alt="Renovated gymnasium"
             fill
             sizes="100vw"
             className="object-cover"
           />
           <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_72%,rgba(0,0,0,.43))]" />
-          <div className="absolute bottom-7 left-6 z-[2] text-[0.72rem] uppercase tracking-[0.16em] text-white">
+          <div className="absolute bottom-7 left-[clamp(24px,4vw,74px)] z-[2] text-[11px] uppercase tracking-[0.16em] text-white">
             Gymnasium with stage, dressing area, and public restrooms for
             after-hours use
           </div>
