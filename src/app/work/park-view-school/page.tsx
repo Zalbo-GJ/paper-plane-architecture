@@ -178,11 +178,13 @@ export default function ParkViewCaseStudyPage() {
         <section className="flex min-h-[100svh] items-center bg-white py-[115px]">
           <Container>
             <div className="mb-[42px] grid grid-cols-[0.5fr_1.5fr] gap-[95px] max900:grid-cols-1 max900:gap-4">
-              <span className="text-[11px] uppercase tracking-[0.18em] text-muted">
-                Program
-              </span>
+              <div className="border-l-[3px] border-[#a2472f] pl-[22px]">
+                <span className="text-[11px] uppercase tracking-[0.18em] text-muted">
+                  Program
+                </span>
+              </div>
               <h2
-                className="m-0 text-[clamp(46px,5.7vw,85px)] font-normal leading-[1.03] tracking-[-0.04em]"
+                className="m-0 max-w-[20ch] text-[clamp(46px,5.7vw,85px)] font-normal leading-[1.03] tracking-[-0.04em]"
                 style={serif}
               >
                 A complete early learning campus organized around daily
