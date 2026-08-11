@@ -294,10 +294,10 @@ export default function ParkViewCaseStudyPage() {
                   The renovation extends beyond classrooms.
                 </h3>
                 <p className="mt-1 max-w-[790px] text-[19px] leading-[1.72] text-[#444]">
-                  A renewed cafeteria, commercial kitchen, gymnasium,
-                  library, administration areas, public restrooms, and
-                  support spaces allow the building to serve students,
-                  staff, families, and the broader school community.
+                  A renewed cafeteria, commercial kitchen, gymnasium, library,
+                  administration areas, public restrooms, and support spaces
+                  allow the building to serve students, staff, families, and the
+                  broader school community.
                 </p>
               </div>
             </div>
@@ -306,20 +306,22 @@ export default function ParkViewCaseStudyPage() {
 
         {/* ONE COHESIVE SCHOOL */}
         <section className="grid min-h-[90svh] grid-cols-[0.42fr_0.58fr] max900:grid-cols-1">
-          <div className="flex flex-col justify-center px-[clamp(30px,6vw,74px)] py-[clamp(70px,8vw,110px)]">
-            <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+          <div className="flex flex-col justify-center p-[clamp(70px,8vw,125px)]">
+            <span className="text-[11px] uppercase tracking-[0.18em] text-muted">
               One Cohesive School
             </span>
-            <h2 className="mb-6 mt-[18px] max-w-[14ch] text-[clamp(2.2rem,4vw,3.4rem)] font-medium leading-[1.06] tracking-[-0.03em]">
+            <h2
+              className="mb-6 mt-[15px] text-[clamp(43px,5vw,74px)] font-normal leading-[1.04] tracking-[-0.038em]"
+              style={serif}
+            >
               Clear, durable, and ready for daily use.
             </h2>
-            <p className="max-w-[46ch] text-[1.05rem] leading-[1.7] text-[#444]">
-              Consistent finishes, lighting, doors, flooring, and color
-              bring visual continuity to a building assembled across
-              several decades.
+            <p className="max-w-[46ch] text-[18px] leading-[1.7] text-[#444]">
+              Consistent finishes, lighting, doors, flooring, and color bring
+              visual continuity to a building assembled across several decades.
             </p>
           </div>
-          <div className="relative min-h-[50vh] max900:min-h-[60vh]">
+          <div className="relative min-h-[50vh] max900:min-h-[65svh]">
             <Image
               src={`${IMG}/corridor.jpg`}
               alt="Renovated school corridor"
@@ -340,9 +342,9 @@ export default function ParkViewCaseStudyPage() {
             className="object-cover"
           />
           <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_72%,rgba(0,0,0,.43))]" />
-          <div className="absolute bottom-7 left-6 z-[2] text-[0.72rem] uppercase tracking-[0.16em] text-white">
-            Outdoor gathering space and accessible connections between
-            building areas
+          <div className="absolute bottom-7 left-[clamp(24px,4vw,74px)] z-[2] text-[11px] uppercase tracking-[0.16em] text-white">
+            Outdoor gathering space and accessible connections between building
+            areas
           </div>
         </div>
 
@@ -356,12 +358,15 @@ export default function ParkViewCaseStudyPage() {
             className="object-cover"
           />
           <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,.04),rgba(0,0,0,.76))]" />
-          <Container className="relative z-[2] max-w-[1230px] py-[88px] text-white">
-            <p className="text-[clamp(2.2rem,4.5vw,3.6rem)] font-medium leading-[1.05] tracking-[-0.03em]">
-              Delivered on time. Within budget. Opened for students on July
-              24, 2026.
+          <Container className="relative z-[2] py-[88px] text-white">
+            <p
+              className="m-0 max-w-[1230px] text-[clamp(48px,6.2vw,92px)] font-normal leading-[1.04] tracking-[-0.042em]"
+              style={serif}
+            >
+              Delivered on time. Within budget. Opened for students on July 24,
+              2026.
             </p>
-            <span className="mt-7 block text-[0.72rem] uppercase tracking-[0.18em] text-white/70">
+            <span className="mt-7 block text-[11px] uppercase tracking-[0.18em] text-white/[0.68]">
               Park View Early Learning Academy · Cookeville, Tennessee
             </span>
           </Container>
