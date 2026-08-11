@@ -208,7 +208,7 @@ export default function ParkViewCaseStudyPage() {
         {/* FULLBLEED: GYMNASIUM */}
         <div className="relative h-[100svh] w-full overflow-hidden">
           <Image
-            src={`${IMG}/gymnasium.jpg`}
+            src={`${IMG}/gymnasium.jpeg`}
             alt="Renovated gymnasium"
             fill
             sizes="100vw"
