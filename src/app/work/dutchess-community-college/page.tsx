@@ -45,6 +45,33 @@ const programs = [
   },
 ];
 
+const experience = [
+  {
+    title: "Flexible Instruction",
+    body: "Rooms support lecture, demonstration, technical exercises, group work, and changing educational needs.",
+    image: `${IMG}/exp-flexible-classroom.jpg`,
+    alt: "Flexible technical classroom",
+  },
+  {
+    title: "Collaboration",
+    body: "Meeting and shared spaces connect academic programs, faculty, students, and outside partners.",
+    image: `${IMG}/exp-conference-room.jpg`,
+    alt: "Conference and instructional room",
+  },
+  {
+    title: "Faculty Support",
+    body: "Accessible work areas strengthen mentoring, advising, curriculum development, and daily coordination.",
+    image: `${IMG}/exp-faculty-support.jpg`,
+    alt: "Faculty support area",
+  },
+  {
+    title: "Clear Connections",
+    body: "Circulation and wayfinding make a complex mix of programs feel coherent and easy to navigate.",
+    image: `${IMG}/exp-corridor.jpg`,
+    alt: "Completed academic corridor",
+  },
+];
+
 export default function DutchessCaseStudyPage() {
   return (
     <>
@@ -299,6 +326,43 @@ export default function DutchessCaseStudyPage() {
                   classrooms, faculty, and student support.
                 </p>
               </div>
+            </div>
+          </Container>
+        </section>
+
+        {/* EXPERIENCE */}
+        <section className="py-[clamp(100px,14vh,170px)]">
+          <Container>
+            <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+              The Learning Experience
+            </span>
+            <h2 className="mb-[55px] mt-[18px] max-w-[14ch] text-[clamp(2.7rem,5vw,4.8rem)] font-medium leading-[0.95]">
+              Spaces built around how students learn, work, and connect.
+            </h2>
+            <div className="grid grid-cols-2 gap-4 max900:grid-cols-1">
+              {experience.map((item) => (
+                <article
+                  key={item.title}
+                  className="group relative min-h-[560px] overflow-hidden bg-[#111] text-white max900:min-h-[440px]"
+                >
+                  <Image
+                    src={item.image}
+                    alt={item.alt}
+                    fill
+                    sizes="(max-width: 900px) 100vw, 50vw"
+                    className="scale-[1.02] object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.07]"
+                  />
+                  <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_42%,rgba(0,0,0,.8))]" />
+                  <div className="absolute inset-x-[28px] bottom-[28px] z-[2]">
+                    <h3 className="text-[clamp(1.8rem,3vw,2.8rem)] leading-none">
+                      {item.title}
+                    </h3>
+                    <p className="mt-[10px] max-w-[42ch] text-[0.95rem] leading-[1.5] text-[#ddd]">
+                      {item.body}
+                    </p>
+                  </div>
+                </article>
+              ))}
             </div>
           </Container>
         </section>
