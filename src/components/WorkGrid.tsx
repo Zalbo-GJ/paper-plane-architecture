@@ -60,6 +60,7 @@ const projects: WorkProject[] = [
     sector: "higher-ed",
     caption: "Higher Education",
     title: "Dutchess Community College",
+    image: "/work1.jpeg",
     featured: true,
   },
   {
