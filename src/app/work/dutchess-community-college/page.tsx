@@ -130,7 +130,7 @@ export default function DutchessCaseStudyPage() {
         {/* EDITORIAL */}
         <section className="pb-[clamp(100px,14vh,170px)]">
           <Container className="grid grid-cols-[1.2fr_0.8fr] items-start gap-4 px-[clamp(24px,4vw,74px)] max900:grid-cols-1">
-            <div className="relative h-[clamp(460px,74vh,900px)]">
+            <div className="relative h-[clamp(460px,74vh,900px)] max900:aspect-square max900:h-auto">
               <Image
                 src={`${IMG}/editorial-automotive-shop.jpg`}
                 alt="Automotive technology training shop"
@@ -140,7 +140,7 @@ export default function DutchessCaseStudyPage() {
               />
             </div>
             <div className="grid gap-4">
-              <div className="relative h-[clamp(222px,37vh,442px)]">
+              <div className="relative h-[clamp(222px,37vh,442px)] max900:aspect-square max900:h-auto">
                 <Image
                   src={`${IMG}/editorial-computer-lab.jpg`}
                   alt="Computer learning laboratory"
@@ -149,7 +149,7 @@ export default function DutchessCaseStudyPage() {
                   className="object-cover"
                 />
               </div>
-              <div className="relative h-[clamp(222px,37vh,442px)]">
+              <div className="relative h-[clamp(222px,37vh,442px)] max900:aspect-square max900:h-auto">
                 <Image
                   src={`${IMG}/editorial-student-lounge.jpg`}
                   alt="Student lounge and informal collaboration space"
