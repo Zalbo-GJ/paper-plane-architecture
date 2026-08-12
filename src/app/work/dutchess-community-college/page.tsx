@@ -366,6 +366,51 @@ export default function DutchessCaseStudyPage() {
             </div>
           </Container>
         </section>
+
+        {/* CONSTRUCTION */}
+        <section className="bg-soft py-[clamp(95px,13vh,155px)]">
+          <Container>
+            <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+              From Planning to Construction
+            </span>
+            <h2 className="mb-[45px] mt-[18px] max-w-[16ch] text-[clamp(2.5rem,4.7vw,4.3rem)] font-medium leading-[0.98]">
+              Technical coordination becomes visible before the finished
+              spaces appear.
+            </h2>
+            <div className="grid grid-cols-2 gap-4 max900:grid-cols-1">
+              <figure className="bg-white">
+                <div className="relative aspect-[3/2]">
+                  <Image
+                    src={`${IMG}/construction-framing.jpg`}
+                    alt="Framing and building systems under construction"
+                    fill
+                    sizes="(max-width: 720px) 100vw, 50vw"
+                    className="object-cover"
+                  />
+                </div>
+                <figcaption className="p-3 text-[0.8rem] text-muted">
+                  New framing, systems, and infrastructure coordinated
+                  within the existing building.
+                </figcaption>
+              </figure>
+              <figure className="bg-white">
+                <div className="relative aspect-[3/2]">
+                  <Image
+                    src={`${IMG}/construction-academic-space.jpg`}
+                    alt="Academic space under construction"
+                    fill
+                    sizes="(max-width: 720px) 100vw, 50vw"
+                    className="object-cover"
+                  />
+                </div>
+                <figcaption className="p-3 text-[0.8rem] text-muted">
+                  Large teaching environments taking shape before finishes
+                  and equipment installation.
+                </figcaption>
+              </figure>
+            </div>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
