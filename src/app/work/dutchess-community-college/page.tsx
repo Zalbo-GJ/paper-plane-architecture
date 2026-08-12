@@ -115,6 +115,41 @@ export default function DutchessCaseStudyPage() {
             </div>
           </Container>
         </section>
+
+        {/* EDITORIAL */}
+        <section className="pb-[clamp(100px,14vh,170px)]">
+          <Container className="grid grid-cols-[1.2fr_0.8fr] items-start gap-4 max900:grid-cols-1">
+            <div className="relative h-[clamp(360px,60vh,760px)]">
+              <Image
+                src={`${IMG}/editorial-automotive-shop.jpg`}
+                alt="Automotive technology training shop"
+                fill
+                sizes="(max-width: 900px) 100vw, 55vw"
+                className="object-cover"
+              />
+            </div>
+            <div className="grid gap-4">
+              <div className="relative h-[clamp(175px,29vh,372px)]">
+                <Image
+                  src={`${IMG}/editorial-computer-lab.jpg`}
+                  alt="Computer learning laboratory"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 30vw"
+                  className="object-cover"
+                />
+              </div>
+              <div className="relative h-[clamp(175px,29vh,372px)]">
+                <Image
+                  src={`${IMG}/editorial-student-lounge.jpg`}
+                  alt="Student lounge and informal collaboration space"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 30vw"
+                  className="object-cover"
+                />
+              </div>
+            </div>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
