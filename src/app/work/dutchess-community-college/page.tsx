@@ -82,14 +82,25 @@ export default function DutchessCaseStudyPage() {
 
         {/* STORY */}
         <section className="py-[clamp(100px,14vh,170px)]">
-          <Container className="grid grid-cols-[0.75fr_1.25fr] items-start gap-[8vw] max900:grid-cols-1 max900:gap-[38px]">
+          <Container className="grid grid-cols-[0.75fr_1.25fr] items-start gap-[8vw] px-[clamp(24px,4vw,74px)] max900:grid-cols-1 max900:gap-[38px]">
             <div>
               <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
                 The Challenge
               </span>
-              <h2 className="mt-[18px] max-w-[12ch] text-[clamp(2.7rem,5vw,4.8rem)] font-medium leading-[0.95]">
-                Bring highly specialized programs together inside an
-                existing building.
+              <h2 className="mt-[18px] max-w-[12ch] text-[clamp(2.7rem,5vw,4.8rem)] font-extrabold leading-[0.95] tracking-[-0.01em]">
+                Bring highly
+                <br />
+                specialized
+                <br />
+                programs
+                <br />
+                together
+                <br />
+                inside an
+                <br />
+                existing
+                <br />
+                building.
               </h2>
             </div>
             <div>
@@ -100,7 +111,7 @@ export default function DutchessCaseStudyPage() {
                 management, computer instruction, meetings, advising, and
                 informal student collaboration.
               </p>
-              <div className="my-[48px] max-w-[46ch] border-l-[3px] border-accent pl-[25px] font-display text-[clamp(1.8rem,3.1vw,2.8rem)] font-medium leading-[1.18] tracking-[-0.03em]">
+              <div className="my-[48px] max-w-[46ch] border-l-[3px] border-accent pl-[25px] font-display text-[clamp(1.8rem,3.1vw,2.8rem)] font-normal leading-[1.18] tracking-[-0.03em]">
                 The goal was not simply to fit programs into rooms. It was
                 to create one understandable academic ecosystem.
               </div>
@@ -118,8 +129,8 @@ export default function DutchessCaseStudyPage() {
 
         {/* EDITORIAL */}
         <section className="pb-[clamp(100px,14vh,170px)]">
-          <Container className="grid grid-cols-[1.2fr_0.8fr] items-start gap-4 max900:grid-cols-1">
-            <div className="relative h-[clamp(360px,60vh,760px)]">
+          <Container className="grid grid-cols-[1.2fr_0.8fr] items-start gap-4 px-[clamp(24px,4vw,74px)] max900:grid-cols-1">
+            <div className="relative h-[clamp(460px,74vh,900px)]">
               <Image
                 src={`${IMG}/editorial-automotive-shop.jpg`}
                 alt="Automotive technology training shop"
@@ -129,7 +140,7 @@ export default function DutchessCaseStudyPage() {
               />
             </div>
             <div className="grid gap-4">
-              <div className="relative h-[clamp(175px,29vh,372px)]">
+              <div className="relative h-[clamp(222px,37vh,442px)]">
                 <Image
                   src={`${IMG}/editorial-computer-lab.jpg`}
                   alt="Computer learning laboratory"
@@ -138,7 +149,7 @@ export default function DutchessCaseStudyPage() {
                   className="object-cover"
                 />
               </div>
-              <div className="relative h-[clamp(175px,29vh,372px)]">
+              <div className="relative h-[clamp(222px,37vh,442px)]">
                 <Image
                   src={`${IMG}/editorial-student-lounge.jpg`}
                   alt="Student lounge and informal collaboration space"
