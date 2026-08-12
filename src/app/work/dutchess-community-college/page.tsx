@@ -12,6 +12,39 @@ export const metadata: Metadata = {
 
 const IMG = "/work/dutchess-community-college";
 
+const programs = [
+  {
+    n: "01",
+    title: "Automotive Technology",
+    body: "Hands-on service bays, vehicle lifts, instructional equipment, storage, and support functions planned for safe technical training.",
+  },
+  {
+    n: "02",
+    title: "Architecture & Construction",
+    body: "Computer design, project-based learning, modeling, collaboration, and faculty support arranged around how students actually work.",
+  },
+  {
+    n: "03",
+    title: "HVAC & Technical Training",
+    body: "Specialized teaching and simulation environments coordinated around equipment, utilities, power, exhaust, and flexible instruction.",
+  },
+  {
+    n: "04",
+    title: "Science Laboratories",
+    body: "Purpose-built laboratories combining durable casework, integrated utilities, instructional technology, storage, and instructor visibility.",
+  },
+  {
+    n: "05",
+    title: "Flexible Classrooms",
+    body: "Technology-enabled rooms supporting lecture, demonstration, software instruction, collaboration, and changing furniture arrangements.",
+  },
+  {
+    n: "06",
+    title: "Student & Faculty Support",
+    body: "Advising, offices, conference rooms, lounges, and shared spaces that extend learning beyond the scheduled classroom.",
+  },
+];
+
 export default function DutchessCaseStudyPage() {
   return (
     <>
@@ -158,6 +191,36 @@ export default function DutchessCaseStudyPage() {
                   className="object-cover"
                 />
               </div>
+            </div>
+          </Container>
+        </section>
+
+        {/* PROGRAMS */}
+        <section className="bg-white py-[clamp(100px,14vh,170px)]">
+          <Container>
+            <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+              Connected Academic Programs
+            </span>
+            <h2 className="mt-[18px] max-w-[14ch] text-[clamp(2.7rem,5vw,4.8rem)] font-medium leading-[0.95]">
+              Different disciplines. One coordinated learning environment.
+            </h2>
+            <div className="mt-[54px] border-t border-line">
+              {programs.map((p) => (
+                <div
+                  key={p.n}
+                  className="grid grid-cols-[90px_1fr_1fr] items-start gap-[4vw] border-b border-line py-8 max900:grid-cols-[60px_1fr]"
+                >
+                  <div className="font-display text-[2.4rem] leading-none text-accent">
+                    {p.n}
+                  </div>
+                  <h3 className="text-[clamp(1.5rem,2.3vw,2rem)] leading-[1.05]">
+                    {p.title}
+                  </h3>
+                  <p className="text-[1rem] leading-[1.6] text-muted max900:col-start-2">
+                    {p.body}
+                  </p>
+                </div>
+              ))}
             </div>
           </Container>
         </section>
