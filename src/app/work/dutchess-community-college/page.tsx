@@ -79,6 +79,42 @@ export default function DutchessCaseStudyPage() {
             className="object-cover"
           />
         </div>
+
+        {/* STORY */}
+        <section className="py-[clamp(100px,14vh,170px)]">
+          <Container className="grid grid-cols-[0.75fr_1.25fr] items-start gap-[8vw] max900:grid-cols-1 max900:gap-[38px]">
+            <div>
+              <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+                The Challenge
+              </span>
+              <h2 className="mt-[18px] max-w-[12ch] text-[clamp(2.7rem,5vw,4.8rem)] font-medium leading-[0.95]">
+                Bring highly specialized programs together inside an
+                existing building.
+              </h2>
+            </div>
+            <div>
+              <p className="text-[clamp(1.14rem,1.55vw,1.35rem)] leading-[1.6] text-[#2c2925]">
+                The project had to support very different modes of
+                learning—from automotive service and technical simulation to
+                science laboratories, architecture and construction
+                management, computer instruction, meetings, advising, and
+                informal student collaboration.
+              </p>
+              <div className="my-[48px] max-w-[46ch] border-l-[3px] border-accent pl-[25px] font-display text-[clamp(1.8rem,3.1vw,2.8rem)] font-medium leading-[1.18] tracking-[-0.03em]">
+                The goal was not simply to fit programs into rooms. It was
+                to create one understandable academic ecosystem.
+              </div>
+              <p className="text-[clamp(1.14rem,1.55vw,1.35rem)] leading-[1.6] text-[#2c2925]">
+                Paper Plane Architecture organized the building around
+                identifiable academic neighborhoods, placing
+                infrastructure-intensive spaces next to the support
+                functions they depend on while connecting departments
+                through circulation, faculty areas, student services, and
+                shared learning spaces.
+              </p>
+            </div>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
