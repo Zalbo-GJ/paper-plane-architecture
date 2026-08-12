@@ -224,6 +224,84 @@ export default function DutchessCaseStudyPage() {
             </div>
           </Container>
         </section>
+
+        {/* PLAN */}
+        <section className="bg-ink py-[clamp(100px,14vh,170px)] text-white">
+          <Container>
+            <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+              Planning Strategy
+            </span>
+            <h2 className="mb-[26px] mt-[18px] max-w-[14ch] text-[clamp(2.8rem,5.4vw,5rem)] font-medium leading-[1]">
+              Program organization makes complexity understandable.
+            </h2>
+            <p className="max-w-[62ch] text-[clamp(1.1rem,1.5vw,1.3rem)] leading-[1.7] text-white/76">
+              The floor plans coordinate specialized training, science,
+              classrooms, faculty, administration, circulation, storage, and
+              student support as one system. Each level has a clear
+              operational role while remaining connected to the overall
+              academic experience.
+            </p>
+            <div className="mt-[55px] grid grid-cols-3 gap-5 max900:grid-cols-1">
+              <div>
+                <div className="bg-white p-[14px]">
+                  <Image
+                    src={`${IMG}/plan-site.jpg`}
+                    alt="Site plan with existing campus building and new site improvements"
+                    width={2000}
+                    height={1500}
+                    sizes="(max-width: 900px) 100vw, 33vw"
+                    className="aspect-[1.55/1] h-auto w-full object-contain"
+                  />
+                </div>
+                <h3 className="font-display mx-2 mt-4 text-[1.4rem]">
+                  Site Plan
+                </h3>
+                <p className="mx-2 mb-2 mt-[7px] text-[0.89rem] text-white/70">
+                  Existing campus building, new pavilion, and expanded green
+                  space integrated with campus parking.
+                </p>
+              </div>
+              <div>
+                <div className="bg-white p-[14px]">
+                  <Image
+                    src={`${IMG}/plan-first-floor.jpg`}
+                    alt="First floor program organization plan"
+                    width={2000}
+                    height={1500}
+                    sizes="(max-width: 900px) 100vw, 33vw"
+                    className="aspect-[1.55/1] h-auto w-full object-contain"
+                  />
+                </div>
+                <h3 className="font-display mx-2 mt-4 text-[1.4rem]">
+                  First Floor
+                </h3>
+                <p className="mx-2 mb-2 mt-[7px] text-[0.89rem] text-white/70">
+                  Automotive training, classrooms, entry, administration,
+                  support functions, and service access.
+                </p>
+              </div>
+              <div>
+                <div className="bg-white p-[14px]">
+                  <Image
+                    src={`${IMG}/plan-second-floor.jpg`}
+                    alt="Second floor academic program plan"
+                    width={2000}
+                    height={1500}
+                    sizes="(max-width: 900px) 100vw, 33vw"
+                    className="aspect-[1.55/1] h-auto w-full object-contain"
+                  />
+                </div>
+                <h3 className="font-display mx-2 mt-4 text-[1.4rem]">
+                  Second Floor
+                </h3>
+                <p className="mx-2 mb-2 mt-[7px] text-[0.89rem] text-white/70">
+                  Architecture, construction management, HVAC, science,
+                  classrooms, faculty, and student support.
+                </p>
+              </div>
+            </div>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
