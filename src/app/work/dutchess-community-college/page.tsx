@@ -50,6 +50,24 @@ export default function DutchessCaseStudyPage() {
             Scroll to Explore
           </div>
         </section>
+
+        {/* MANIFESTO */}
+        <section className="py-[clamp(120px,18vh,220px)] text-center">
+          <Container className="mx-auto max-w-[880px]">
+            <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+              Workforce Education
+            </span>
+            <h2 className="mx-auto mt-[18px] max-w-[15ch] text-[clamp(3rem,7vw,6.4rem)] font-medium leading-[0.93]">
+              Students learn by doing—not only by listening.
+            </h2>
+            <p className="mx-auto mt-[34px] max-w-[56ch] text-[clamp(1.1rem,1.5vw,1.3rem)] leading-[1.6] text-muted">
+              Dutchess Community College envisioned a connected environment
+              where technical education, science, technology, faculty
+              support, and student life could operate together rather than
+              as isolated departments.
+            </p>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
