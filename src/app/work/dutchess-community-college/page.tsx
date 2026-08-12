@@ -411,6 +411,24 @@ export default function DutchessCaseStudyPage() {
             </div>
           </Container>
         </section>
+
+        {/* OUTCOME */}
+        <section className="bg-accent py-[clamp(110px,15vh,180px)] text-white">
+          <Container className="grid grid-cols-[1.05fr_0.95fr] items-end gap-[8vw] max900:grid-cols-1 max900:gap-[38px]">
+            <h2 className="max-w-[12ch] text-[clamp(3.1rem,6vw,6rem)] font-medium leading-[0.95]">
+              More than renovated rooms—a platform for student success.
+            </h2>
+            <p className="max-w-[51ch] text-[clamp(1.15rem,1.7vw,1.4rem)] leading-[1.6] text-white/93">
+              The completed and planned environments connect hands-on
+              instruction, technical skill-building, flexible teaching,
+              faculty collaboration, and student services within a
+              coherent academic identity. The project demonstrates how
+              careful planning can transform an existing building into an
+              adaptable center for workforce education and long-term
+              growth.
+            </p>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
