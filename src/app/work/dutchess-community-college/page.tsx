@@ -429,6 +429,50 @@ export default function DutchessCaseStudyPage() {
             </p>
           </Container>
         </section>
+
+        {/* GALLERY */}
+        <section className="py-[clamp(90px,12vh,150px)]">
+          <Container>
+            <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+              Project Photography
+            </span>
+            <h2 className="mb-[42px] mt-[18px] text-[clamp(2.3rem,4vw,3.4rem)] font-medium">
+              Learning spaces, support spaces, and the connections between
+              them.
+            </h2>
+            <div className="grid grid-cols-[1.2fr_0.8fr] gap-4 max900:grid-cols-1">
+              <div className="relative h-[clamp(380px,58vh,636px)]">
+                <Image
+                  src={`${IMG}/gallery-science-lab.jpg`}
+                  alt="Science teaching laboratory"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 60vw"
+                  className="object-cover"
+                />
+              </div>
+              <div className="grid gap-4">
+                <div className="relative min-h-[310px]">
+                  <Image
+                    src={`${IMG}/gallery-computer-lab.jpg`}
+                    alt="Computer laboratory"
+                    fill
+                    sizes="(max-width: 900px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
+                <div className="relative min-h-[310px]">
+                  <Image
+                    src={`${IMG}/gallery-exterior-dusk.jpg`}
+                    alt="Dutchess Community College campus exterior at dusk"
+                    fill
+                    sizes="(max-width: 900px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
+              </div>
+            </div>
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
