@@ -284,10 +284,6 @@ export default function DutchessCaseStudyPage() {
                 <h3 className="font-display mx-2 mt-4 text-[1.4rem]">
                   Site Plan
                 </h3>
-                <p className="mx-2 mb-2 mt-[7px] text-[0.89rem] text-white/70">
-                  Existing campus building, new pavilion, and expanded green
-                  space integrated with campus parking.
-                </p>
               </div>
               <div>
                 <div className="bg-white p-[14px]">
@@ -303,10 +299,6 @@ export default function DutchessCaseStudyPage() {
                 <h3 className="font-display mx-2 mt-4 text-[1.4rem]">
                   First Floor
                 </h3>
-                <p className="mx-2 mb-2 mt-[7px] text-[0.89rem] text-white/70">
-                  Automotive training, classrooms, entry, administration,
-                  support functions, and service access.
-                </p>
               </div>
               <div>
                 <div className="bg-white p-[14px]">
@@ -322,10 +314,6 @@ export default function DutchessCaseStudyPage() {
                 <h3 className="font-display mx-2 mt-4 text-[1.4rem]">
                   Second Floor
                 </h3>
-                <p className="mx-2 mb-2 mt-[7px] text-[0.89rem] text-white/70">
-                  Architecture, construction management, HVAC, science,
-                  classrooms, faculty, and student support.
-                </p>
               </div>
             </div>
           </Container>
@@ -442,7 +430,7 @@ export default function DutchessCaseStudyPage() {
               them.
             </h2>
             <div className="grid grid-cols-[1.2fr_0.8fr] gap-4 max900:grid-cols-1">
-              <div className="relative h-[clamp(380px,58vh,636px)]">
+              <div className="relative h-[clamp(380px,58vh,636px)] max900:aspect-square max900:h-auto">
                 <Image
                   src={`${IMG}/gallery-science-lab.jpg`}
                   alt="Science teaching laboratory"
@@ -452,7 +440,7 @@ export default function DutchessCaseStudyPage() {
                 />
               </div>
               <div className="grid gap-4">
-                <div className="relative min-h-[310px]">
+                <div className="relative min-h-[310px] max900:aspect-square max900:h-auto max900:min-h-0">
                   <Image
                     src={`${IMG}/gallery-computer-lab.jpg`}
                     alt="Computer laboratory"
@@ -461,7 +449,7 @@ export default function DutchessCaseStudyPage() {
                     className="object-cover"
                   />
                 </div>
-                <div className="relative min-h-[310px]">
+                <div className="relative min-h-[310px] max900:aspect-square max900:h-auto max900:min-h-0">
                   <Image
                     src={`${IMG}/gallery-exterior-dusk.jpg`}
                     alt="Dutchess Community College campus exterior at dusk"
