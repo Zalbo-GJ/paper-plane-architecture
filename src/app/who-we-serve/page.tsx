@@ -144,6 +144,17 @@ export default function WhoWeServePage() {
             ))}
           </Container>
         </div>
+
+        {/* K-12 EDUCATION */}
+        <section id="k12" className="border-t border-line py-[clamp(80px,12vh,140px)]">
+          <Container>
+            <SectorBanner
+              tag="Primary Focus"
+              title="K–12 Education"
+              image="/work/park-view-school/hero-bg.jpg"
+            />
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
