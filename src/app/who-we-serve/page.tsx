@@ -247,6 +247,19 @@ export default function WhoWeServePage() {
                 View all K–12 work →
               </Link>
             </div>
+
+            <div className="mt-[clamp(50px,7vh,80px)] max-w-[70ch] border-t-2 border-accent pt-[clamp(40px,5vh,56px)]">
+              <div className="mb-4 text-[1.35rem] font-medium">
+                Why districts work with Paper Plane
+              </div>
+              <p className="text-[clamp(1.1rem,1.6vw,1.35rem)] leading-[1.6] text-[#2c2a27]">
+                School districts choose Paper Plane because we invest the
+                time to understand the existing building, align the
+                project with available funding, and develop construction
+                documents thorough enough to reduce uncertainty — and
+                change orders — once construction begins.
+              </p>
+            </div>
           </Container>
         </section>
       </main>
