@@ -558,6 +558,63 @@ export default function WhoWeServePage() {
         <section id="healthcare" className="border-t border-line py-[clamp(80px,12vh,140px)]">
           <Container>
             <SectorBanner tag="Clinical & Care" title="Healthcare" />
+
+            <p className="max-w-[30ch] text-[clamp(1.3rem,2.4vw,2rem)] font-medium leading-[1.4]">
+              Healthcare spaces carry a higher standard — patient
+              experience, strict code and infection-control requirements,
+              and the need to keep care running throughout construction.
+            </p>
+            <p className="mb-[clamp(50px,7vh,80px)] mt-5 max-w-[60ch] text-[1.05rem] leading-[1.65] text-muted">
+              Our healthcare work includes completed clinical and facility
+              projects for Mount Sinai in Manhattan.
+            </p>
+
+            <div className="grid grid-cols-2 gap-[6vw] max900:grid-cols-1 max900:gap-11">
+              <div>
+                <div className="mb-6 border-b border-line pb-[14px] text-[1.4rem] font-medium">
+                  Common Challenges
+                </div>
+                <ul className="list-none">
+                  {[
+                    "Clinical, code, and infection-control requirements",
+                    "Renovating within occupied, operating facilities",
+                    "Multi-floor and cellar coordination in dense urban buildings",
+                    "Patient and staff experience alongside technical demands",
+                  ].map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-baseline gap-3.5 border-b border-line py-[13px] text-[1.05rem]"
+                    >
+                      <span className="h-[6px] w-[6px] flex-none translate-y-[-2px] bg-accent" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <div className="mb-6 border-b border-line pb-[14px] text-[1.4rem] font-medium">
+                  How We Help
+                </div>
+                <ul className="list-none">
+                  {[
+                    "Clinics & care facilities",
+                    "Multi-floor fit-outs & renovations",
+                    "Occupied-facility construction",
+                    "Existing-building evaluations",
+                  ].map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-baseline gap-3.5 border-b border-line py-[13px] text-[1.05rem]"
+                    >
+                      <span className="flex-none font-bold text-accent">
+                        →
+                      </span>
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
           </Container>
         </section>
       </main>
