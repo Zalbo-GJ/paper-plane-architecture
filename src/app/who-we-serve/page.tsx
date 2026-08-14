@@ -153,6 +153,69 @@ export default function WhoWeServePage() {
               title="K–12 Education"
               image="/work/park-view-school/hero-bg.jpg"
             />
+
+            <p className="max-w-[30ch] text-[clamp(1.3rem,2.4vw,2rem)] font-medium leading-[1.4]">
+              Schools are more than buildings — they&apos;re where students
+              learn, staff inspire, and communities gather. Every decision
+              touches safety, budgets, schedules, and the school day
+              itself.
+            </p>
+            <p className="mb-[clamp(50px,7vh,80px)] mt-5 max-w-[60ch] text-[1.05rem] leading-[1.65] text-muted">
+              For many districts, a school project is one of the largest
+              public investments they will make for a generation.
+            </p>
+
+            <div className="grid grid-cols-2 gap-[6vw] max900:grid-cols-1 max900:gap-11">
+              <div>
+                <div className="mb-6 border-b border-line pb-[14px] text-[1.4rem] font-medium">
+                  Common Challenges
+                </div>
+                <ul className="list-none">
+                  {[
+                    "Aging buildings with decades of additions that no longer read as one campus",
+                    "Fixed budgets and public accountability for every dollar",
+                    "Construction around an occupied, operating school",
+                    "State education-facilities review and funding documentation",
+                    "Tight summer windows to finish before the first day back",
+                    "Community and board expectations to answer to",
+                  ].map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-baseline gap-3.5 border-b border-line py-[13px] text-[1.05rem]"
+                    >
+                      <span className="h-[6px] w-[6px] flex-none translate-y-[-2px] bg-accent" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <div className="mb-6 border-b border-line pb-[14px] text-[1.4rem] font-medium">
+                  How We Help
+                </div>
+                <ul className="list-none">
+                  {[
+                    "Capital planning",
+                    "Existing-building renovations",
+                    "Campus improvements & additions",
+                    "Athletic facilities",
+                    "Occupied-building construction",
+                    "Agency approvals & funding alignment",
+                    "Construction administration through closeout",
+                  ].map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-baseline gap-3.5 border-b border-line py-[13px] text-[1.05rem]"
+                    >
+                      <span className="flex-none font-bold text-accent">
+                        →
+                      </span>
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
           </Container>
         </section>
       </main>
