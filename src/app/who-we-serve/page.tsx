@@ -405,6 +405,42 @@ export default function WhoWeServePage() {
                 </ul>
               </div>
             </div>
+
+            <div className="mt-[clamp(56px,8vh,90px)]">
+              <div className="mb-[26px] text-[1.4rem] font-medium">
+                Featured Work
+              </div>
+              <div className="grid grid-cols-3 gap-[18px] max900:grid-cols-2 max560:grid-cols-1">
+                <ProjectCard
+                  tag="Religious"
+                  title="[ Completed Church ]"
+                  body="A completed worship facility serving a growing congregation."
+                  status="Built"
+                />
+                <ProjectCard
+                  tag="Religious"
+                  title="[ Church in Progress ]"
+                  body="A new worship campus currently in construction."
+                  status="Under Construction"
+                />
+                <ProjectCard
+                  tag="Religious"
+                  title="[ Approved Church ]"
+                  body="An approved project preparing to move into construction."
+                  status="In Design"
+                />
+              </div>
+              <Link
+                href="/work"
+                className="mt-7 inline-block border-b border-accent/50 pb-[3px] text-[0.74rem] font-bold uppercase tracking-[0.14em] text-accent"
+              >
+                View all religious work — built, in progress & feasibility →
+              </Link>
+              <p className="mt-5 text-muted">
+                Churches completed, under construction, and in design —
+                plus completed feasibility studies.
+              </p>
+            </div>
           </Container>
         </section>
       </main>
