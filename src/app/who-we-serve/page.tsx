@@ -660,6 +660,66 @@ export default function WhoWeServePage() {
         <section id="public-sector" className="border-t border-line py-[clamp(80px,12vh,140px)]">
           <Container>
             <SectorBanner tag="Government & Agencies" title="Public Sector" />
+
+            <p className="max-w-[30ch] text-[clamp(1.3rem,2.4vw,2rem)] font-medium leading-[1.4]">
+              Public agencies answer to the people they serve. Their
+              projects demand accountability, accessibility, and careful
+              stewardship of public resources — the same responsibility
+              that runs through all our work.
+            </p>
+            <p className="mb-[clamp(50px,7vh,80px)] mt-5 max-w-[60ch] text-[1.05rem] leading-[1.65] text-muted">
+              Our work for public agencies includes transit and government
+              facilities — from operational spaces that keep an agency
+              running to the customer-facing areas the public uses every
+              day.
+            </p>
+
+            <div className="grid grid-cols-2 gap-[6vw] max900:grid-cols-1 max900:gap-11">
+              <div>
+                <div className="mb-6 border-b border-line pb-[14px] text-[1.4rem] font-medium">
+                  Common Challenges
+                </div>
+                <ul className="list-none">
+                  {[
+                    "Public budgets and transparent, accountable decisions",
+                    "Keeping agencies operating during renovation",
+                    "Accessibility and code for high-traffic public spaces",
+                    "Coordination across agency stakeholders and approvals",
+                  ].map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-baseline gap-3.5 border-b border-line py-[13px] text-[1.05rem]"
+                    >
+                      <span className="h-[6px] w-[6px] flex-none translate-y-[-2px] bg-accent" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <div className="mb-6 border-b border-line pb-[14px] text-[1.4rem] font-medium">
+                  How We Help
+                </div>
+                <ul className="list-none">
+                  {[
+                    "Transit & agency facilities",
+                    "Operational & back-of-house renovations",
+                    "Public-facing customer areas",
+                    "Feasibility & existing-building evaluations",
+                  ].map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-baseline gap-3.5 border-b border-line py-[13px] text-[1.05rem]"
+                    >
+                      <span className="flex-none font-bold text-accent">
+                        →
+                      </span>
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
           </Container>
         </section>
       </main>
