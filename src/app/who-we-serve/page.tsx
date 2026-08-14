@@ -74,7 +74,7 @@ function ProjectCard({
         />
       ) : (
         <div className="flex h-full w-full items-center justify-center bg-[linear-gradient(135deg,#242424,#101010)] px-6 text-center text-[0.72rem] uppercase leading-[1.8] tracking-[0.1em] text-[#777]">
-          {title} — real image
+          {title}
         </div>
       )}
       <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_45%,rgba(0,0,0,.78))]" />
