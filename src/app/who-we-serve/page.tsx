@@ -243,6 +243,17 @@ export default function WhoWeServePage() {
             </div>
           </Container>
         </section>
+
+        {/* HIGHER EDUCATION */}
+        <section id="higher-ed" className="border-t border-line py-[clamp(80px,12vh,140px)]">
+          <Container>
+            <SectorBanner
+              tag="Institutional"
+              title="Higher Education"
+              image="/work/dutchess-community-college/hero-automotive.jpg"
+            />
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
