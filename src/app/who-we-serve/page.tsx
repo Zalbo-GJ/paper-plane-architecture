@@ -794,6 +794,13 @@ export default function WhoWeServePage() {
             </Link>
           </Container>
         </section>
+
+        {/* HEALTHCARE */}
+        <section id="healthcare" className="border-t border-line py-[clamp(80px,12vh,140px)]">
+          <Container>
+            <SectorBanner tag="Clinical & Care" title="Healthcare" />
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
