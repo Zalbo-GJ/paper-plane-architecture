@@ -22,7 +22,7 @@ function SectorBanner({
   image?: string;
 }) {
   return (
-    <div className="relative mb-[clamp(50px,7vh,80px)] h-[56vh] min-h-[380px] overflow-hidden bg-[#111]">
+    <div className="isolate relative mb-[clamp(50px,7vh,80px)] h-[56vh] min-h-[380px] overflow-hidden bg-[#111]">
       {image ? (
         <Image
           src={image}
@@ -63,7 +63,7 @@ function ProjectCard({
   status?: string;
 }) {
   return (
-    <article className="group relative h-[340px] overflow-hidden bg-[#111] text-white">
+    <article className="group isolate relative h-[340px] overflow-hidden bg-[#111] text-white">
       {image ? (
         <Image
           src={image}
@@ -103,7 +103,7 @@ function ProjectCard({
 export default function WhoWeServePage() {
   return (
     <>
-      <Header />
+      <Header solid />
       <main>
         {/* INTRO */}
         <section className="pb-[clamp(70px,9vh,110px)] pt-[clamp(150px,22vh,260px)]">
