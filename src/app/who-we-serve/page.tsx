@@ -306,6 +306,26 @@ export default function WhoWeServePage() {
                 </ul>
               </div>
             </div>
+
+            <div className="mt-[clamp(56px,8vh,90px)]">
+              <div className="mb-[26px] text-[1.4rem] font-medium">
+                Featured Work
+              </div>
+              <div className="grid grid-cols-3 gap-[18px] max900:grid-cols-2 max560:grid-cols-1">
+                <ProjectCard
+                  tag="Higher Education"
+                  title="Dutchess Community College"
+                  body="Planning and renovation strategies supporting workforce development and academic growth."
+                  image="/work/dutchess-community-college/fullbleed-science-lab.jpg"
+                />
+              </div>
+              <Link
+                href="/work"
+                className="mt-7 inline-block border-b border-accent/50 pb-[3px] text-[0.74rem] font-bold uppercase tracking-[0.14em] text-accent"
+              >
+                View all higher-education work →
+              </Link>
+            </div>
           </Container>
         </section>
       </main>
