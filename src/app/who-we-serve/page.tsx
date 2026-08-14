@@ -455,6 +455,13 @@ export default function WhoWeServePage() {
             </div>
           </Container>
         </section>
+
+        {/* COMMERCIAL */}
+        <section id="commercial" className="border-t border-line bg-soft py-[clamp(80px,12vh,140px)]">
+          <Container>
+            <SectorBanner tag="Private Development" title="Commercial" />
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
