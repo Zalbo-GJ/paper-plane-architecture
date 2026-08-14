@@ -133,7 +133,7 @@ export default function WhoWeServePage() {
         <SectorNav />
 
         {/* K-12 EDUCATION */}
-        <section id="k12" className="border-t border-line py-[clamp(80px,12vh,140px)]">
+        <section id="k12" className="scroll-mt-[150px] border-t border-line py-[clamp(80px,12vh,140px)]">
           <Container>
             <SectorBanner
               tag="Primary Focus"
@@ -255,7 +255,7 @@ export default function WhoWeServePage() {
         </section>
 
         {/* HIGHER EDUCATION */}
-        <section id="higher-ed" className="border-t border-line py-[clamp(80px,12vh,140px)]">
+        <section id="higher-ed" className="scroll-mt-[150px] border-t border-line py-[clamp(80px,12vh,140px)]">
           <Container>
             <SectorBanner
               tag="Institutional"
@@ -353,7 +353,7 @@ export default function WhoWeServePage() {
         </section>
 
         {/* RELIGIOUS */}
-        <section id="religious" className="border-t border-line py-[clamp(80px,12vh,140px)]">
+        <section id="religious" className="scroll-mt-[150px] border-t border-line py-[clamp(80px,12vh,140px)]">
           <Container>
             <SectorBanner tag="Faith & Community" title="Religious" />
 
@@ -468,7 +468,7 @@ export default function WhoWeServePage() {
         </section>
 
         {/* COMMERCIAL */}
-        <section id="commercial" className="border-t border-line bg-soft py-[clamp(80px,12vh,140px)]">
+        <section id="commercial" className="scroll-mt-[150px] border-t border-line bg-soft py-[clamp(80px,12vh,140px)]">
           <Container>
             <SectorBanner tag="Private Development" title="Commercial" />
 
@@ -566,7 +566,7 @@ export default function WhoWeServePage() {
         </section>
 
         {/* HEALTHCARE */}
-        <section id="healthcare" className="border-t border-line py-[clamp(80px,12vh,140px)]">
+        <section id="healthcare" className="scroll-mt-[150px] border-t border-line py-[clamp(80px,12vh,140px)]">
           <Container>
             <SectorBanner tag="Clinical & Care" title="Healthcare" />
 
@@ -668,7 +668,7 @@ export default function WhoWeServePage() {
         </section>
 
         {/* PUBLIC SECTOR */}
-        <section id="public-sector" className="border-t border-line py-[clamp(80px,12vh,140px)]">
+        <section id="public-sector" className="scroll-mt-[150px] border-t border-line py-[clamp(80px,12vh,140px)]">
           <Container>
             <SectorBanner tag="Government & Agencies" title="Public Sector" />
 
