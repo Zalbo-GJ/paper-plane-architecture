@@ -252,6 +252,60 @@ export default function WhoWeServePage() {
               title="Higher Education"
               image="/work/dutchess-community-college/hero-automotive.jpg"
             />
+
+            <p className="mb-[clamp(50px,7vh,80px)] max-w-[30ch] text-[clamp(1.3rem,2.4vw,2rem)] font-medium leading-[1.4]">
+              Colleges need facilities that support teaching, workforce
+              development, and long-term campus planning — often while
+              classes stay in session.
+            </p>
+
+            <div className="grid grid-cols-2 gap-[6vw] max900:grid-cols-1 max900:gap-11">
+              <div>
+                <div className="mb-6 border-b border-line pb-[14px] text-[1.4rem] font-medium">
+                  Common Challenges
+                </div>
+                <ul className="list-none">
+                  {[
+                    "Aligning facilities with evolving academic and workforce programs",
+                    "Phasing growth without disrupting an active campus",
+                    "Coordinating multiple stakeholders and funding sources",
+                    "Specialized spaces — labs, training, technical facilities",
+                  ].map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-baseline gap-3.5 border-b border-line py-[13px] text-[1.05rem]"
+                    >
+                      <span className="h-[6px] w-[6px] flex-none translate-y-[-2px] bg-accent" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <div className="mb-6 border-b border-line pb-[14px] text-[1.4rem] font-medium">
+                  How We Help
+                </div>
+                <ul className="list-none">
+                  {[
+                    "Academic buildings",
+                    "Workforce-training facilities",
+                    "Master planning",
+                    "Laboratory renovations",
+                    "Campus improvements",
+                  ].map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-baseline gap-3.5 border-b border-line py-[13px] text-[1.05rem]"
+                    >
+                      <span className="flex-none font-bold text-accent">
+                        →
+                      </span>
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
           </Container>
         </section>
       </main>
