@@ -655,6 +655,13 @@ export default function WhoWeServePage() {
             </div>
           </Container>
         </section>
+
+        {/* PUBLIC SECTOR */}
+        <section id="public-sector" className="border-t border-line py-[clamp(80px,12vh,140px)]">
+          <Container>
+            <SectorBanner tag="Government & Agencies" title="Public Sector" />
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
