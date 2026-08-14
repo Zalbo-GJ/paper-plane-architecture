@@ -340,6 +340,13 @@ export default function WhoWeServePage() {
             </div>
           </Container>
         </section>
+
+        {/* RELIGIOUS */}
+        <section id="religious" className="border-t border-line py-[clamp(80px,12vh,140px)]">
+          <Container>
+            <SectorBanner tag="Faith & Community" title="Religious" />
+          </Container>
+        </section>
       </main>
       <Footer />
     </>
