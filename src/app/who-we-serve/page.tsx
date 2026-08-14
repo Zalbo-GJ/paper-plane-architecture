@@ -4,6 +4,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Container from "@/components/Container";
+import SectorNav from "@/components/SectorNav";
 
 export const metadata: Metadata = {
   title: "Who We Serve — Paper Plane Architecture",
@@ -123,27 +124,7 @@ export default function WhoWeServePage() {
           </Container>
         </section>
 
-        {/* STICKY SECTOR NAV */}
-        <div className="sticky top-0 z-30 border-y border-line bg-paper/90 backdrop-blur-md">
-          <Container className="flex gap-1.5 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-            {[
-              { id: "k12", label: "K–12 Education" },
-              { id: "higher-ed", label: "Higher Education" },
-              { id: "religious", label: "Religious" },
-              { id: "commercial", label: "Commercial" },
-              { id: "healthcare", label: "Healthcare" },
-              { id: "public-sector", label: "Public Sector" },
-            ].map((s) => (
-              <a
-                key={s.id}
-                href={`#${s.id}`}
-                className="whitespace-nowrap border-b-2 border-transparent px-5 pb-[17px] pt-5 text-[0.74rem] font-bold uppercase tracking-[0.14em] text-muted transition-colors duration-300 hover:border-accent hover:text-accent"
-              >
-                {s.label}
-              </a>
-            ))}
-          </Container>
-        </div>
+        <SectorNav />
 
         {/* K-12 EDUCATION */}
         <section id="k12" className="border-t border-line py-[clamp(80px,12vh,140px)]">
