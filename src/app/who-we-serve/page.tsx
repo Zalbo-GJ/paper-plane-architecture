@@ -216,6 +216,37 @@ export default function WhoWeServePage() {
                 </ul>
               </div>
             </div>
+
+            <div className="mt-[clamp(56px,8vh,90px)]">
+              <div className="mb-[26px] text-[1.4rem] font-medium">
+                Featured Work
+              </div>
+              <div className="grid grid-cols-3 gap-[18px] max900:grid-cols-2 max560:grid-cols-1">
+                <ProjectCard
+                  tag="Complete Renovation"
+                  title="Park View School"
+                  body="An aging, multi-era campus unified into one modern elementary school — delivered on schedule and within budget."
+                  image="/work/park-view-school/hero-bg.jpg"
+                />
+                <ProjectCard
+                  tag="K–12 Athletics"
+                  title="Trousdale County Athletic Complex"
+                  body="New athletic facilities supporting students, coaches, and community athletics."
+                  image="/work/trousdale-county-athletic-complex/fullbleed-entrance.jpg"
+                />
+                <ProjectCard
+                  tag="Athletics · Campus"
+                  title="Morgan County Tennis Complex"
+                  body="Campus athletic improvements serving both students and the surrounding community."
+                />
+              </div>
+              <Link
+                href="/work"
+                className="mt-7 inline-block border-b border-accent/50 pb-[3px] text-[0.74rem] font-bold uppercase tracking-[0.14em] text-accent"
+              >
+                View all K–12 work →
+              </Link>
+            </div>
           </Container>
         </section>
       </main>
