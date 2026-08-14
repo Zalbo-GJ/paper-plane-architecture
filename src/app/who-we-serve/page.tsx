@@ -326,6 +326,18 @@ export default function WhoWeServePage() {
                 View all higher-education work →
               </Link>
             </div>
+
+            <div className="mt-[clamp(50px,7vh,80px)] max-w-[70ch] border-t-2 border-accent pt-[clamp(40px,5vh,56px)]">
+              <div className="mb-4 text-[1.35rem] font-medium">
+                Why colleges work with Paper Plane
+              </div>
+              <p className="text-[clamp(1.1rem,1.6vw,1.35rem)] leading-[1.6] text-[#2c2a27]">
+                Colleges work with Paper Plane because we evaluate existing
+                facilities honestly, plan improvements around an active
+                campus, and coordinate the technical consultants and
+                funding sources a phased project depends on.
+              </p>
+            </div>
           </Container>
         </section>
       </main>
