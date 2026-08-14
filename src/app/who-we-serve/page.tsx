@@ -345,6 +345,66 @@ export default function WhoWeServePage() {
         <section id="religious" className="border-t border-line py-[clamp(80px,12vh,140px)]">
           <Container>
             <SectorBanner tag="Faith & Community" title="Religious" />
+
+            <p className="max-w-[30ch] text-[clamp(1.3rem,2.4vw,2rem)] font-medium leading-[1.4]">
+              Places of worship serve generations. Church projects balance
+              ministry, community, stewardship, and long-term planning —
+              decisions a congregation lives with for decades.
+            </p>
+            <p className="mb-[clamp(50px,7vh,80px)] mt-5 max-w-[60ch] text-[1.05rem] leading-[1.65] text-muted">
+              Throughout his professional career, our principal has helped
+              congregations evaluate existing facilities, plan for growth,
+              renovate worship spaces, and develop new campuses.
+            </p>
+
+            <div className="grid grid-cols-2 gap-[6vw] max900:grid-cols-1 max900:gap-11">
+              <div>
+                <div className="mb-6 border-b border-line pb-[14px] text-[1.4rem] font-medium">
+                  Common Challenges
+                </div>
+                <ul className="list-none">
+                  {[
+                    "Balancing ministry needs against a responsible budget",
+                    "Building for growth the congregation can't fully predict",
+                    "Volunteer and committee decision-making",
+                    "Agency approvals, life safety, and code for assembly spaces",
+                    "Phasing so the congregation can keep gathering during work",
+                  ].map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-baseline gap-3.5 border-b border-line py-[13px] text-[1.05rem]"
+                    >
+                      <span className="h-[6px] w-[6px] flex-none translate-y-[-2px] bg-accent" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <div className="mb-6 border-b border-line pb-[14px] text-[1.4rem] font-medium">
+                  How We Help
+                </div>
+                <ul className="list-none">
+                  {[
+                    "Feasibility studies & existing-building evaluations",
+                    "New worship & assembly facilities",
+                    "Additions & renovations",
+                    "Approvals & life-safety coordination",
+                    "Planning for phased, long-term growth",
+                  ].map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-baseline gap-3.5 border-b border-line py-[13px] text-[1.05rem]"
+                    >
+                      <span className="flex-none font-bold text-accent">
+                        →
+                      </span>
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
           </Container>
         </section>
       </main>
