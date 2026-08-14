@@ -460,6 +460,61 @@ export default function WhoWeServePage() {
         <section id="commercial" className="border-t border-line bg-soft py-[clamp(80px,12vh,140px)]">
           <Container>
             <SectorBanner tag="Private Development" title="Commercial" />
+
+            <p className="mb-[clamp(50px,7vh,80px)] max-w-[30ch] text-[clamp(1.3rem,2.4vw,2rem)] font-medium leading-[1.4]">
+              Every business investment should serve the business itself —
+              measured in speed to occupancy, cost control, and a space
+              that works the day it opens.
+            </p>
+
+            <div className="grid grid-cols-2 gap-[6vw] max900:grid-cols-1 max900:gap-11">
+              <div>
+                <div className="mb-6 border-b border-line pb-[14px] text-[1.4rem] font-medium">
+                  Common Challenges
+                </div>
+                <ul className="list-none">
+                  {[
+                    "Getting to occupancy on a schedule that protects revenue",
+                    "Controlling cost from concept through construction",
+                    "Balancing brand, function, and budget",
+                    "Coordinating tenants, landlords, and jurisdictions",
+                  ].map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-baseline gap-3.5 border-b border-line py-[13px] text-[1.05rem]"
+                    >
+                      <span className="h-[6px] w-[6px] flex-none translate-y-[-2px] bg-accent" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <div className="mb-6 border-b border-line pb-[14px] text-[1.4rem] font-medium">
+                  How We Help
+                </div>
+                <ul className="list-none">
+                  {[
+                    "Restaurants & hospitality",
+                    "Office & workplace interiors",
+                    "Retail",
+                    "Daycare & childcare facilities",
+                    "Mixed-use",
+                    "Feasibility & existing-building evaluations",
+                  ].map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-baseline gap-3.5 border-b border-line py-[13px] text-[1.05rem]"
+                    >
+                      <span className="flex-none font-bold text-accent">
+                        →
+                      </span>
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
           </Container>
         </section>
       </main>
