@@ -1,0 +1,129 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import Container from "@/components/Container";
+
+export const metadata: Metadata = {
+  title: "Who We Serve — Paper Plane Architecture",
+  description:
+    "Paper Plane Architecture works with schools, colleges, and institutions that carry the responsibility of decisions affecting people, budgets, and communities.",
+};
+
+function SectorBanner({
+  tag,
+  title,
+  image,
+}: {
+  tag: string;
+  title: string;
+  image?: string;
+}) {
+  return (
+    <div className="relative mb-[clamp(50px,7vh,80px)] h-[56vh] min-h-[380px] overflow-hidden bg-[#111]">
+      {image ? (
+        <Image
+          src={image}
+          alt={title}
+          fill
+          sizes="100vw"
+          className="object-cover"
+        />
+      ) : (
+        <div className="flex h-full w-full items-center justify-center bg-[linear-gradient(135deg,#262626,#101010)] px-[30px] text-center text-[0.78rem] uppercase leading-[1.9] tracking-[0.12em] text-[#7d7d7d]">
+          {title} — real photograph
+        </div>
+      )}
+      <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_45%,rgba(0,0,0,.72))]" />
+      <div className="absolute bottom-0 left-0 z-[2] p-[34px] sm:p-10">
+        <div className="mb-3 text-[0.7rem] font-bold uppercase tracking-[0.2em] text-white/90">
+          {tag}
+        </div>
+        <h2 className="text-[clamp(2.4rem,5vw,4.4rem)] font-medium text-white">
+          {title}
+        </h2>
+      </div>
+    </div>
+  );
+}
+
+function ProjectCard({
+  tag,
+  title,
+  body,
+  image,
+  status,
+}: {
+  tag: string;
+  title: string;
+  body: string;
+  image?: string;
+  status?: string;
+}) {
+  return (
+    <article className="group relative h-[340px] overflow-hidden bg-[#111] text-white">
+      {image ? (
+        <Image
+          src={image}
+          alt={title}
+          fill
+          sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw"
+          className="scale-[1.03] object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.09]"
+        />
+      ) : (
+        <div className="flex h-full w-full items-center justify-center bg-[linear-gradient(135deg,#242424,#101010)] px-6 text-center text-[0.72rem] uppercase leading-[1.8] tracking-[0.1em] text-[#777]">
+          {title} — real image
+        </div>
+      )}
+      <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_45%,rgba(0,0,0,.78))]" />
+      {status && (
+        <span
+          className={`absolute left-4 top-4 z-[3] px-[9px] py-[6px] text-[0.58rem] font-bold uppercase tracking-[0.14em] text-white ${
+            status === "Built" ? "bg-accent" : "bg-black/62"
+          }`}
+        >
+          {status}
+        </span>
+      )}
+      <div className="absolute inset-x-[22px] bottom-5 z-[2]">
+        <div className="mb-2 text-[0.64rem] font-bold uppercase tracking-[0.18em] text-accent">
+          {tag}
+        </div>
+        <h3 className="text-[1.4rem] font-medium leading-[1.05]">{title}</h3>
+        <p className="mt-2 max-w-[34ch] text-[0.82rem] leading-[1.45] text-[#dcdcdc]">
+          {body}
+        </p>
+      </div>
+    </article>
+  );
+}
+
+export default function WhoWeServePage() {
+  return (
+    <>
+      <Header />
+      <main>
+        {/* INTRO */}
+        <section className="pb-[clamp(70px,9vh,110px)] pt-[clamp(150px,22vh,260px)]">
+          <Container>
+            <span className="text-[0.72rem] font-bold uppercase tracking-[0.24em] text-accent">
+              Who We Serve
+            </span>
+            <h1 className="mt-[26px] max-w-[14ch] text-[clamp(3rem,8vw,7rem)] font-medium leading-[0.94] tracking-[-0.03em]">
+              Every project is different. The responsibility behind them is
+              not.
+            </h1>
+            <p className="mt-[34px] max-w-[60ch] text-[clamp(1.15rem,1.7vw,1.5rem)] leading-[1.6] text-[#2c2a27]">
+              Every owner carries the responsibility of making decisions
+              that affect people, budgets, schedules, and communities. Our
+              role is to help make those decisions with confidence — before
+              construction begins, and through every stage that follows.
+            </p>
+          </Container>
+        </section>
+      </main>
+      <Footer />
+    </>
+  );
+}
