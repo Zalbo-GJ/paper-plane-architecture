@@ -515,6 +515,19 @@ export default function WhoWeServePage() {
                 </ul>
               </div>
             </div>
+
+            <div className="mt-[clamp(50px,7vh,80px)] max-w-[70ch] border-t-2 border-accent pt-[clamp(40px,5vh,56px)]">
+              <div className="mb-4 text-[1.35rem] font-medium">
+                Why owners work with Paper Plane
+              </div>
+              <p className="text-[clamp(1.1rem,1.6vw,1.35rem)] leading-[1.6] text-[#2c2a27]">
+                Commercial owners work with Paper Plane because the same
+                disciplined documentation that keeps school projects on
+                budget keeps their projects moving — fewer surprises, fewer
+                change orders, and a confident path from planning through
+                construction.
+              </p>
+            </div>
           </Container>
         </section>
       </main>
