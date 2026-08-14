@@ -641,6 +641,18 @@ export default function WhoWeServePage() {
                 View all healthcare work →
               </Link>
             </div>
+
+            <div className="mt-[clamp(50px,7vh,80px)] max-w-[70ch] border-t-2 border-accent pt-[clamp(40px,5vh,56px)]">
+              <div className="mb-4 text-[1.35rem] font-medium">
+                Why healthcare clients work with Paper Plane
+              </div>
+              <p className="text-[clamp(1.1rem,1.6vw,1.35rem)] leading-[1.6] text-[#2c2a27]">
+                Healthcare clients work with Paper Plane because we handle
+                the technical demands — code, infection control,
+                occupied-facility construction — without losing sight of
+                the patients and staff who use the space every day.
+              </p>
+            </div>
           </Container>
         </section>
       </main>
