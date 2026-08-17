@@ -33,7 +33,7 @@ function SectorBanner({
         />
       ) : (
         <div className="flex h-full w-full items-center justify-center bg-[linear-gradient(135deg,#262626,#101010)] px-[30px] text-center text-[0.78rem] uppercase leading-[1.9] tracking-[0.12em] text-[#7d7d7d]">
-          {title} — real photograph
+          {title}
         </div>
       )}
       <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent_45%,rgba(0,0,0,.72))]" />
@@ -528,6 +528,33 @@ export default function WhoWeServePage() {
                 construction.
               </p>
             </div>
+
+            <div className="mt-[clamp(50px,7vh,80px)] border-t border-line pt-[clamp(36px,5vh,52px)]">
+              <div className="mb-[22px] text-[1.25rem] font-medium">
+                Representative Experience
+              </div>
+              <ul className="flex flex-wrap gap-[10px_12px]">
+                {[
+                  "Restaurants",
+                  "Office Interiors",
+                  "Retail",
+                  "Daycare",
+                  "Mixed-Use",
+                  "Hospitality Renovations",
+                ].map((item) => (
+                  <li
+                    key={item}
+                    className="border border-line px-[18px] py-[10px] text-[0.95rem] tracking-[0.02em]"
+                  >
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <p className="mt-[26px] italic text-muted">
+              Featured commercial projects will be added as photography is
+              completed.
+            </p>
           </Container>
         </section>
       </main>
