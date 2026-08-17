@@ -551,10 +551,6 @@ export default function WhoWeServePage() {
                 ))}
               </ul>
             </div>
-            <p className="mt-[26px] italic text-muted">
-              Featured commercial projects will be added as photography is
-              completed.
-            </p>
           </Container>
         </section>
       </main>
