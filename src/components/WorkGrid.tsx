@@ -65,6 +65,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/charter-campus/index.html",
   },
   {
+    slug: "ezel-roof-replacement",
+    sector: "k12",
+    caption: "K–12 · Capital Improvement",
+    title: "Ezel Elementary School Roof Replacement",
+    image: "/work/ezel-roof-replacement/hero.jpg",
+    staticHtml: "/work/ezel-roof-replacement/index.html",
+  },
+  {
     slug: "dutchess-community-college",
     sector: "higher-ed",
     caption: "Higher Education",
