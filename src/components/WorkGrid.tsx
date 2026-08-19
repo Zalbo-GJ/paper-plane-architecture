@@ -73,6 +73,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/ezel-roof-replacement/index.html",
   },
   {
+    slug: "school-restroom-modernization",
+    sector: "k12",
+    caption: "K–12 · Modernization",
+    title: "School Restroom Modernization",
+    image: "/work/school-restroom-modernization/hero.jpg",
+    staticHtml: "/work/school-restroom-modernization/index.html",
+  },
+  {
     slug: "dutchess-community-college",
     sector: "higher-ed",
     caption: "Higher Education",
