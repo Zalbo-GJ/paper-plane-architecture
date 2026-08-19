@@ -20,6 +20,7 @@ type WorkProject = {
   title: string;
   featured?: boolean;
   image?: string;
+  staticHtml?: string;
 };
 
 const filters: { key: "featured" | "all" | Sector; label: string }[] = [
@@ -54,6 +55,14 @@ const projects: WorkProject[] = [
     sector: "k12",
     caption: "K–12 · Athletics · Campus",
     title: "Morgan County Tennis Complex",
+  },
+  {
+    slug: "charter-campus",
+    sector: "k12",
+    caption: "K–12 · Master Planning",
+    title: "Charter Middle & High School Campus",
+    image: "/work/charter-campus/hero.jpg",
+    staticHtml: "/work/charter-campus/index.html",
   },
   {
     slug: "dutchess-community-college",
@@ -148,11 +157,11 @@ const projects: WorkProject[] = [
 ];
 
 function WorkCard({ project }: { project: WorkProject }) {
-  return (
-    <Link
-      href={`/work/${project.slug}`}
-      className="group relative block aspect-[4/3] overflow-hidden bg-[#111] text-white max900:aspect-[3/2]"
-    >
+  const className =
+    "group relative block aspect-[4/3] overflow-hidden bg-[#111] text-white max900:aspect-[3/2]";
+
+  const content = (
+    <>
       {project.image ? (
         <Image
           src={project.image}
@@ -175,6 +184,20 @@ function WorkCard({ project }: { project: WorkProject }) {
           {project.title}
         </h3>
       </div>
+    </>
+  );
+
+  if (project.staticHtml) {
+    return (
+      <a href={project.staticHtml} className={className}>
+        {content}
+      </a>
+    );
+  }
+
+  return (
+    <Link href={`/work/${project.slug}`} className={className}>
+      {content}
     </Link>
   );
 }
