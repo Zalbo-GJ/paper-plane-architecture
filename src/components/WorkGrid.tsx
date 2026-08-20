@@ -67,6 +67,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/morgan-county-track-field/index.html",
   },
   {
+    slug: "trousdale-county-elementary",
+    sector: "k12",
+    caption: "K–12 · Roof Replacement",
+    title: "Trousdale County Elementary School",
+    image: "/work/trousdale-county-elementary/hero.jpg",
+    staticHtml: "/work/trousdale-county-elementary/index.html",
+  },
+  {
     slug: "charter-campus",
     sector: "k12",
     caption: "K–12 · Master Planning",
