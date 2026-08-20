@@ -81,6 +81,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/school-restroom-modernization/index.html",
   },
   {
+    slug: "schs-athletic-performance-center",
+    sector: "k12",
+    caption: "K–12 · Athletics",
+    title: "Stewarts Creek Athletic Performance Center",
+    image: "/work/schs-athletic-performance-center/hero.jpg",
+    staticHtml: "/work/schs-athletic-performance-center/index.html",
+  },
+  {
     slug: "dutchess-community-college",
     sector: "higher-ed",
     caption: "Higher Education",
