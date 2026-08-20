@@ -59,6 +59,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/morgan-county-tennis/index.html",
   },
   {
+    slug: "morgan-county-track-field",
+    sector: "k12",
+    caption: "K–12 · Athletics",
+    title: "Morgan County High School Track & Field",
+    image: "/work/morgan-county-track-field/hero.jpg",
+    staticHtml: "/work/morgan-county-track-field/index.html",
+  },
+  {
     slug: "charter-campus",
     sector: "k12",
     caption: "K–12 · Master Planning",
