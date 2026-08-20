@@ -55,6 +55,8 @@ const projects: WorkProject[] = [
     sector: "k12",
     caption: "K–12 · Athletics · Campus",
     title: "Morgan County Tennis Complex",
+    image: "/work/morgan-county-tennis/hero.jpg",
+    staticHtml: "/work/morgan-county-tennis/index.html",
   },
   {
     slug: "charter-campus",
