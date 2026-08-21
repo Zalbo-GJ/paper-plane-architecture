@@ -55,15 +55,21 @@ function ProjectCard({
   body,
   image,
   status,
+  href,
 }: {
   tag: string;
   title: string;
   body: string;
   image?: string;
   status?: string;
+  href?: string;
 }) {
+  const Wrapper = href ? "a" : "article";
   return (
-    <article className="group isolate relative h-[340px] overflow-hidden bg-[#111] text-white">
+    <Wrapper
+      {...(href ? { href } : {})}
+      className="group isolate relative h-[340px] overflow-hidden bg-[#111] text-white"
+    >
       {image ? (
         <Image
           src={image}
@@ -96,7 +102,7 @@ function ProjectCard({
           {body}
         </p>
       </div>
-    </article>
+    </Wrapper>
   );
 }
 
@@ -207,18 +213,22 @@ export default function WhoWeServePage() {
                   tag="Complete Renovation"
                   title="Park View School"
                   body="An aging, multi-era campus unified into one modern elementary school — delivered on schedule and within budget."
-                  image="/work/park-view-school/hero-bg.jpg"
+                  image="/park.jpeg"
+                  href="/work/park-view-school"
                 />
                 <ProjectCard
                   tag="K–12 Athletics"
                   title="Trousdale County Athletic Complex"
                   body="New athletic facilities supporting students, coaches, and community athletics."
-                  image="/work/trousdale-county-athletic-complex/fullbleed-entrance.jpg"
+                  image="/work2.jpeg"
+                  href="/work/trousdale-county-athletic-complex"
                 />
                 <ProjectCard
                   tag="Athletics · Campus"
                   title="Morgan County Tennis Complex"
                   body="Campus athletic improvements serving both students and the surrounding community."
+                  image="/work/morgan-county-tennis/hero.jpg"
+                  href="/work/morgan-county-tennis/index.html"
                 />
               </div>
               <Link
@@ -316,7 +326,8 @@ export default function WhoWeServePage() {
                   tag="Higher Education"
                   title="Dutchess Community College"
                   body="Planning and renovation strategies supporting workforce development and academic growth."
-                  image="/work/dutchess-community-college/fullbleed-science-lab.jpg"
+                  image="/work1.jpeg"
+                  href="/work/dutchess-community-college"
                 />
               </div>
               <Link
