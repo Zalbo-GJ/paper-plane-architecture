@@ -161,10 +161,12 @@ const projects: WorkProject[] = [
     featured: true,
   },
   {
-    slug: "commercial-2",
+    slug: "74-unit-apartment-community",
     sector: "commercial",
-    caption: "Commercial · Interiors",
-    title: "[ Commercial Project ]",
+    caption: "Commercial · Residential Development",
+    title: "74-Unit Apartment Community",
+    image: "/work/74-unit-apartment-community/hero.jpg",
+    staticHtml: "/work/74-unit-apartment-community/index.html",
   },
   {
     slug: "mount-sinai-108-delancey",
