@@ -152,10 +152,12 @@ const projects: WorkProject[] = [
     title: "[ Church Feasibility Studies ]",
   },
   {
-    slug: "commercial-1",
+    slug: "van-siclen-avenue",
     sector: "commercial",
-    caption: "Commercial",
-    title: "[ Commercial Project ]",
+    caption: "Commercial · Residential Development",
+    title: "146A Van Siclen Avenue",
+    image: "/work/van-siclen-avenue/hero.jpg",
+    staticHtml: "/work/van-siclen-avenue/index.html",
     featured: true,
   },
   {
