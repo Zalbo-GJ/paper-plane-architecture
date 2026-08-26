@@ -185,6 +185,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/avo-taco/index.html",
   },
   {
+    slug: "bon-bon",
+    sector: "commercial",
+    caption: "Commercial · Retail + Logistics",
+    title: "Bon Bon",
+    image: "/work/bon-bon/hero.jpg",
+    staticHtml: "/work/bon-bon/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
