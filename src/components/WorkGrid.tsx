@@ -177,6 +177,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/alpha-omega-community-center/index.html",
   },
   {
+    slug: "avo-taco",
+    sector: "commercial",
+    caption: "Commercial · Hospitality",
+    title: "AVO TACO",
+    image: "/work/avo-taco/hero.jpg",
+    staticHtml: "/work/avo-taco/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
