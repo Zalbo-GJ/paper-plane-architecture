@@ -169,6 +169,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/74-unit-apartment-community/index.html",
   },
   {
+    slug: "alpha-omega-community-center",
+    sector: "commercial",
+    caption: "Commercial · Community Center",
+    title: "Alpha & Omega Family + Community Center",
+    image: "/work/alpha-omega-community-center/hero.jpg",
+    staticHtml: "/work/alpha-omega-community-center/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
