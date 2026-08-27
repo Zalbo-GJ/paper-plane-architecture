@@ -209,6 +209,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/canine-wellness-recovery-center/index.html",
   },
   {
+    slug: "affordable-mechanix",
+    sector: "commercial",
+    caption: "Commercial · Automotive Service",
+    title: "Affordable Mechanix",
+    image: "/work/affordable-mechanix/hero.jpg",
+    staticHtml: "/work/affordable-mechanix/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
