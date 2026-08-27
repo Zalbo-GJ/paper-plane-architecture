@@ -225,6 +225,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/mixed-use-retail-development/index.html",
   },
   {
+    slug: "restaurant-renovation",
+    sector: "commercial",
+    caption: "Commercial · Hospitality",
+    title: "Restaurant Renovation",
+    image: "/work/restaurant-renovation/hero.jpg",
+    staticHtml: "/work/restaurant-renovation/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
