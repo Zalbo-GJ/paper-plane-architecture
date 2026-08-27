@@ -153,8 +153,8 @@ const projects: WorkProject[] = [
   },
   {
     slug: "first-church-of-latter-rain",
-    sector: "religious",
-    caption: "Religious · Renovation + Expansion",
+    sector: "commercial",
+    caption: "Commercial · Renovation + Expansion",
     title: "First Church of Latter Rain",
     image: "/work/first-church-of-latter-rain/hero.jpg",
     staticHtml: "/work/first-church-of-latter-rain/index.html",
