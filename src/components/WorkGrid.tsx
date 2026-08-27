@@ -193,6 +193,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/bon-bon/index.html",
   },
   {
+    slug: "canine-wellness-recovery-center",
+    sector: "commercial",
+    caption: "Commercial · Specialty Care",
+    title: "Canine Wellness + Recovery Center",
+    image: "/work/canine-wellness-recovery-center/hero.jpg",
+    staticHtml: "/work/canine-wellness-recovery-center/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
