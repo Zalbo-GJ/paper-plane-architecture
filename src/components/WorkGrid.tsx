@@ -217,6 +217,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/affordable-mechanix/index.html",
   },
   {
+    slug: "mixed-use-retail-development",
+    sector: "commercial",
+    caption: "Commercial · Retail",
+    title: "Mixed-Use Retail Development",
+    image: "/work/mixed-use-retail-development/hero.jpg",
+    staticHtml: "/work/mixed-use-retail-development/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
