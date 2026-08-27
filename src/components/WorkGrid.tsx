@@ -152,6 +152,14 @@ const projects: WorkProject[] = [
     title: "[ Church Feasibility Studies ]",
   },
   {
+    slug: "first-church-of-latter-rain",
+    sector: "religious",
+    caption: "Religious · Renovation + Expansion",
+    title: "First Church of Latter Rain",
+    image: "/work/first-church-of-latter-rain/hero.jpg",
+    staticHtml: "/work/first-church-of-latter-rain/index.html",
+  },
+  {
     slug: "van-siclen-avenue",
     sector: "commercial",
     caption: "Commercial · Residential Development",
