@@ -273,6 +273,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/superior-commons/index.html",
   },
   {
+    slug: "wish-on-a-star",
+    sector: "commercial",
+    caption: "Commercial · Early Learning + Childcare",
+    title: "Wish on a Star Daycare",
+    image: "/work/wish-on-a-star/hero.jpg",
+    staticHtml: "/work/wish-on-a-star/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
