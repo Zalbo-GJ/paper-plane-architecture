@@ -28,7 +28,7 @@ export default function Header({ solid = false }: { solid?: boolean }) {
       <header
         className={`fixed inset-x-0 top-0 z-40 w-full ${
           solid
-            ? "border-b border-line bg-paper/95 text-ink backdrop-blur-md"
+            ? "border-b border-line bg-paper text-ink"
             : "text-white mix-blend-difference"
         }`}
       >
