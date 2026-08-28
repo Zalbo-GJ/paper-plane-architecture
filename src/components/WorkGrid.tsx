@@ -233,6 +233,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/restaurant-renovation/index.html",
   },
   {
+    slug: "tronewood-street",
+    sector: "commercial",
+    caption: "Commercial · Residential Development",
+    title: "Tronewood Street",
+    image: "/work/tronewood-street/hero.jpg",
+    staticHtml: "/work/tronewood-street/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
