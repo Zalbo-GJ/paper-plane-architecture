@@ -265,6 +265,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/blalock-beauty-college/index.html",
   },
   {
+    slug: "superior-commons",
+    sector: "commercial",
+    caption: "Commercial · Mixed-Use Community Development",
+    title: "Superior Commons",
+    image: "/work/superior-commons/hero.jpg",
+    staticHtml: "/work/superior-commons/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
