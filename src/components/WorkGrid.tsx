@@ -257,6 +257,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/barnes-chapel/index.html",
   },
   {
+    slug: "blalock-beauty-college",
+    sector: "commercial",
+    caption: "Commercial · Academic + Professional Training",
+    title: "Blalock Beauty College",
+    image: "/work/blalock-beauty-college/hero.jpg",
+    staticHtml: "/work/blalock-beauty-college/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
