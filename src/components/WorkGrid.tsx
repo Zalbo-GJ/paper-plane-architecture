@@ -241,6 +241,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/tronewood-street/index.html",
   },
   {
+    slug: "shining-smiles-day-care",
+    sector: "commercial",
+    caption: "Commercial · Childcare",
+    title: "Shining Smiles Day Care Expansion",
+    image: "/work/shining-smiles-day-care/hero.jpg",
+    staticHtml: "/work/shining-smiles-day-care/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
