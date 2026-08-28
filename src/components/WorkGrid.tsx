@@ -249,6 +249,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/shining-smiles-day-care/index.html",
   },
   {
+    slug: "barnes-chapel",
+    sector: "commercial",
+    caption: "Commercial · Funeral Home",
+    title: "Barnes Chapel & Mortuary Services",
+    image: "/work/barnes-chapel/hero.jpg",
+    staticHtml: "/work/barnes-chapel/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
