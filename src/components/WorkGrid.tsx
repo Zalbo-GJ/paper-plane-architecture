@@ -289,6 +289,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/kaya-bliss-dispensary/index.html",
   },
   {
+    slug: "egeo-restaurant",
+    sector: "commercial",
+    caption: "Commercial · Hospitality",
+    title: "Egeo Restaurant",
+    image: "/work/egeo-restaurant/hero.jpg",
+    staticHtml: "/work/egeo-restaurant/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
