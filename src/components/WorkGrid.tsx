@@ -345,6 +345,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/atwell-suites-dallas/index.html",
   },
   {
+    slug: "hotel-portfolio",
+    sector: "commercial",
+    caption: "Commercial · Hospitality Portfolio",
+    title: "Multi-Hotel Development Program",
+    image: "/work/hotel-portfolio/hero.jpg",
+    staticHtml: "/work/hotel-portfolio/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
