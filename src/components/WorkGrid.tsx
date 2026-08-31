@@ -297,6 +297,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/egeo-restaurant/index.html",
   },
   {
+    slug: "roadhouse-prime",
+    sector: "commercial",
+    caption: "Commercial · Hospitality",
+    title: "Roadhouse Prime",
+    image: "/work/roadhouse-prime/hero.jpg",
+    staticHtml: "/work/roadhouse-prime/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
