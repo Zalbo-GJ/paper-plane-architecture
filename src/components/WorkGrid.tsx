@@ -337,6 +337,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/queens-early-childhood-center/index.html",
   },
   {
+    slug: "atwell-suites-dallas",
+    sector: "commercial",
+    caption: "Commercial · Hospitality",
+    title: "Atwell Suites — Dallas",
+    image: "/work/atwell-suites-dallas/hero.jpg",
+    staticHtml: "/work/atwell-suites-dallas/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
