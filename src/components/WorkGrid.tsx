@@ -321,6 +321,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/slappin-chick/index.html",
   },
   {
+    slug: "brooklyn-early-childhood-center",
+    sector: "commercial",
+    caption: "Commercial · Early Childhood Education",
+    title: "Brooklyn Early Childhood Center",
+    image: "/work/brooklyn-early-childhood-center/hero.jpg",
+    staticHtml: "/work/brooklyn-early-childhood-center/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
