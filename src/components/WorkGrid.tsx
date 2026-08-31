@@ -281,6 +281,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/wish-on-a-star/index.html",
   },
   {
+    slug: "kaya-bliss-dispensary",
+    sector: "commercial",
+    caption: "Commercial · Retail",
+    title: "Kaya Bliss Dispensary",
+    image: "/work/kaya-bliss-dispensary/hero.jpg",
+    staticHtml: "/work/kaya-bliss-dispensary/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
