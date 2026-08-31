@@ -329,6 +329,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/brooklyn-early-childhood-center/index.html",
   },
   {
+    slug: "queens-early-childhood-center",
+    sector: "commercial",
+    caption: "Commercial · Early Childhood Education",
+    title: "Queens Early Childhood Center",
+    image: "/work/queens-early-childhood-center/hero.jpg",
+    staticHtml: "/work/queens-early-childhood-center/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
