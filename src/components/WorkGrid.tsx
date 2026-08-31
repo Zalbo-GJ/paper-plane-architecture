@@ -305,6 +305,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/roadhouse-prime/index.html",
   },
   {
+    slug: "manhattan-jazz-bar",
+    sector: "commercial",
+    caption: "Commercial · Hospitality",
+    title: "Manhattan Jazz Bar",
+    image: "/work/manhattan-jazz-bar/hero.jpg",
+    staticHtml: "/work/manhattan-jazz-bar/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
