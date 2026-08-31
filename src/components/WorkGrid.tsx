@@ -300,6 +300,8 @@ const projects: WorkProject[] = [
     sector: "public-sector",
     caption: "Public Sector · Transit",
     title: "MTA — Bus Operators' Facility",
+    image: "/work/mta-bus-operators-facility/hero.jpg",
+    staticHtml: "/work/mta-bus-operators-facility/index.html",
     featured: true,
   },
   {
