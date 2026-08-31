@@ -313,6 +313,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/manhattan-jazz-bar/index.html",
   },
   {
+    slug: "slappin-chick",
+    sector: "commercial",
+    caption: "Commercial · Hospitality",
+    title: "Slappin Chick",
+    image: "/work/slappin-chick/hero.jpg",
+    staticHtml: "/work/slappin-chick/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
