@@ -285,6 +285,8 @@ const projects: WorkProject[] = [
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
     title: "Mount Sinai Clinic — 108 Delancey",
+    image: "/work/mount-sinai-108-delancey/hero.jpg",
+    staticHtml: "/work/mount-sinai-108-delancey/index.html",
     featured: true,
   },
   {
