@@ -353,6 +353,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/hotel-portfolio/index.html",
   },
   {
+    slug: "la-quinta-missouri",
+    sector: "commercial",
+    caption: "Commercial · Hospitality Renovation",
+    title: "La Quinta Hotel Renovation",
+    image: "/work/la-quinta-missouri/hero.jpg",
+    staticHtml: "/work/la-quinta-missouri/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
