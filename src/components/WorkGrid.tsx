@@ -409,6 +409,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/panatha-usa-sports-complex/index.html",
   },
   {
+    slug: "mcminnville-city-hall",
+    sector: "public-sector",
+    caption: "Public Sector · Civic Modernization",
+    title: "McMinnville City Hall Modernization",
+    image: "/work/mcminnville-city-hall/hero.jpg",
+    staticHtml: "/work/mcminnville-city-hall/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
