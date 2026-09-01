@@ -393,6 +393,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/shreveport-residential-community/index.html",
   },
   {
+    slug: "houston-section-8-development",
+    sector: "commercial",
+    caption: "Commercial · Affordable Housing",
+    title: "Houston Section 8 Residential Development",
+    image: "/work/houston-section-8-development/hero.jpg",
+    staticHtml: "/work/houston-section-8-development/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
