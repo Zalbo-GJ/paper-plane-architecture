@@ -369,6 +369,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/home2-suites-independence/index.html",
   },
   {
+    slug: "dayton-residential-community",
+    sector: "commercial",
+    caption: "Commercial · Residential Development",
+    title: "Dayton Residential Community",
+    image: "/work/dayton-residential-community/hero.jpg",
+    staticHtml: "/work/dayton-residential-community/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
