@@ -361,6 +361,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/la-quinta-missouri/index.html",
   },
   {
+    slug: "home2-suites-independence",
+    sector: "commercial",
+    caption: "Commercial · Hospitality",
+    title: "Home2 Suites by Hilton — Independence, MI",
+    image: "/work/home2-suites-independence/hero.jpg",
+    staticHtml: "/work/home2-suites-independence/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
