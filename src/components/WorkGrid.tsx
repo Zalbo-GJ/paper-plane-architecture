@@ -401,6 +401,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/houston-section-8-development/index.html",
   },
   {
+    slug: "panatha-usa-sports-complex",
+    sector: "commercial",
+    caption: "Commercial · Sports + Recreation",
+    title: "Panatha USA Sports Complex",
+    image: "/work/panatha-usa-sports-complex/hero.jpg",
+    staticHtml: "/work/panatha-usa-sports-complex/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
