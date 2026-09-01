@@ -437,6 +437,8 @@ const projects: WorkProject[] = [
     sector: "public-sector",
     caption: "Public Sector · Jamaica, Queens",
     title: "DMV — Customer Area Renovation",
+    image: "/work/dmv-customer-area/hero.jpg",
+    staticHtml: "/work/dmv-customer-area/index.html",
   },
   {
     slug: "tn-government-feasibility",
