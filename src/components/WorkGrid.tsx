@@ -385,6 +385,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/multifamily-rezoning/index.html",
   },
   {
+    slug: "shreveport-residential-community",
+    sector: "commercial",
+    caption: "Commercial · Residential Rezoning",
+    title: "Shreveport Residential Community",
+    image: "/work/shreveport-residential-community/hero.jpg",
+    staticHtml: "/work/shreveport-residential-community/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
