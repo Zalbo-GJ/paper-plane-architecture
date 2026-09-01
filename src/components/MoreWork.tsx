@@ -17,21 +17,21 @@ const moreWork: WorkItem[] = [
     sector: "K-12 Athletics",
     description:
       "New construction serving students, coaches, and community athletics.",
-    image: "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=2200&q=80",
+    image: "/work2.jpeg",
   },
   {
     slug: "dutchess-community-college",
     title: "Dutchess Community College",
     sector: "Higher Education",
     description: "Academic planning and workforce-training expansion.",
-    image: "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=2200&q=80",
+    image: "/work1.jpeg",
   },
 ];
 
 function WorkCard({ item }: { item: WorkItem }) {
   return (
     <Link
-      href="#"
+      href={`/work/${item.slug}`}
       className="group relative block h-[64vh] min-h-[420px] overflow-hidden bg-[#111] text-white max900:h-[52vh]"
     >
       <Image
