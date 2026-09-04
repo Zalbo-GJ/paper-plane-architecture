@@ -377,6 +377,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/dayton-residential-community/index.html",
   },
   {
+    slug: "multifamily-rezoning",
+    sector: "commercial",
+    caption: "Commercial · Residential Rezoning",
+    title: "Multifamily Rezoning",
+    image: "/work/multifamily-rezoning/hero.jpg",
+    staticHtml: "/work/multifamily-rezoning/index.html",
+  },
+  {
     slug: "mount-sinai-108-delancey",
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
