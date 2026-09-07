@@ -123,43 +123,6 @@ const projects: WorkProject[] = [
     featured: true,
   },
   {
-    slug: "church-1",
-    sector: "religious",
-    caption: "Religious",
-    title: "[ Completed Church — Florida ]",
-    featured: true,
-  },
-  {
-    slug: "church-2",
-    sector: "religious",
-    caption: "Religious",
-    title: "[ Completed Church — Florida ]",
-  },
-  {
-    slug: "church-3",
-    sector: "religious",
-    caption: "Religious · Louisiana",
-    title: "[ Church in Progress ]",
-  },
-  {
-    slug: "church-4",
-    sector: "religious",
-    caption: "Religious · Louisiana",
-    title: "[ Approved Church — SFM ]",
-  },
-  {
-    slug: "church-5",
-    sector: "religious",
-    caption: "Religious · Brooklyn, NY",
-    title: "[ Approved Church — Brooklyn ]",
-  },
-  {
-    slug: "church-feasibility",
-    sector: "religious",
-    caption: "Religious · Feasibility",
-    title: "[ Church Feasibility Studies ]",
-  },
-  {
     slug: "first-church-of-latter-rain",
     sector: "commercial",
     caption: "Commercial · Renovation + Expansion",
@@ -455,12 +418,6 @@ const projects: WorkProject[] = [
     title: "DMV — Customer Area Renovation",
     image: "/work/dmv-customer-area/hero.jpg",
     staticHtml: "/work/dmv-customer-area/index.html",
-  },
-  {
-    slug: "tn-government-feasibility",
-    sector: "public-sector",
-    caption: "Public Sector · Tennessee",
-    title: "Government Feasibility Study",
   },
 ];
 
