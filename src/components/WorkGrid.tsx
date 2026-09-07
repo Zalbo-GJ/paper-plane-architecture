@@ -163,6 +163,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/mount-olive-baptist-church/index.html",
   },
   {
+    slug: "mt-carmel-ministries",
+    sector: "religious",
+    caption: "Religious",
+    title: "Mt. Carmel Ministries",
+    image: "/work/mt-carmel-ministries/hero.jpg",
+    staticHtml: "/work/mt-carmel-ministries/index.html",
+  },
+  {
     slug: "first-church-of-latter-rain",
     sector: "commercial",
     caption: "Commercial · Renovation + Expansion",
