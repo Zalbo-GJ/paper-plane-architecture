@@ -155,6 +155,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/hollywood-baptist-church/index.html",
   },
   {
+    slug: "mount-olive-baptist-church",
+    sector: "religious",
+    caption: "Religious · New Sanctuary",
+    title: "Mount Olive Baptist Church",
+    image: "/work/mount-olive-baptist-church/hero.jpg",
+    staticHtml: "/work/mount-olive-baptist-church/index.html",
+  },
+  {
     slug: "first-church-of-latter-rain",
     sector: "commercial",
     caption: "Commercial · Renovation + Expansion",
