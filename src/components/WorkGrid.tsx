@@ -123,6 +123,14 @@ const projects: WorkProject[] = [
     featured: true,
   },
   {
+    slug: "nondenominational-house-of-worship",
+    sector: "religious",
+    caption: "Religious · Principal Experience",
+    title: "Nondenominational House of Worship",
+    image: "/work/nondenominational-house-of-worship/hero.jpg",
+    staticHtml: "/work/nondenominational-house-of-worship/index.html",
+  },
+  {
     slug: "first-church-of-latter-rain",
     sector: "commercial",
     caption: "Commercial · Renovation + Expansion",
