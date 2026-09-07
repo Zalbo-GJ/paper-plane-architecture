@@ -147,6 +147,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/mount-olives-church/index.html",
   },
   {
+    slug: "hollywood-baptist-church",
+    sector: "religious",
+    caption: "Religious · Schematic Design",
+    title: "Hollywood Baptist Church",
+    image: "/work/hollywood-baptist-church/hero.jpg",
+    staticHtml: "/work/hollywood-baptist-church/index.html",
+  },
+  {
     slug: "first-church-of-latter-rain",
     sector: "commercial",
     caption: "Commercial · Renovation + Expansion",
