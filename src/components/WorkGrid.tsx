@@ -139,6 +139,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/gospel-of-the-kingdom/index.html",
   },
   {
+    slug: "mount-olives-church",
+    sector: "religious",
+    caption: "Religious · Ecclesiastical",
+    title: "Mount Olives Church of God",
+    image: "/work/mount-olives-church/hero.jpg",
+    staticHtml: "/work/mount-olives-church/index.html",
+  },
+  {
     slug: "first-church-of-latter-rain",
     sector: "commercial",
     caption: "Commercial · Renovation + Expansion",
