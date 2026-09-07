@@ -160,6 +160,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/first-church-of-latter-rain/index.html",
   },
   {
+    slug: "latter-rain-expansion",
+    sector: "commercial",
+    caption: "Commercial · Mixed-Use Church + Community Building",
+    title: "First Church of Latter Rain — Expansion",
+    image: "/work/latter-rain-expansion/hero.jpg",
+    staticHtml: "/work/latter-rain-expansion/index.html",
+  },
+  {
     slug: "van-siclen-avenue",
     sector: "commercial",
     caption: "Commercial · Residential Development",
