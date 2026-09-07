@@ -131,6 +131,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/nondenominational-house-of-worship/index.html",
   },
   {
+    slug: "gospel-of-the-kingdom",
+    sector: "religious",
+    caption: "Religious · Ecclesiastical",
+    title: "Gospel of the Kingdom",
+    image: "/work/gospel-of-the-kingdom/hero.jpg",
+    staticHtml: "/work/gospel-of-the-kingdom/index.html",
+  },
+  {
     slug: "first-church-of-latter-rain",
     sector: "commercial",
     caption: "Commercial · Renovation + Expansion",
