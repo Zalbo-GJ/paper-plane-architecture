@@ -161,8 +161,8 @@ const projects: WorkProject[] = [
   },
   {
     slug: "latter-rain-expansion",
-    sector: "commercial",
-    caption: "Commercial · Mixed-Use Church + Community Building",
+    sector: "religious",
+    caption: "Religious · Mixed-Use Church + Community Building",
     title: "First Church of Latter Rain — Expansion",
     image: "/work/latter-rain-expansion/hero.jpg",
     staticHtml: "/work/latter-rain-expansion/index.html",
