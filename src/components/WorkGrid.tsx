@@ -449,6 +449,8 @@ const projects: WorkProject[] = [
     sector: "healthcare",
     caption: "Healthcare · Manhattan",
     title: "Mount Sinai — 104 Delancey",
+    image: "/work/mount-sinai-104-delancey/hero.jpg",
+    staticHtml: "/work/mount-sinai-104-delancey/index.html",
   },
   {
     slug: "mta-bus-operators-facility",
