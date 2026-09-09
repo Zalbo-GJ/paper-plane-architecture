@@ -179,6 +179,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/new-testament-baptist-church/index.html",
   },
   {
+    slug: "church-multipurpose-facility",
+    sector: "religious",
+    caption: "Religious · Multipurpose Facility",
+    title: "Church Multipurpose Facility",
+    image: "/work/church-multipurpose-facility/hero.jpg",
+    staticHtml: "/work/church-multipurpose-facility/index.html",
+  },
+  {
     slug: "first-church-of-latter-rain",
     sector: "commercial",
     caption: "Commercial · Renovation + Expansion",
