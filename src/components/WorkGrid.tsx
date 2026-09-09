@@ -171,6 +171,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/mt-carmel-ministries/index.html",
   },
   {
+    slug: "new-testament-baptist-church",
+    sector: "religious",
+    caption: "Religious · Ecclesiastical + Education + Community",
+    title: "New Testament Baptist Church",
+    image: "/work/new-testament-baptist-church/hero.jpg",
+    staticHtml: "/work/new-testament-baptist-church/index.html",
+  },
+  {
     slug: "first-church-of-latter-rain",
     sector: "commercial",
     caption: "Commercial · Renovation + Expansion",
