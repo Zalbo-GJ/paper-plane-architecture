@@ -453,6 +453,14 @@ const projects: WorkProject[] = [
     staticHtml: "/work/mount-sinai-104-delancey/index.html",
   },
   {
+    slug: "community-health-clinic",
+    sector: "healthcare",
+    caption: "Healthcare · RFP Submission",
+    title: "Community Health Clinic",
+    image: "/work/community-health-clinic/hero.jpg",
+    staticHtml: "/work/community-health-clinic/index.html",
+  },
+  {
     slug: "mta-bus-operators-facility",
     sector: "public-sector",
     caption: "Public Sector · Transit",
