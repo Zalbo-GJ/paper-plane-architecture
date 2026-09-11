@@ -376,7 +376,12 @@ export default function WhoWeServePage() {
         {/* RELIGIOUS */}
         <section id="religious" className="scroll-mt-[150px] border-t border-line py-[clamp(80px,12vh,140px)]">
           <Container>
-            <SectorBanner tag="Faith & Community" title="Religious" />
+            <SectorBanner
+              tag="Faith & Community"
+              title="Religious"
+              image="/work/alpha-omega-community-center/hero.jpg"
+              href="/work/alpha-omega-community-center/index.html"
+            />
 
             <p className="max-w-[30ch] text-[clamp(1.3rem,2.4vw,2rem)] font-medium leading-[1.4]">
               Places of worship serve generations. Church projects balance
@@ -445,21 +450,27 @@ export default function WhoWeServePage() {
               <div className="grid grid-cols-3 gap-[18px] max900:grid-cols-2 max560:grid-cols-1">
                 <ProjectCard
                   tag="Religious"
-                  title="[ Completed Church ]"
-                  body="A completed worship facility serving a growing congregation."
+                  title="Alpha & Omega Kingdom Center"
+                  body="A completed worship and community facility serving a growing congregation."
                   status="Built"
+                  image="/work/alpha-omega-community-center/hero.jpg"
+                  href="/work/alpha-omega-community-center/index.html"
                 />
                 <ProjectCard
                   tag="Religious"
-                  title="[ Church in Progress ]"
-                  body="A new worship campus currently in construction."
+                  title="Mount Olive Baptist Church"
+                  body="A new sanctuary addition currently under construction."
                   status="Under Construction"
+                  image="/work/mount-olive-baptist-church/hero.jpg"
+                  href="/work/mount-olive-baptist-church/index.html"
                 />
                 <ProjectCard
                   tag="Religious"
-                  title="[ Approved Church ]"
+                  title="Gospel of the Kingdom"
                   body="An approved project preparing to move into construction."
                   status="In Design"
+                  image="/work/gospel-of-the-kingdom/hero.jpg"
+                  href="/work/gospel-of-the-kingdom/index.html"
                 />
               </div>
               <Link
