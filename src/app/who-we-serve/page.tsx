@@ -716,7 +716,12 @@ export default function WhoWeServePage() {
         {/* PUBLIC SECTOR */}
         <section id="public-sector" className="scroll-mt-[150px] border-t border-line py-[clamp(80px,12vh,140px)]">
           <Container>
-            <SectorBanner tag="Government & Agencies" title="Public Sector" />
+            <SectorBanner
+              tag="Government & Agencies"
+              title="Public Sector"
+              image="/work/mcminnville-city-hall/hero.jpg"
+              href="/work/mcminnville-city-hall/index.html"
+            />
 
             <p className="max-w-[30ch] text-[clamp(1.3rem,2.4vw,2rem)] font-medium leading-[1.4]">
               Public agencies answer to the people they serve. Their
@@ -788,18 +793,24 @@ export default function WhoWeServePage() {
                   title="MTA — Bus Operators' Facility"
                   body="A renovated second-floor facility where bus operators rest, eat, and prepare between shifts — office space, restrooms, and a kitchen area."
                   status="Built"
+                  image="/work/mta-bus-operators-facility/hero.jpg"
+                  href="/work/mta-bus-operators-facility/index.html"
                 />
                 <ProjectCard
                   tag="Government · Jamaica, Queens"
                   title="DMV — Customer Area Renovation"
                   body="Renovation of the public customer area serving daily visitors."
                   status="In Progress"
+                  image="/work/dmv-customer-area/hero.jpg"
+                  href="/work/dmv-customer-area/index.html"
                 />
                 <ProjectCard
-                  tag="Government · Tennessee"
-                  title="Government Feasibility Study"
-                  body="A feasibility study evaluating options for a government facility."
-                  status="Feasibility"
+                  tag="Civic · McMinnville"
+                  title="McMinnville City Hall Modernization"
+                  body="Modernization of an existing municipal building into a more welcoming, contemporary civic center."
+                  status="Built"
+                  image="/work/mcminnville-city-hall/hero.jpg"
+                  href="/work/mcminnville-city-hall/index.html"
                 />
               </div>
               <Link
