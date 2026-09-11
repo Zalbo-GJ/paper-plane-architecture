@@ -16,13 +16,15 @@ function SectorBanner({
   tag,
   title,
   image,
+  href,
 }: {
   tag: string;
   title: string;
   image?: string;
+  href?: string;
 }) {
-  return (
-    <div className="isolate relative mb-[clamp(50px,7vh,80px)] h-[56vh] min-h-[380px] overflow-hidden bg-[#111]">
+  const content = (
+    <>
       {image ? (
         <Image
           src={image}
@@ -45,8 +47,25 @@ function SectorBanner({
           {title}
         </h2>
       </div>
-    </div>
+    </>
   );
+
+  const className =
+    "isolate relative mb-[clamp(50px,7vh,80px)] block h-[56vh] min-h-[380px] overflow-hidden bg-[#111]";
+
+  if (href) {
+    return href.endsWith(".html") ? (
+      <a href={href} className={className}>
+        {content}
+      </a>
+    ) : (
+      <Link href={href} className={className}>
+        {content}
+      </Link>
+    );
+  }
+
+  return <div className={className}>{content}</div>;
 }
 
 function ProjectCard({
@@ -139,6 +158,7 @@ export default function WhoWeServePage() {
               tag="Primary Focus"
               title="K–12 Education"
               image="/work/park-view-school/hero-bg.jpg"
+              href="/work/park-view-school"
             />
 
             <p className="max-w-[30ch] text-[clamp(1.3rem,2.4vw,2rem)] font-medium leading-[1.4]">
@@ -213,14 +233,14 @@ export default function WhoWeServePage() {
                   tag="Complete Renovation"
                   title="Park View School"
                   body="An aging, multi-era campus unified into one modern elementary school — delivered on schedule and within budget."
-                  image="/park.jpeg"
+                  image="/work/park-view-school/hero-bg.jpg"
                   href="/work/park-view-school"
                 />
                 <ProjectCard
                   tag="K–12 Athletics"
                   title="Trousdale County Athletic Complex"
                   body="New athletic facilities supporting students, coaches, and community athletics."
-                  image="/work2.jpeg"
+                  image="/work/trousdale-county-athletic-complex/fullbleed-entrance.jpg"
                   href="/work/trousdale-county-athletic-complex"
                 />
                 <ProjectCard
