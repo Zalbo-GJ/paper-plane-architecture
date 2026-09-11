@@ -502,7 +502,12 @@ export default function WhoWeServePage() {
         {/* COMMERCIAL */}
         <section id="commercial" className="scroll-mt-[150px] border-t border-line bg-soft py-[clamp(80px,12vh,140px)]">
           <Container>
-            <SectorBanner tag="Private Development" title="Commercial" />
+            <SectorBanner
+              tag="Private Development"
+              title="Commercial"
+              image="/work/affordable-mechanix/hero.jpg"
+              href="/work/affordable-mechanix/index.html"
+            />
 
             <p className="mb-[clamp(50px,7vh,80px)] max-w-[30ch] text-[clamp(1.3rem,2.4vw,2rem)] font-medium leading-[1.4]">
               Every business investment should serve the business itself —
