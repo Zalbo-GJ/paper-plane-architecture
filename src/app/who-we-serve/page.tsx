@@ -281,6 +281,7 @@ export default function WhoWeServePage() {
               tag="Institutional"
               title="Higher Education"
               image="/work/dutchess-community-college/hero-automotive.jpg"
+              href="/work/dutchess-community-college"
             />
 
             <p className="mb-[clamp(50px,7vh,80px)] max-w-[30ch] text-[clamp(1.3rem,2.4vw,2rem)] font-medium leading-[1.4]">
@@ -346,7 +347,7 @@ export default function WhoWeServePage() {
                   tag="Higher Education"
                   title="Dutchess Community College"
                   body="Planning and renovation strategies supporting workforce development and academic growth."
-                  image="/work1.jpeg"
+                  image="/work/dutchess-community-college/fullbleed-science-lab.jpg"
                   href="/work/dutchess-community-college"
                 />
               </div>
