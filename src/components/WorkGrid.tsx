@@ -397,14 +397,6 @@ const projects: WorkProject[] = [
     staticHtml: "/work/mixed-use-retail-development/index.html",
   },
   {
-    slug: "alpha-omega-kingdom-center",
-    sector: "religious",
-    caption: "Religious · Worship + Community Center",
-    title: "Alpha & Omega Kingdom Center",
-    image: "/work/alpha-omega-community-center/hero.jpg",
-    staticHtml: "/work/alpha-omega-community-center/index.html",
-  },
-  {
     slug: "latter-rain-expansion",
     sector: "religious",
     caption: "Religious · Mixed-Use Church + Community Building",
