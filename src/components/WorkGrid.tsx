@@ -36,14 +36,6 @@ const filters: { key: "featured" | "all" | Sector; label: string }[] = [
 
 const projects: WorkProject[] = [
   {
-    slug: "latter-rain-expansion",
-    sector: "religious",
-    caption: "Religious · Mixed-Use Church + Community Building",
-    title: "First Church of Latter Rain — Expansion",
-    image: "/work/latter-rain-expansion/hero.jpg",
-    staticHtml: "/work/latter-rain-expansion/index.html",
-  },
-  {
     slug: "park-view-school",
     sector: "k12",
     caption: "K–12 · Complete Renovation",
@@ -113,6 +105,14 @@ const projects: WorkProject[] = [
     title: "Stewarts Creek Athletic Performance Center",
     image: "/work/schs-athletic-performance-center/hero.jpg",
     staticHtml: "/work/schs-athletic-performance-center/index.html",
+  },
+  {
+    slug: "latter-rain-expansion",
+    sector: "religious",
+    caption: "Religious · Mixed-Use Church + Community Building",
+    title: "First Church of Latter Rain — Expansion",
+    image: "/work/latter-rain-expansion/hero.jpg",
+    staticHtml: "/work/latter-rain-expansion/index.html",
   },
   {
     slug: "dutchess-community-college",
