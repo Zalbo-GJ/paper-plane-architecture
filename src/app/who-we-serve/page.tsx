@@ -605,7 +605,12 @@ export default function WhoWeServePage() {
         {/* HEALTHCARE */}
         <section id="healthcare" className="scroll-mt-[150px] border-t border-line py-[clamp(80px,12vh,140px)]">
           <Container>
-            <SectorBanner tag="Clinical & Care" title="Healthcare" />
+            <SectorBanner
+              tag="Clinical & Care"
+              title="Healthcare"
+              image="/work/mount-sinai-108-delancey/hero.jpg"
+              href="/work/mount-sinai-108-delancey/index.html"
+            />
 
             <p className="max-w-[30ch] text-[clamp(1.3rem,2.4vw,2rem)] font-medium leading-[1.4]">
               Healthcare spaces carry a higher standard — patient
@@ -671,15 +676,19 @@ export default function WhoWeServePage() {
               <div className="grid grid-cols-3 gap-[18px] max900:grid-cols-2 max560:grid-cols-1">
                 <ProjectCard
                   tag="Healthcare · Manhattan"
-                  title="Mount Sinai Clinic — 108 Delancey"
-                  body="A six-story-plus-cellar clinical program totaling 14,000 square feet."
-                  status="Built"
-                />
-                <ProjectCard
-                  tag="Healthcare · Manhattan"
                   title="Mount Sinai — 104 Delancey"
                   body="A second-floor renovation for Mount Sinai in Lower Manhattan."
                   status="Built"
+                  image="/work/mount-sinai-104-delancey/hero.jpg"
+                  href="/work/mount-sinai-104-delancey/index.html"
+                />
+                <ProjectCard
+                  tag="Healthcare · RFP Submission"
+                  title="Community Health Clinic"
+                  body="An RFP submission for a new community health clinic facility."
+                  status="Proposal"
+                  image="/work/community-health-clinic/hero.jpg"
+                  href="/work/community-health-clinic/index.html"
                 />
               </div>
               <Link
