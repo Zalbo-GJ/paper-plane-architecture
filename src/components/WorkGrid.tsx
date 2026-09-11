@@ -201,7 +201,6 @@ const projects: WorkProject[] = [
     title: "146A Van Siclen Avenue",
     image: "/work/van-siclen-avenue/hero.jpg",
     staticHtml: "/work/van-siclen-avenue/index.html",
-    featured: true,
   },
   {
     slug: "74-unit-apartment-community",
@@ -218,6 +217,7 @@ const projects: WorkProject[] = [
     title: "Alpha & Omega Family + Community Center",
     image: "/work/alpha-omega-community-center/hero.jpg",
     staticHtml: "/work/alpha-omega-community-center/index.html",
+    featured: true,
   },
   {
     slug: "avo-taco",
@@ -450,6 +450,7 @@ const projects: WorkProject[] = [
     title: "McMinnville City Hall Modernization",
     image: "/work/mcminnville-city-hall/hero.jpg",
     staticHtml: "/work/mcminnville-city-hall/index.html",
+    featured: true,
   },
   {
     slug: "mount-sinai-108-delancey",
@@ -483,7 +484,6 @@ const projects: WorkProject[] = [
     title: "MTA — Bus Operators' Facility",
     image: "/work/mta-bus-operators-facility/hero.jpg",
     staticHtml: "/work/mta-bus-operators-facility/index.html",
-    featured: true,
   },
   {
     slug: "dmv-customer-area",
