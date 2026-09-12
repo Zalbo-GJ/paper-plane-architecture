@@ -564,6 +564,28 @@ export default function WhoWeServePage() {
               </div>
             </div>
 
+            <div className="mt-[clamp(56px,8vh,90px)]">
+              <div className="mb-[26px] text-[1.4rem] font-medium">
+                Featured Work
+              </div>
+              <div className="grid grid-cols-3 gap-[18px] max900:grid-cols-2 max560:grid-cols-1">
+                <ProjectCard
+                  tag="Commercial"
+                  title="Alpha & Omega Family + Community Center"
+                  body="A completed community center serving family and neighborhood programs."
+                  status="Built"
+                  image="/work/alpha-omega-community-center/hero.jpg"
+                  href="/work/alpha-omega-community-center/index.html"
+                />
+              </div>
+              <Link
+                href="/work"
+                className="mt-7 inline-block border-b border-accent/50 pb-[3px] text-[0.74rem] font-bold uppercase tracking-[0.14em] text-accent"
+              >
+                View all commercial work →
+              </Link>
+            </div>
+
             <div className="mt-[clamp(50px,7vh,80px)] max-w-[70ch] border-t-2 border-accent pt-[clamp(40px,5vh,56px)]">
               <div className="mb-4 text-[1.35rem] font-medium">
                 Why owners work with Paper Plane
